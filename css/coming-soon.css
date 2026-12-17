@@ -1,0 +1,30 @@
+/* Apixius – page « Bientôt disponible » */
+.soon__hero { min-height: 100vh; min-height: 100svh; display: flex; align-items: center; padding: 60px 0; }
+.soon__inner { position: relative; text-align: center; max-width: 860px; }
+.soon__logo { display: flex; width: fit-content; margin: 0 auto 30px; font-size: 30px; }
+.soon__logo .logo__mark { width: 50px; height: 50px; filter: drop-shadow(0 10px 20px rgba(0,0,0,.25)); }
+.soon__hero h1 { min-height: 2.4em; }
+.soon__lead { font-size: 19px; color: rgba(255,255,255,.88); max-width: 620px; margin: 0 auto 44px; }
+
+.countdown { display: flex; justify-content: center; gap: 18px; margin-bottom: 46px; }
+.cd { width: 128px; padding: 22px 10px 18px; border-radius: 22px; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.28); backdrop-filter: blur(10px); box-shadow: 0 25px 50px -25px rgba(20,0,80,.6); }
+.cd strong { display: block; font-size: 52px; font-weight: 800; line-height: 1; color: #fff; font-variant-numeric: tabular-nums; }
+.cd strong.tick { animation: pop .35s ease; }
+.cd span { display: block; margin-top: 8px; font-size: 13px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: rgba(255,255,255,.75); }
+@keyframes pop { 0% { transform: scale(1.15); opacity: .6; } 100% { transform: none; opacity: 1; } }
+
+.notify { display: flex; gap: 8px; max-width: 520px; margin: 0 auto; padding: 8px; border-radius: 60px; background: #fff; box-shadow: 0 25px 60px -20px rgba(20,0,80,.6); }
+.notify input { flex: 1; min-width: 0; border: 0; outline: 0; padding: 0 20px; font: inherit; font-size: 16px; color: var(--dark); background: transparent; }
+.notify__msg { min-height: 1.6em; margin-top: 14px; font-weight: 700; }
+.soon__contact { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; margin-top: 26px; color: rgba(255,255,255,.8); font-weight: 600; }
+.soon__contact a:hover { color: #fff; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+@media (max-width: 760px) {
+  .countdown { gap: 10px; }
+  .cd { width: 74px; padding: 16px 4px 12px; border-radius: 16px; }
+  .cd strong { font-size: 30px; }
+  .cd span { font-size: 10px; letter-spacing: .04em; }
+  .notify { flex-direction: column; border-radius: 24px; }
+  .notify input { padding: 14px 16px; text-align: center; }
+}

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apixius – Bientôt disponible</title>
+  <meta name="description" content="Apixius, l'ERP SaaS tout-en-un, arrive bientôt.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/coming-soon.css">
+</head>
+<body class="soon">
+
+<main class="hero soon__hero">
+  <div class="hero__blob hero__blob--1"></div>
+  <div class="hero__blob hero__blob--2"></div>
+  <canvas class="particles" id="particles" aria-hidden="true"></canvas>
+  <div class="shapes" aria-hidden="true">
+    <span class="shape s-tri" data-depth="0.6" style="top:16%;left:10%"><svg viewBox="0 0 40 40"><path d="M20 5 36 33H4Z"/></svg></span>
+    <span class="shape s-ring" data-depth="0.3" style="top:72%;left:16%"></span>
+    <span class="shape s-cross" data-depth="0.8" style="top:20%;right:14%"><svg viewBox="0 0 30 30"><path d="M15 3v24M3 15h24"/></svg></span>
+    <span class="shape s-wave" data-depth="0.5" style="bottom:14%;right:12%"><svg viewBox="0 0 80 20"><path d="M2 10c8-10 14-10 19 0s11 10 19 0 14-10 19 0 11 10 19 0"/></svg></span>
+    <span class="shape s-dots" data-depth="0.25" style="top:40%;left:3%"></span>
+    <span class="shape s-sq" data-depth="0.7" style="top:58%;right:6%"></span>
+    <span class="shape s-circle" data-depth="0.4" style="top:10%;left:46%"></span>
+  </div>
+
+  <div class="container soon__inner">
+    <a href="index.html" class="logo soon__logo" aria-label="Apixius">
+      <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true">
+        <defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7b5cff"/><stop offset="1" stop-color="#2bb3ff"/></linearGradient></defs>
+        <rect width="40" height="40" rx="12" fill="url(#lg)"/>
+        <path d="M12 29 L20 11 L28 29 M15.5 22 H24.5" stroke="#fff" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span>Apixius</span>
+    </a>
+
+    <span class="badge">Lancement imminent</span>
+    <h1>Notre nouveau site arrive <span class="typed" data-words="très bientôt|avec de nouveaux modules|pour simplifier votre gestion"><span class="typed__text">très bientôt</span></span></h1>
+    <p class="soon__lead">Nous préparons une toute nouvelle expérience pour vous présenter Apixius, l'ERP SaaS qui réunit caisse, personnel, stock et réservations dans un seul logiciel.</p>
+
+    <div class="countdown" id="countdown" data-date="2027-02-01T09:00:00">
+      <div class="cd"><strong data-unit="d">00</strong><span>Jours</span></div>
+      <div class="cd"><strong data-unit="h">00</strong><span>Heures</span></div>
+      <div class="cd"><strong data-unit="m">00</strong><span>Minutes</span></div>
+      <div class="cd"><strong data-unit="s">00</strong><span>Secondes</span></div>
+    </div>
+
+    <form class="notify" id="notify">
+      <label for="email" class="sr-only">Votre adresse e-mail</label>
+      <input type="email" id="email" name="email" placeholder="Votre adresse e-mail" required>
+      <button type="submit" class="btn btn--primary">Me prévenir</button>
+    </form>
+    <p class="notify__msg" id="notifyMsg" role="status"></p>
+
+    <div class="soon__contact">
+      <a href="mailto:contact@apixius.com">contact@apixius.com</a>
+      <span>·</span>
+      <a href="tel:+33000000000">+33 0 00 00 00 00</a>
+    </div>
+  </div>
+</main>
+
+<script src="js/main.js"></script>
+<script src="js/coming-soon.js"></script>
+</body>
+</html>

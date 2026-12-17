@@ -52,11 +52,21 @@
   <div class="hero__blob hero__blob--1"></div>
   <div class="hero__blob hero__blob--2"></div>
   <div class="hero__blob hero__blob--3"></div>
+  <canvas class="particles" id="particles" aria-hidden="true"></canvas>
+  <div class="shapes" aria-hidden="true">
+    <span class="shape s-tri" data-depth="0.6" style="top:18%;left:6%"><svg viewBox="0 0 40 40"><path d="M20 5 36 33H4Z"/></svg></span>
+    <span class="shape s-ring" data-depth="0.3" style="top:70%;left:40%"></span>
+    <span class="shape s-cross" data-depth="0.8" style="top:14%;left:52%"><svg viewBox="0 0 30 30"><path d="M15 3v24M3 15h24"/></svg></span>
+    <span class="shape s-wave" data-depth="0.5" style="top:78%;left:8%"><svg viewBox="0 0 80 20"><path d="M2 10c8-10 14-10 19 0s11 10 19 0 14-10 19 0 11 10 19 0"/></svg></span>
+    <span class="shape s-dots" data-depth="0.25" style="top:60%;right:3%"></span>
+    <span class="shape s-sq" data-depth="0.7" style="top:12%;right:30%"></span>
+    <span class="shape s-circle" data-depth="0.4" style="top:42%;left:2%"></span>
+  </div>
 
   <div class="container hero__inner">
     <div class="hero__text reveal">
       <span class="badge">ERP SaaS tout-en-un</span>
-      <h1>Pilotez toute votre activité depuis <span class="hl">un seul logiciel</span></h1>
+      <h1>Pilotez <span class="typed" data-words="votre caisse|votre stock|votre équipe|vos réservations|votre activité"><span class="typed__text">votre activité</span></span><br>depuis un seul logiciel</h1>
       <p>Caisse, personnel, stock, réservations… Apixius réunit tous vos outils de gestion dans une plateforme en ligne simple, modulaire et accessible partout.</p>
       <div class="hero__cta">
         <a href="#contact" class="btn btn--white btn--lg">Demander une démo</a>
@@ -202,6 +212,8 @@
         </ul>
       </div>
       <div class="split__ring"></div>
+      <span class="shape s-tri deco" style="top:-10px;left:8%"><svg viewBox="0 0 40 40"><path d="M20 5 36 33H4Z"/></svg></span>
+      <span class="shape s-dots deco" style="bottom:-20px;right:6%"></span>
     </div>
 
     <div class="split__text reveal">
@@ -220,10 +232,10 @@
 <!-- ========== CHIFFRES ========== -->
 <section class="stats">
   <div class="container stats__grid">
-    <div class="stat reveal"><strong>6+</strong><span>modules métiers</span></div>
-    <div class="stat reveal"><strong>1</strong><span>seule plateforme</span></div>
+    <div class="stat reveal"><strong data-count="6" data-suffix="+">6+</strong><span>modules métiers</span></div>
+    <div class="stat reveal"><strong data-count="1">1</strong><span>seule plateforme</span></div>
     <div class="stat reveal"><strong>24/7</strong><span>accès en ligne</span></div>
-    <div class="stat reveal"><strong>0</strong><span>installation à prévoir</span></div>
+    <div class="stat reveal"><strong data-count="0">0</strong><span>installation à prévoir</span></div>
   </div>
 </section>
 
@@ -302,6 +314,9 @@
   <div class="container">
     <div class="cta__box reveal">
       <div class="cta__blob"></div>
+      <span class="shape s-ring deco" style="top:20%;left:6%"></span>
+      <span class="shape s-cross deco" style="bottom:18%;right:8%"><svg viewBox="0 0 30 30"><path d="M15 3v24M3 15h24"/></svg></span>
+      <span class="shape s-tri deco" style="top:14%;right:22%"><svg viewBox="0 0 40 40"><path d="M20 5 36 33H4Z"/></svg></span>
       <h2>Prêt à simplifier votre gestion ?</h2>
       <p>Réservez une démo gratuite et découvrez comment Apixius s'adapte à votre activité.</p>
       <div class="hero__cta">
@@ -341,6 +356,8 @@
     <div><a href="#">Mentions légales</a><a href="#">Confidentialité</a><a href="#">CGV</a></div>
   </div>
 </footer>
+
+<a href="#" class="to-top" id="toTop" aria-label="Revenir en haut"><svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
 
 <script src="js/main.js"></script>
 </body>
