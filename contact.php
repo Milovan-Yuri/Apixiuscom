@@ -2,7 +2,7 @@
 // Apixius – envoi du formulaire de contact par e-mail (hébergement OVH, PHP).
 // À régler : l'adresse qui reçoit les demandes, et l'expéditeur (une adresse de votre domaine).
 const DESTINATAIRE = 'contact@apixius.com';
-const EXPEDITEUR   = 'noreply@apixius.com';
+const EXPEDITEUR   = 'contact@apixius.com';
 
 header('Content-Type: application/json; charset=utf-8');
 
