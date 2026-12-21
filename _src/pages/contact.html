@@ -1,0 +1,82 @@
+<!--
+title: Contact – Essai gratuit et démo | Apixius
+description: Contactez Apixius pour un essai gratuit sans carte bancaire, une démo ou une question sur nos solutions de gestion.
+active: contact
+js: contact.js
+-->
+
+<!-- ========== BANNIÈRE ========== -->
+<section class="hero page-hero">
+  <div class="hero__blob hero__blob--1"></div>
+  <div class="hero__blob hero__blob--2"></div>
+  <canvas class="particles" id="particles" aria-hidden="true"></canvas>
+  <div class="shapes" aria-hidden="true">
+    <span class="shape s-tri" data-depth="0.6" style="top:22%;left:6%"><svg viewBox="0 0 40 40"><path d="M20 5 36 33H4Z"/></svg></span>
+    <span class="shape s-ring" data-depth="0.3" style="top:68%;left:22%"></span>
+    <span class="shape s-cross" data-depth="0.8" style="top:26%;right:12%"><svg viewBox="0 0 30 30"><path d="M15 3v24M3 15h24"/></svg></span>
+    <span class="shape s-wave" data-depth="0.5" style="top:70%;right:20%"><svg viewBox="0 0 80 20"><path d="M2 10c8-10 14-10 19 0s11 10 19 0 14-10 19 0 11 10 19 0"/></svg></span>
+    <span class="shape s-dots" data-depth="0.25" style="top:30%;right:3%"></span>
+    <span class="shape s-circle" data-depth="0.4" style="top:18%;left:40%"></span>
+  </div>
+  <div class="container page-hero__inner reveal">
+    <nav class="crumbs" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a><span>/</span><span>Contact</span></nav>
+    <span class="badge">Contact</span>
+    <h1>Parlons de <span class="typed" data-words="votre établissement|votre projet|votre essai gratuit"><span class="typed__text">votre établissement</span></span></h1>
+    <p>Une question, une démo, un essai gratuit ? Laissez-nous un message, nous vous répondons rapidement.</p>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 64 C240 120 480 0 720 40 C960 80 1200 120 1440 56 V120 H0 Z" fill="#fff"/>
+  </svg>
+</section>
+
+<!-- ========== CONTACT ========== -->
+<section class="section section--top">
+  <div class="container contact">
+    <div class="contact__info reveal">
+      <span class="eyebrow">Nos coordonnées</span>
+      <h2>Une équipe à votre écoute</h2>
+      <p>Choisissez le moyen qui vous convient le mieux.</p>
+      <a class="info" href="mailto:contact@apixius.com"><span class="module__icon module__icon--sm c1"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg></span><div><small>E-mail</small><strong>contact@apixius.com</strong></div></a>
+      <a class="info" href="tel:+212600000000"><span class="module__icon module__icon--sm c3"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg></span><div><small>Téléphone</small><strong>+212 6 00 00 00 00</strong></div></a>
+      <a class="info" href="https://wa.me/212600000000" target="_blank" rel="noopener"><span class="module__icon module__icon--sm c5"><svg viewBox="0 0 24 24"><path d="M3 21l1.6-4.7A9 9 0 1 1 8 19.6L3 21Z"/><path d="M9 9.5c.5 2.5 2.5 4.5 5 5l1.2-1.2 2 1-.5 1.7c-3.5.5-8.2-4.2-7.7-7.7L10.7 8l1 2L9 9.5Z"/></svg></span><div><small>WhatsApp</small><strong>Écrivez-nous directement</strong></div></a>
+      <div class="info"><span class="module__icon module__icon--sm c2"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><small>Horaires</small><strong>Lun – Sam · 9 h – 19 h</strong></div></div>
+      <div class="info"><span class="module__icon module__icon--sm c4"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div><small>Adresse</small><strong>[Adresse], Maroc</strong></div></div>
+    </div>
+
+    <form class="form reveal" id="contactForm" action="contact.php" method="post" novalidate>
+      <h3>Demander un essai ou une démo</h3>
+      <div class="form__row">
+        <label>Nom complet *<input type="text" name="nom" required autocomplete="name"></label>
+        <label>Établissement *<input type="text" name="etablissement" required autocomplete="organization"></label>
+      </div>
+      <div class="form__row">
+        <label>E-mail *<input type="email" name="email" required autocomplete="email"></label>
+        <label>Téléphone *<input type="tel" name="telephone" required autocomplete="tel"></label>
+      </div>
+      <div class="form__row">
+        <label>Type d'activité
+          <select name="activite">
+            <option>Restaurant / café</option><option>Hôtel / riad</option><option>Commerce</option><option>Salle de billard / loisirs</option><option>Autre</option>
+          </select>
+        </label>
+        <label>Pack qui vous intéresse
+          <select name="pack" id="packSelect">
+            <option value="">Je ne sais pas encore</option><option value="essentiel">Essentiel</option><option value="pro">Pro</option><option value="gestion">Gestion</option><option value="hotel">Hôtel</option>
+          </select>
+        </label>
+      </div>
+      <fieldset class="form__chips">
+        <legend>Votre demande</legend>
+        <label><input type="radio" name="demande" value="Essai gratuit" checked><span>Essai gratuit</span></label>
+        <label><input type="radio" name="demande" value="Démo"><span>Démo</span></label>
+        <label><input type="radio" name="demande" value="Client pilote"><span>Client pilote</span></label>
+        <label><input type="radio" name="demande" value="Question"><span>Question</span></label>
+      </fieldset>
+      <label>Message<textarea name="message" rows="4" placeholder="Parlez-nous de votre établissement…"></textarea></label>
+      <label class="hp" aria-hidden="true">Ne pas remplir<input type="text" name="site_web" tabindex="-1" autocomplete="off"></label>
+      <label class="form__consent"><input type="checkbox" name="consentement" required><span>J'accepte que mes données soient utilisées pour répondre à ma demande, conformément à la <a href="confidentialite.html">politique de confidentialité</a>.</span></label>
+      <button type="submit" class="btn btn--primary btn--lg btn--block">Envoyer ma demande</button>
+      <p class="form__msg" id="formMsg" role="status"></p>
+    </form>
+  </div>
+</section>

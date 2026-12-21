@@ -3,8 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Apixius – L'ERP SaaS tout-en-un pour piloter votre activité</title>
-  <meta name="description" content="Apixius réunit point de vente, RH, gestion de stock, réservation hôtelière, gestion de billard et plus encore dans un seul logiciel en ligne.">
+  <title>Apixius – L'ERP SaaS tout-en-un pour restaurants, hôtels et commerces</title>
+  <meta name="description" content="Caisse, stock, commande en ligne, fidélité, RH, comptabilité, hôtel et billard : Apixius réunit tous vos outils de gestion dans un seul logiciel en ligne, dès 199 DH par mois.">
+  <meta name="theme-color" content="#3a5be2">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -16,29 +20,25 @@
 <header class="header" id="header">
   <div class="container header__inner">
     <a href="index.html" class="logo" aria-label="Apixius, accueil">
-      <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true">
-        <defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7b5cff"/><stop offset="1" stop-color="#2bb3ff"/></linearGradient></defs>
-        <rect width="40" height="40" rx="12" fill="url(#lg)"/>
-        <path d="M12 29 L20 11 L28 29 M15.5 22 H24.5" stroke="#fff" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-      <span>Apixius</span>
+      <img class="logo__img logo__img--light" src="img/logo-apixius-blanc.png" alt="Apixius" width="151" height="40">
+      <img class="logo__img logo__img--dark" src="img/logo-apixius.png" alt="" width="151" height="40" aria-hidden="true">
     </a>
 
     <nav class="nav" id="nav" aria-label="Navigation principale">
-      <a href="index.html" class="active">Accueil</a>
-      <a href="#modules">Solutions</a>
-      <a href="#tarifs">Tarifs</a>
-      <a href="#services">Services</a>
-      <a href="#contact">Contact</a>
+      <a href="index.html" data-nav="accueil" class="active">Accueil</a>
+      <a href="solutions.html" data-nav="solutions">Solutions</a>
+      <a href="tarifs.html" data-nav="tarifs">Tarifs</a>
+      <a href="services.html" data-nav="services">Services</a>
+      <a href="contact.html" data-nav="contact">Contact</a>
       <div class="nav__mobile-actions">
         <a href="#" class="btn btn--ghost-dark">Connexion</a>
-        <a href="#contact" class="btn btn--primary">Demander une démo</a>
+        <a href="contact.html" class="btn btn--primary">Essai gratuit</a>
       </div>
     </nav>
 
     <div class="header__actions">
       <a href="#" class="header__login">Connexion</a>
-      <a href="#contact" class="btn btn--white">Demander une démo</a>
+      <a href="contact.html" class="btn btn--white">Essai gratuit</a>
     </div>
 
     <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">
@@ -46,7 +46,6 @@
     </button>
   </div>
 </header>
-
 <!-- ========== HERO ========== -->
 <section class="hero">
   <div class="hero__blob hero__blob--1"></div>
@@ -66,16 +65,16 @@
   <div class="container hero__inner">
     <div class="hero__text reveal">
       <span class="badge">ERP SaaS tout-en-un</span>
-      <h1>Pilotez <span class="typed" data-words="votre caisse|votre stock|votre équipe|vos réservations|votre activité"><span class="typed__text">votre activité</span></span><br>depuis un seul logiciel</h1>
-      <p>Caisse, personnel, stock, réservations… Apixius réunit tous vos outils de gestion dans une plateforme en ligne simple, modulaire et accessible partout.</p>
+      <h1>Pilotez <span class="typed" data-words="votre caisse|votre stock|votre équipe|votre hôtel|votre activité"><span class="typed__text">votre activité</span></span><br>depuis un seul logiciel</h1>
+      <p>Caisse, stock, commande en ligne, RH, comptabilité, hôtel… Apixius réunit tous vos outils de gestion dans une plateforme en ligne simple, modulaire et accessible partout.</p>
       <div class="hero__cta">
-        <a href="#contact" class="btn btn--white btn--lg">Demander une démo</a>
-        <a href="#modules" class="btn btn--outline-white btn--lg">Découvrir les modules</a>
+        <a href="contact.html" class="btn btn--white btn--lg">Essayer gratuitement</a>
+        <a href="solutions.html" class="btn btn--outline-white btn--lg">Découvrir les modules</a>
       </div>
       <ul class="hero__trust">
-        <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Démo personnalisée</li>
-        <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Mise en place accompagnée</li>
-        <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>100 % en ligne</li>
+        <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Essai gratuit</li>
+        <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Sans carte bancaire</li>
+        <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Dès 199 DH / mois</li>
       </ul>
     </div>
 
@@ -91,7 +90,7 @@
           <div class="mock__main">
             <div class="mock__title">Tableau de bord</div>
             <div class="mock__kpis">
-              <div class="kpi"><small>Ventes du jour</small><strong>4 280 €</strong><em class="up">+12 %</em></div>
+              <div class="kpi"><small>Ventes du jour</small><strong>18 450 DH</strong><em class="up">+12 %</em></div>
               <div class="kpi"><small>Réservations</small><strong>36</strong><em class="up">+5</em></div>
               <div class="kpi"><small>Articles en stock</small><strong>1 254</strong><em class="down">-3 %</em></div>
             </div>
@@ -128,13 +127,13 @@
 <!-- ========== SECTEURS ========== -->
 <section class="sectors">
   <div class="container">
-    <p class="sectors__label">Conçu pour les entreprises qui veulent tout gérer au même endroit</p>
+    <p class="sectors__label">Conçu pour les établissements qui veulent tout gérer au même endroit</p>
     <ul class="sectors__list">
       <li>Restaurants &amp; cafés</li>
-      <li>Hôtels &amp; hébergements</li>
+      <li>Hôtels &amp; riads</li>
       <li>Commerces de détail</li>
       <li>Salles de billard &amp; loisirs</li>
-      <li>PME de services</li>
+      <li>Snacks &amp; boulangeries</li>
     </ul>
   </div>
 </section>
@@ -147,49 +146,58 @@
       <h2>Des modules connectés pour chaque métier</h2>
       <p>Activez seulement ce dont vous avez besoin. Toutes vos données circulent automatiquement d'un module à l'autre.</p>
     </div>
-
-    <div class="modules">
-      <article class="module reveal">
+    <div class="modules modules--4">
+      <a href="solutions.html#caisse" class="module reveal">
         <span class="module__icon c1"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M7 20h10M12 16v4M7 9h4"/></svg></span>
-        <h3>Point de vente (POS)</h3>
-        <p>Encaissez rapidement, gérez les tickets, les moyens de paiement et suivez vos ventes en temps réel.</p>
-        <a href="#" class="module__link">En savoir plus <span>→</span></a>
-      </article>
-      <article class="module reveal">
-        <span class="module__icon c2"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.5 3.4-5.5 6.5-5.5s5.7 2 6.5 5.5M16 4.5a3.5 3.5 0 0 1 0 7M18.5 14.8c1.6.8 2.6 2.6 3 5.2"/></svg></span>
-        <h3>Personnel &amp; RH</h3>
-        <p>Plannings, pointages, congés, dossiers salariés : gérez votre équipe sans tableur.</p>
-        <a href="#" class="module__link">En savoir plus <span>→</span></a>
-      </article>
-      <article class="module reveal">
+        <h3>Caisse (POS)</h3>
+        <p>Encaissez vite sur tablette ou PC, gérez tables, tickets et moyens de paiement en temps réel.</p>
+        <span class="module__link">En savoir plus <span>→</span></span>
+      </a>
+      <a href="solutions.html#stock" class="module reveal">
         <span class="module__icon c3"><svg viewBox="0 0 24 24"><path d="M21 8 12 3 3 8v8l9 5 9-5V8Z"/><path d="m3 8 9 5 9-5M12 13v8"/></svg></span>
         <h3>Gestion de stock</h3>
-        <p>Inventaires, mouvements, alertes de seuil et commandes fournisseurs, synchronisés avec vos ventes.</p>
-        <a href="#" class="module__link">En savoir plus <span>→</span></a>
-      </article>
-      <article class="module reveal">
-        <span class="module__icon c4"><svg viewBox="0 0 24 24"><path d="M3 18v-6a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v6M3 15h18M6 9V5h12v4M3 18v2M21 18v2"/></svg></span>
-        <h3>Réservation hôtelière</h3>
-        <p>Planning des chambres, réservations, arrivées, départs et facturation des séjours en quelques clics.</p>
-        <a href="#" class="module__link">En savoir plus <span>→</span></a>
-      </article>
-      <article class="module reveal">
-        <span class="module__icon c5"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 10.5v3"/></svg></span>
+        <p>Suivez vos quantités, recevez des alertes et passez vos commandes fournisseurs.</p>
+        <span class="module__link">En savoir plus <span>→</span></span>
+      </a>
+      <a href="solutions.html#commande" class="module reveal">
+        <span class="module__icon c2"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18h4M9 7h6M9 11h4"/></svg></span>
+        <h3>Commande en ligne</h3>
+        <p>Menu en ligne et QR code : vos clients commandent, la commande arrive directement en caisse.</p>
+        <span class="module__link">En savoir plus <span>→</span></span>
+      </a>
+      <a href="solutions.html#fidelite" class="module reveal">
+        <span class="module__icon c7"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-9-9a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 4.6-9 9-9 9Z"/></svg></span>
+        <h3>Fidélité</h3>
+        <p>Points, remises et fichier clients pour faire revenir vos meilleurs clients.</p>
+        <span class="module__link">En savoir plus <span>→</span></span>
+      </a>
+      <a href="solutions.html#rh" class="module reveal">
+        <span class="module__icon c4"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.5 3.4-5.5 6.5-5.5s5.7 2 6.5 5.5M16 4.5a3.5 3.5 0 0 1 0 7M18.5 14.8c1.6.8 2.6 2.6 3 5.2"/></svg></span>
+        <h3>Ressources humaines</h3>
+        <p>Fiches employés, plannings, pointages, congés : votre équipe sans tableur.</p>
+        <span class="module__link">En savoir plus <span>→</span></span>
+      </a>
+      <a href="solutions.html#compta" class="module reveal">
+        <span class="module__icon c6"><svg viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M8 6h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15v3M8 18h4"/></svg></span>
+        <h3>Comptabilité & finance</h3>
+        <p>Ventes, dépenses, TVA et trésorerie, avec des exports prêts pour votre comptable.</p>
+        <span class="module__link">En savoir plus <span>→</span></span>
+      </a>
+      <a href="solutions.html#hotel" class="module reveal">
+        <span class="module__icon c5"><svg viewBox="0 0 24 24"><path d="M3 18v-6a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v6M3 15h18M6 9V5h12v4M3 18v2M21 18v2"/></svg></span>
+        <h3>Hôtel & booking</h3>
+        <p>Planning des chambres, réservations, arrivées, départs et facturation des séjours.</p>
+        <span class="module__link">En savoir plus <span>→</span></span>
+      </a>
+      <a href="solutions.html#billard" class="module reveal">
+        <span class="module__icon c8"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 10.5v3"/></svg></span>
         <h3>Gestion de billard</h3>
-        <p>Suivez l'occupation des tables, chronométrez les parties et facturez automatiquement le temps de jeu.</p>
-        <a href="#" class="module__link">En savoir plus <span>→</span></a>
-      </article>
-      <article class="module reveal">
-        <span class="module__icon c6"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span>
-        <h3>Rapports &amp; tableaux de bord</h3>
-        <p>Visualisez vos chiffres clés tous modules confondus et prenez de meilleures décisions.</p>
-        <a href="#" class="module__link">En savoir plus <span>→</span></a>
-      </article>
+        <p>Occupation des tables, chronométrage des parties et facturation automatique du temps de jeu.</p>
+        <span class="module__link">En savoir plus <span>→</span></span>
+      </a>
     </div>
-
     <div class="modules__more reveal">
-      <p>Et d'autres modules : facturation, clients, fournisseurs…</p>
-      <a href="#" class="btn btn--primary">Voir toutes les solutions</a>
+      <a href="solutions.html" class="btn btn--primary">Voir toutes les solutions</a>
     </div>
   </div>
 </section>
@@ -199,31 +207,28 @@
   <div class="container split">
     <div class="split__visual reveal" aria-hidden="true">
       <div class="toggle-card">
-        <div class="toggle-card__head">
-          <strong>Mes modules</strong><span>6 actifs</span>
-        </div>
+        <div class="toggle-card__head"><strong>Mes modules</strong><span>Pack Pro</span></div>
         <ul>
-          <li><span class="dot c1"></span>Point de vente<i class="sw on"></i></li>
-          <li><span class="dot c2"></span>Personnel &amp; RH<i class="sw on"></i></li>
-          <li><span class="dot c3"></span>Gestion de stock<i class="sw on"></i></li>
-          <li><span class="dot c4"></span>Réservation hôtelière<i class="sw"></i></li>
-          <li><span class="dot c5"></span>Gestion de billard<i class="sw on"></i></li>
-          <li><span class="dot c6"></span>Rapports<i class="sw on"></i></li>
+          <li><span class="dot c1"></span>Caisse<i class="sw on"></i></li>
+          <li><span class="dot c3"></span>Stock avancé<i class="sw on"></i></li>
+          <li><span class="dot c2"></span>Commande en ligne<i class="sw on"></i></li>
+          <li><span class="dot c7"></span>Fidélité<i class="sw on"></i></li>
+          <li><span class="dot c4"></span>Ressources humaines<i class="sw"></i></li>
+          <li><span class="dot c6"></span>Comptabilité &amp; finance<i class="sw"></i></li>
         </ul>
       </div>
       <div class="split__ring"></div>
       <span class="shape s-tri deco" style="top:-10px;left:8%"><svg viewBox="0 0 40 40"><path d="M20 5 36 33H4Z"/></svg></span>
       <span class="shape s-dots deco" style="bottom:-20px;right:6%"></span>
     </div>
-
     <div class="split__text reveal">
       <span class="eyebrow">Pourquoi Apixius</span>
-      <h2>Un ERP modulaire qui grandit avec votre entreprise</h2>
+      <h2>Un ERP modulaire qui grandit avec votre établissement</h2>
       <p>Fini les logiciels qui ne se parlent pas. Apixius centralise vos ventes, votre équipe et vos ressources pour vous faire gagner du temps chaque jour.</p>
       <ul class="checks">
-        <li><span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span><div><strong>Tout est connecté</strong>Une vente met à jour le stock, le rapport et la caisse automatiquement.</div></li>
-        <li><span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span><div><strong>Accessible partout</strong>Ordinateur, tablette ou mobile : vos données vous suivent.</div></li>
-        <li><span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span><div><strong>Vous payez ce que vous utilisez</strong>Ajoutez ou retirez des modules selon vos besoins.</div></li>
+        <li><span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span><div><strong>Tout est connecté</strong>Une vente met à jour le stock, la fidélité et la comptabilité automatiquement.</div></li>
+        <li><span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span><div><strong>Accessible partout</strong>Ordinateur, tablette ou mobile : vos chiffres vous suivent.</div></li>
+        <li><span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span><div><strong>Vous payez ce que vous utilisez</strong>Commencez avec un pack, ajoutez des modules quand vous en avez besoin.</div></li>
       </ul>
     </div>
   </div>
@@ -232,27 +237,28 @@
 <!-- ========== CHIFFRES ========== -->
 <section class="stats">
   <div class="container stats__grid">
-    <div class="stat reveal"><strong data-count="6" data-suffix="+">6+</strong><span>modules métiers</span></div>
+    <div class="stat reveal"><strong data-count="8" data-suffix="+">8+</strong><span>modules métiers</span></div>
     <div class="stat reveal"><strong data-count="1">1</strong><span>seule plateforme</span></div>
     <div class="stat reveal"><strong>24/7</strong><span>accès en ligne</span></div>
     <div class="stat reveal"><strong data-count="0">0</strong><span>installation à prévoir</span></div>
   </div>
 </section>
 
-<!-- ========== SERVICES / ÉTAPES ========== -->
-<section class="section" id="services">
+<!-- ========== ÉTAPES ========== -->
+<section class="section">
   <div class="container">
     <div class="section__head reveal">
-      <span class="eyebrow">Nos services</span>
-      <h2>On vous accompagne de A à Z</h2>
+      <span class="eyebrow">Mise en service</span>
+      <h2>Opérationnel en quelques jours</h2>
       <p>Changer de logiciel ne doit pas être une épreuve. Notre équipe s'occupe de tout avec vous.</p>
     </div>
     <div class="steps">
-      <div class="step reveal"><span class="step__num">01</span><h3>Démo personnalisée</h3><p>Nous analysons vos besoins et vous montrons Apixius appliqué à votre activité.</p></div>
-      <div class="step reveal"><span class="step__num">02</span><h3>Configuration &amp; migration</h3><p>Nous paramétrons vos modules et reprenons vos données existantes.</p></div>
-      <div class="step reveal"><span class="step__num">03</span><h3>Formation</h3><p>Vos équipes sont formées pour être opérationnelles dès le premier jour.</p></div>
-      <div class="step reveal"><span class="step__num">04</span><h3>Support continu</h3><p>Une équipe disponible pour répondre à vos questions et faire évoluer votre outil.</p></div>
+      <div class="step reveal"><span class="step__num">01</span><h3>Essai gratuit</h3><p>Testez Apixius dans votre établissement, sans carte bancaire.</p></div>
+      <div class="step reveal"><span class="step__num">02</span><h3>Paramétrage</h3><p>Nous configurons vos modules, vos caisses et vos utilisateurs.</p></div>
+      <div class="step reveal"><span class="step__num">03</span><h3>Import &amp; formation</h3><p>Nous importons vos produits et formons vos équipes.</p></div>
+      <div class="step reveal"><span class="step__num">04</span><h3>Support continu</h3><p>Une équipe disponible pour vous accompagner au quotidien.</p></div>
     </div>
+    <div class="modules__more reveal"><a href="services.html" class="btn btn--ghost-dark">Découvrir nos services</a></div>
   </div>
 </section>
 
@@ -261,32 +267,48 @@
   <div class="container">
     <div class="section__head reveal">
       <span class="eyebrow">Tarifs</span>
-      <h2>Une formule adaptée à chaque entreprise</h2>
-      <p>Des abonnements simples et transparents, sans frais cachés.</p>
+      <h2>Des packs simples, sans surprise</h2>
+      <p>Prix HT par établissement. Payez à l'année et profitez de 2 mois offerts.</p>
     </div>
     <div class="pricing">
       <div class="plan reveal">
-        <h3>Starter</h3>
+        <h3>Essentiel</h3>
         <p class="plan__desc">Pour démarrer avec l'essentiel.</p>
-        <div class="plan__price"><strong>XX €</strong><span>/ mois</span></div>
-        <ul><li>1 module au choix</li><li>Jusqu'à 3 utilisateurs</li><li>Support par e-mail</li></ul>
-        <a href="#contact" class="btn btn--ghost-dark btn--block">Choisir Starter</a>
+        <div class="plan__price"><strong>199 DH</strong><span>HT / mois</span></div>
+        <ul><li>1 caisse</li><li>Stock simple</li><li>Rapports</li></ul>
+        <a href="tarifs.html" class="btn btn--ghost-dark btn--block">Voir le détail</a>
       </div>
       <div class="plan plan--featured reveal">
         <span class="plan__tag">Le plus choisi</span>
         <h3>Pro</h3>
-        <p class="plan__desc">Pour les entreprises en croissance.</p>
-        <div class="plan__price"><strong>XX €</strong><span>/ mois</span></div>
-        <ul><li>Jusqu'à 4 modules</li><li>Utilisateurs illimités</li><li>Support prioritaire</li><li>Formation incluse</li></ul>
-        <a href="#contact" class="btn btn--white btn--block">Choisir Pro</a>
+        <p class="plan__desc">Pour développer vos ventes.</p>
+        <div class="plan__price"><strong>349 DH</strong><span>HT / mois</span></div>
+        <ul><li>Tout Essentiel</li><li>Stock avancé</li><li>Commande en ligne</li><li>Fidélité</li></ul>
+        <a href="tarifs.html" class="btn btn--white btn--block">Voir le détail</a>
       </div>
       <div class="plan reveal">
-        <h3>Entreprise</h3>
-        <p class="plan__desc">Pour les besoins avancés et multi-sites.</p>
-        <div class="plan__price"><strong>Sur devis</strong></div>
-        <ul><li>Tous les modules</li><li>Multi-établissements</li><li>Développements sur mesure</li><li>Interlocuteur dédié</li></ul>
-        <a href="#contact" class="btn btn--ghost-dark btn--block">Nous contacter</a>
+        <h3>Gestion</h3>
+        <p class="plan__desc">Pour piloter toute l'entreprise.</p>
+        <div class="plan__price"><strong>599 DH</strong><span>HT / mois</span></div>
+        <ul><li>Tout Pro</li><li>Ressources humaines</li><li>Comptabilité &amp; finance</li></ul>
+        <a href="tarifs.html" class="btn btn--ghost-dark btn--block">Voir le détail</a>
       </div>
+    </div>
+    <p class="pricing__note reveal">Vous gérez un hôtel ? <a href="tarifs.html#hotel">Découvrez le pack Hôtel dès 399 DH / mois →</a></p>
+  </div>
+</section>
+
+<!-- ========== OFFRE PILOTE ========== -->
+<section class="section section--tight">
+  <div class="container">
+    <div class="promo reveal">
+      <span class="promo__icon"><svg viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="5" rx="1"/><path d="M5 13v8h14v-8M12 8v13M12 8C10 4 7 4 7 6s3 2 5 2c2 0 5 0 5-2s-3-2-5 2"/></svg></span>
+      <div class="promo__text">
+        <span class="eyebrow">Offre de lancement</span>
+        <h3>Devenez client pilote : −30 % pendant 12 mois</h3>
+        <p>Réservée aux 10 premiers établissements, en échange de votre avis sur Apixius. La mise en service vous est offerte.</p>
+      </div>
+      <a href="contact.html" class="btn btn--primary">J'en profite</a>
     </div>
   </div>
 </section>
@@ -298,19 +320,19 @@
       <span class="eyebrow">Questions fréquentes</span>
       <h2>Vous avez des questions ?</h2>
       <p>Voici les réponses aux questions les plus courantes. Pour le reste, notre équipe est là.</p>
-      <a href="#contact" class="btn btn--primary">Poser une question</a>
+      <a href="contact.html" class="btn btn--primary">Poser une question</a>
     </div>
     <div class="faq reveal">
-      <details open><summary>Dois-je installer quelque chose ?</summary><p>Non. Apixius fonctionne entièrement en ligne, depuis votre navigateur, sur ordinateur, tablette ou mobile.</p></details>
-      <details><summary>Puis-je ajouter des modules plus tard ?</summary><p>Oui, vous pouvez activer ou désactiver des modules à tout moment selon l'évolution de votre activité.</p></details>
-      <details><summary>Mes données actuelles peuvent-elles être reprises ?</summary><p>Oui, notre équipe vous accompagne dans la migration de vos données depuis votre ancien outil.</p></details>
-      <details><summary>Y a-t-il un engagement ?</summary><p>[À compléter selon vos conditions commerciales.]</p></details>
+      <details open><summary>Dois-je installer quelque chose ?</summary><p>Non. Apixius fonctionne entièrement en ligne, depuis votre navigateur, sur ordinateur, tablette ou mobile. Seul le matériel de caisse (imprimante, tiroir…) est à prévoir si vous en avez besoin.</p></details>
+      <details><summary>Puis-je essayer avant de m'engager ?</summary><p>Oui. L'essai est gratuit et ne demande aucune carte bancaire.</p></details>
+      <details><summary>Puis-je ajouter des modules plus tard ?</summary><p>Oui, vous pouvez ajouter un module à tout moment à partir de 50 DH par mois, ou passer au pack supérieur.</p></details>
+      <details><summary>J'ai plusieurs établissements, comment ça marche ?</summary><p>Chaque établissement a son abonnement, et vous bénéficiez de 20 % de remise dès le deuxième.</p></details>
     </div>
   </div>
 </section>
 
-<!-- ========== CTA FINAL ========== -->
-<section class="cta" id="contact">
+<!-- ========== APPEL À L'ACTION ========== -->
+<section class="cta">
   <div class="container">
     <div class="cta__box reveal">
       <div class="cta__blob"></div>
@@ -318,10 +340,10 @@
       <span class="shape s-cross deco" style="bottom:18%;right:8%"><svg viewBox="0 0 30 30"><path d="M15 3v24M3 15h24"/></svg></span>
       <span class="shape s-tri deco" style="top:14%;right:22%"><svg viewBox="0 0 40 40"><path d="M20 5 36 33H4Z"/></svg></span>
       <h2>Prêt à simplifier votre gestion ?</h2>
-      <p>Réservez une démo gratuite et découvrez comment Apixius s'adapte à votre activité.</p>
+      <p>Testez Apixius gratuitement, sans carte bancaire, ou demandez une démo adaptée à votre établissement.</p>
       <div class="hero__cta">
-        <a href="mailto:contact@apixius.com" class="btn btn--white btn--lg">Demander une démo</a>
-        <a href="tel:+33000000000" class="btn btn--outline-white btn--lg">Nous appeler</a>
+        <a href="contact.html" class="btn btn--white btn--lg">Commencer l'essai gratuit</a>
+        <a href="https://wa.me/212600000000" target="_blank" rel="noopener" class="btn btn--outline-white btn--lg">Écrire sur WhatsApp</a>
       </div>
     </div>
   </div>
@@ -331,29 +353,38 @@
 <footer class="footer">
   <div class="container footer__grid">
     <div class="footer__brand">
-      <a href="index.html" class="logo logo--light">
-        <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="url(#lg)"/><path d="M12 29 L20 11 L28 29 M15.5 22 H24.5" stroke="#fff" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <span>Apixius</span>
+      <a href="index.html" class="logo" aria-label="Apixius, accueil">
+        <img class="logo__img" src="img/logo-apixius-blanc.png" alt="Apixius" width="151" height="40">
       </a>
-      <p>L'ERP SaaS tout-en-un pour piloter votre activité : caisse, personnel, stock, réservations et plus encore.</p>
+      <p>L'ERP SaaS tout-en-un pour piloter votre établissement : caisse, stock, commande en ligne, RH, comptabilité, hôtel et plus encore.</p>
     </div>
     <div>
       <h4>Solutions</h4>
-      <a href="#">Point de vente</a><a href="#">Personnel &amp; RH</a><a href="#">Gestion de stock</a><a href="#">Réservation hôtelière</a><a href="#">Gestion de billard</a>
+      <a href="solutions.html#caisse">Caisse (POS)</a>
+      <a href="solutions.html#stock">Gestion de stock</a>
+      <a href="solutions.html#commande">Commande en ligne</a>
+      <a href="solutions.html#rh">Ressources humaines</a>
+      <a href="solutions.html#hotel">Hôtel &amp; booking</a>
+      <a href="solutions.html#billard">Gestion de billard</a>
     </div>
     <div>
-      <h4>Entreprise</h4>
-      <a href="#services">Services</a><a href="#tarifs">Tarifs</a><a href="#contact">Contact</a><a href="#">Connexion</a>
+      <h4>Apixius</h4>
+      <a href="tarifs.html">Tarifs</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+      <a href="#">Connexion</a>
     </div>
     <div>
       <h4>Contact</h4>
       <a href="mailto:contact@apixius.com">contact@apixius.com</a>
-      <a href="tel:+33000000000">+33 0 00 00 00 00</a>
+      <a href="tel:+212600000000">+212 6 00 00 00 00</a>
+      <a href="https://wa.me/212600000000" target="_blank" rel="noopener">WhatsApp</a>
+      <span class="footer__addr">[Adresse], Maroc</span>
     </div>
   </div>
   <div class="container footer__bottom">
     <span>© <span id="year">2026</span> Apixius. Tous droits réservés.</span>
-    <div><a href="#">Mentions légales</a><a href="#">Confidentialité</a><a href="#">CGV</a></div>
+    <div><a href="mentions-legales.html">Mentions légales</a><a href="confidentialite.html">Confidentialité</a><a href="cgv.html">CGV</a></div>
   </div>
 </footer>
 
