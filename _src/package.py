@@ -3,6 +3,9 @@
 
   python3 _src/package.py coming-soon   → la page d'attente devient la page d'accueil
   python3 _src/package.py site          → le site complet
+  python3 _src/package.py complet       → le site complet, mais la page Coming soon reste la page
+                                          d'accueil (index.html) ; le site s'ouvre sur accueil.html
+                                          et n'est pas référencé par Google (noindex)
 Le zip est créé dans le dossier dist/.
 """
 import pathlib, sys, zipfile
@@ -15,9 +18,9 @@ out = DIST / f'apixius-{mode}.zip'
 if mode == 'coming-soon':
     files = {'index.html': 'coming-soon.html'}
     for f in ['css/style.css', 'css/coming-soon.css', 'js/main.js', 'js/coming-soon.js', 'notify.php',
-              'data/.htaccess', 'favicon.ico', 'img/logo-apixius-blanc.png', 'img/apple-touch-icon.png', 'img/favicon-32.png']:
+              'data/.htaccess', 'inc/.htaccess', 'favicon.ico', 'img/logo-apixius-blanc.png', 'img/apple-touch-icon.png', 'img/favicon-32.png']:
         files[f] = f
-elif mode == 'site':
+elif mode in ('site', 'complet'):
     skip = {'_src', 'dist', '.git', 'README.md', '.gitignore'}
     files = {}
     for p in ROOT.rglob('*'):
@@ -27,7 +30,20 @@ elif mode == 'site':
 else:
     sys.exit('Mode inconnu : coming-soon ou site')
 
+contents = {}
+if mode == 'complet':
+    files.pop('coming-soon.html', None)
+    files['accueil.html'] = files.pop('index.html')
+    for dest, src in files.items():
+        if dest.endswith('.html'):
+            h = (ROOT / src).read_text(encoding='utf-8')
+            h = h.replace('href="index.html', 'href="accueil.html')
+            h = h.replace('<meta charset="UTF-8">', '<meta charset="UTF-8">\n  <meta name="robots" content="noindex">', 1)
+            contents[dest] = h
+    files['index.html'] = 'coming-soon.html'
+
 with zipfile.ZipFile(out, 'w', zipfile.ZIP_DEFLATED) as z:
     for dest, src in sorted(files.items()):
-        z.write(ROOT / src, dest)
+        if dest in contents: z.writestr(dest, contents[dest])
+        else: z.write(ROOT / src, dest)
 print(out, len(files), 'fichiers')

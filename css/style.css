@@ -639,3 +639,31 @@ a.info:hover { box-shadow: var(--shadow); transform: translateX(4px); }
   .billing__btn { padding: 10px 16px; }
   .logo__img { height: 34px; }
 }
+
+/* =========================================================
+   Page Demande d'accès / devis
+   ========================================================= */
+.signup { display: grid; grid-template-columns: .8fr 1.2fr; gap: 50px; align-items: start; }
+.signup__side { position: sticky; top: 100px; }
+.login-box { padding: 26px; border-radius: 22px; background: var(--soft); border: 1px solid var(--border); margin-bottom: 34px; }
+.login-box .module__icon { margin-bottom: 14px; }
+.login-box h3 { font-size: 19px; margin-bottom: 6px; }
+.login-box p { font-size: 15px; }
+.signup__title { font-size: 21px; margin-bottom: 18px; }
+.signup__steps { list-style: none; display: grid; gap: 18px; margin-bottom: 30px; }
+.signup__steps li { display: flex; gap: 14px; font-size: 15px; line-height: 1.5; }
+.signup__steps b { flex: none; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; background: var(--grad-btn); color: #fff; box-shadow: var(--glow); }
+.signup__steps strong { display: block; color: var(--dark); }
+.signup__checks { gap: 14px; }
+.form__section { font-size: 17px !important; margin: 8px 0 -4px !important; padding-top: 14px; border-top: 1px solid var(--border); color: var(--dark); }
+.form label small, .form legend small { font-weight: 500; color: var(--text); }
+.form__chips--big span { padding: 11px 20px; }
+.form__chips--mods span { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px 6px 6px; font-size: 14px; }
+.form__chips--mods .module__icon--xs { width: 26px; height: 26px; border-radius: 8px; }
+.form__chips--mods input:checked + span .module__icon--xs { background: rgba(255, 255, 255, .25); }
+.form__row[hidden] { display: none; }
+.split__btn { margin-top: 28px; }
+@media (max-width: 1080px) {
+  .signup { grid-template-columns: 1fr; }
+  .signup__side { position: static; order: 2; }
+}

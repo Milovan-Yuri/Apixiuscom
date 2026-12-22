@@ -5,6 +5,7 @@ Aperçu : https://milovan-yuri.github.io/Apixiuscom/
 
 ## Pages
 - `index.html` accueil · `solutions.html` · `tarifs.html` · `services.html` · `contact.html`
+- `inscription.html` : demande d'accès (création de compte), de devis et client pilote
 - `mentions-legales.html` · `confidentialite.html` · `cgv.html` (modèles à compléter)
 - `coming-soon.html` : page d'attente avec compte à rebours
 
@@ -13,12 +14,13 @@ Les pages sont générées à partir de `_src/` : l'en-tête et le pied de page 
 1. Modifier `_src/pages/<page>.html` (contenu) ou `_src/partials/` (en-tête, pied de page).
 2. Lancer `python3 _src/build.py` pour régénérer les fichiers HTML à la racine.
 
-## Formulaire de contact
-`contact.php` envoie les demandes par e-mail (fonctionne sur l'hébergement OVH, pas sur l'aperçu GitHub).
-Adresse de réception à régler en haut du fichier.
-
 ## Mise en ligne sur OVH
-1. `python3 _src/package.py coming-soon` (page d'attente) ou `python3 _src/package.py site` (site complet).
+1. `python3 _src/package.py complet` : tout le site, avec la page Coming soon comme page d'accueil ; le site s'ouvre sur `accueil.html` (non référencé par Google).
+   Autres modes : `coming-soon` (page d'attente seule) et `site` (site final, sans page d'attente).
 2. Décompresser le zip créé dans `dist/` et envoyer son contenu par FTP dans le dossier `www`.
 
-Les inscriptions « Me prévenir » sont enregistrées dans `www/data/inscrits.csv` (à récupérer par FTP).
+## Formulaires (PHP)
+Chaque envoi est enregistré dans `www/data/` (à récupérer par FTP) et envoyé par e-mail à l'adresse réglée dans `inc/fonctions.php` :
+- `inscrits.csv` : « Me prévenir » de la page Coming soon
+- `demandes.csv` : demandes d'accès, de devis et clients pilotes (`inscription.html`)
+- `contacts.csv` : formulaire de la page Contact
