@@ -18,4 +18,7 @@ Les pages sont générées à partir de `_src/` : l'en-tête et le pied de page 
 Adresse de réception à régler en haut du fichier.
 
 ## Mise en ligne sur OVH
-Envoyer par FTP dans le dossier `www` tous les fichiers sauf `_src/` et `README.md`.
+1. `python3 _src/package.py coming-soon` (page d'attente) ou `python3 _src/package.py site` (site complet).
+2. Décompresser le zip créé dans `dist/` et envoyer son contenu par FTP dans le dossier `www`.
+
+Les inscriptions « Me prévenir » sont enregistrées dans `www/data/inscrits.csv` (à récupérer par FTP).

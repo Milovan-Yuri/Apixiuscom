@@ -45,9 +45,10 @@
       <div class="cd"><strong data-unit="s">00</strong><span>Secondes</span></div>
     </div>
 
-    <form class="notify" id="notify">
+    <form class="notify" id="notify" action="notify.php" method="post">
       <label for="email" class="sr-only">Votre adresse e-mail</label>
       <input type="email" id="email" name="email" placeholder="Votre adresse e-mail" required>
+      <input type="text" name="site_web" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
       <button type="submit" class="btn btn--primary">Me prévenir</button>
     </form>
     <p class="notify__msg" id="notifyMsg" role="status"></p>

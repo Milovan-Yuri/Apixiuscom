@@ -15,10 +15,22 @@ if (cd) {
   update(); setInterval(update, 1000);
 }
 
-// À brancher plus tard sur un vrai service d'e-mailing (Brevo, Mailchimp…)
+// Formulaire « Me prévenir » : enregistre l'e-mail via notify.php (hébergement OVH)
 const form = document.getElementById('notify');
-if (form) form.addEventListener('submit', e => {
+const out = document.getElementById('notifyMsg');
+if (form) form.addEventListener('submit', async e => {
   e.preventDefault();
-  document.getElementById('notifyMsg').textContent = 'Merci ! Nous vous préviendrons dès le lancement.';
-  form.reset();
+  const btn = form.querySelector('button');
+  btn.disabled = true;
+  try {
+    const res = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
+    const data = await res.json();
+    if (!res.ok || !data.ok) throw new Error(data.error);
+    out.textContent = 'Merci ! Nous vous préviendrons dès le lancement.';
+    form.reset();
+  } catch (err) {
+    out.textContent = 'Oups, l\'inscription n\'a pas fonctionné. Réessayez dans un instant.';
+  } finally {
+    btn.disabled = false;
+  }
 });
