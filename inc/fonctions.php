@@ -2,8 +2,12 @@
 // Apixius – fonctions communes aux formulaires (contact, inscription).
 // Chaque demande est ENREGISTRÉE dans data/*.csv (à récupérer par FTP) ET envoyée par e-mail.
 
-const DESTINATAIRE = 'contact@apixius.com';   // adresse qui reçoit les demandes
-const EXPEDITEUR   = 'contact@apixius.com';   // adresse d'envoi (doit être sur le domaine apixius.com)
+// ---------- Réglages des e-mails ----------
+const DESTINATAIRE  = 'contact@apixius.com';  // reçoit chaque nouvelle demande
+const COPIE         = 'admin@apixius.com';    // reçoit une copie de chaque demande ('' pour désactiver)
+const EXPEDITEUR    = 'contact@apixius.com';  // adresse d'envoi (doit être sur le domaine apixius.com)
+const NOM_EXPEDITEUR = 'Apixius';
+const CONFIRMATION  = true;                    // envoie un accusé de réception au visiteur
 
 header('Content-Type: application/json; charset=utf-8');
 
@@ -47,14 +51,41 @@ function enregistrer(string $nom, array $ligne): bool {
     return $ok;
 }
 
+// Encode un texte pour un en-tête d'e-mail (accents).
+function entete_utf8(string $texte): string {
+    return '=?UTF-8?B?' . base64_encode($texte) . '?=';
+}
+
+function envoyer(string $a, string $sujet, string $corps, string $repondre_a, string $copie = ''): bool {
+    $entetes = [
+        'From: ' . entete_utf8(NOM_EXPEDITEUR) . ' <' . EXPEDITEUR . '>',
+        'Reply-To: ' . $repondre_a,
+        'Content-Type: text/plain; charset=UTF-8',
+        'Content-Transfer-Encoding: 8bit',
+        'MIME-Version: 1.0',
+    ];
+    if ($copie !== '') $entetes[] = 'Cc: ' . $copie;
+    // -f : adresse de retour des erreurs, sur le domaine (meilleure délivrabilité chez OVH)
+    return @mail($a, entete_utf8($sujet), $corps, implode("\r\n", $entetes), '-f' . EXPEDITEUR);
+}
+
+// Prévient l'équipe Apixius (contact@ + copie admin@).
 function envoyer_mail(string $sujet, array $ligne, string $repondre_a): bool {
     $corps = "Nouvelle demande depuis apixius.com\n\n";
     foreach ($ligne as $k => $v) $corps .= ucfirst($k) . " : " . ($v === '' ? '—' : $v) . "\n";
-    $entetes = implode("\r\n", [
-        'From: Site Apixius <' . EXPEDITEUR . '>',
-        'Reply-To: ' . $repondre_a,
-        'Content-Type: text/plain; charset=UTF-8',
-        'MIME-Version: 1.0',
-    ]);
-    return @mail(DESTINATAIRE, '=?UTF-8?B?' . base64_encode($sujet) . '?=', $corps, $entetes);
+    return envoyer(DESTINATAIRE, $sujet, $corps, $repondre_a, COPIE);
+}
+
+// Accusé de réception envoyé au visiteur.
+function envoyer_confirmation(string $email, string $prenom, string $objet, string $suite): void {
+    if (!CONFIRMATION) return;
+    $bonjour = $prenom !== '' ? "Bonjour $prenom," : 'Bonjour,';
+    $corps = "$bonjour\n\n"
+           . "Merci pour votre $objet. Nous l'avons bien reçue.\n"
+           . "$suite\n\n"
+           . "Pour toute question, répondez simplement à cet e-mail.\n\n"
+           . "À très bientôt,\n"
+           . "L'équipe Apixius\n"
+           . "https://apixius.com\n";
+    envoyer($email, "Nous avons bien reçu votre $objet – Apixius", $corps, DESTINATAIRE);
 }

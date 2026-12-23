@@ -20,7 +20,7 @@ Les pages sont générées à partir de `_src/` : l'en-tête et le pied de page 
 2. Décompresser le zip créé dans `dist/` et envoyer son contenu par FTP dans le dossier `www`.
 
 ## Formulaires (PHP)
-Chaque envoi est enregistré dans `www/data/` (à récupérer par FTP) et envoyé par e-mail à l'adresse réglée dans `inc/fonctions.php` :
+Chaque envoi est enregistré dans `www/data/` (à récupérer par FTP) et envoyé par e-mail (contact@ + copie admin@, réglages en haut de `inc/fonctions.php`), avec un accusé de réception au visiteur :
 - `inscrits.csv` : « Me prévenir » de la page Coming soon
 - `demandes.csv` : demandes d'accès, de devis et clients pilotes (`inscription.html`)
 - `contacts.csv` : formulaire de la page Contact

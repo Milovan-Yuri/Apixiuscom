@@ -22,4 +22,8 @@ if ($ligne['nom'] === '' || $ligne['etablissement'] === '' || $ligne['telephone'
 
 $enregistre = enregistrer('contacts', $ligne);
 $envoye = envoyer_mail("Contact ({$ligne['demande']}) – {$ligne['etablissement']}", $ligne, $ligne['email']);
-($enregistre || $envoye) ? reponse(true) : reponse(false, 'Erreur serveur', 500);
+if (!$enregistre && !$envoye) reponse(false, 'Erreur serveur', 500);
+
+$prenom = explode(' ', $ligne['nom'])[0];
+envoyer_confirmation($ligne['email'], $prenom, 'demande', 'Notre équipe vous répond très vite.');
+reponse(true);

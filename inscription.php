@@ -32,4 +32,13 @@ if (!filter_var($ligne['email'], FILTER_VALIDATE_EMAIL) || empty($_POST['consent
 
 $enregistre = enregistrer('demandes', $ligne);
 $envoye = envoyer_mail("{$ligne['type']} – {$ligne['etablissement']} ({$ligne['ville']})", $ligne, $ligne['email']);
-($enregistre || $envoye) ? reponse(true) : reponse(false, 'Erreur serveur', 500);
+if (!$enregistre && !$envoye) reponse(false, 'Erreur serveur', 500);
+
+$objets = ["Demande d'accès" => "demande d'accès", 'Demande de devis' => 'demande de devis', 'Client pilote' => 'candidature au programme clients pilotes'];
+$suites = [
+    "Demande d'accès" => "Nous préparons votre compte et vous envoyons vos identifiants très vite.",
+    'Demande de devis' => "Nous étudions vos besoins et vous envoyons votre devis rapidement.",
+    'Client pilote'    => "Nous revenons vers vous rapidement pour vous présenter le programme.",
+];
+envoyer_confirmation($ligne['email'], $ligne['prenom'], $objets[$ligne['type']], $suites[$ligne['type']]);
+reponse(true);
