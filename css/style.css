@@ -667,3 +667,38 @@ a.info:hover { box-shadow: var(--shadow); transform: translateX(4px); }
   .signup { grid-template-columns: 1fr; }
   .signup__side { position: static; order: 2; }
 }
+
+/* ===== v4 : page Solutions détaillée ===== */
+.section--metiers { padding: 90px 0 40px; }
+.metiers { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.metier { background: #fff; border: 1px solid var(--border); border-radius: var(--radius); padding: 30px 26px; transition: .4s; display: flex; flex-direction: column; }
+.metier:hover { transform: translateY(-6px); box-shadow: var(--shadow); }
+.metier .module__icon { width: 52px; height: 52px; border-radius: 15px; margin-bottom: 18px; }
+.metier .module__icon svg { width: 24px; height: 24px; }
+.metier h3 { font-size: 18px; }
+.metier p { font-size: 15px; margin-bottom: 16px; flex: 1; }
+.metier__mods { display: flex; flex-wrap: wrap; gap: 6px; }
+.metier__mods a { font-size: 12.5px; font-weight: 700; color: var(--primary); background: var(--soft); padding: 4px 10px; border-radius: 20px; transition: .25s; }
+.metier__mods a:hover { background: var(--primary); color: #fff; }
+.feature-group { padding: 90px 0 10px; text-align: center; scroll-margin-top: 130px; }
+.feature-group h2 { font-size: clamp(30px, 4vw, 44px); margin-bottom: 10px; }
+.feature-group h2 { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.feature-group p { max-width: 620px; margin: 0 auto; }
+.feature-group + .feature { padding-top: 60px; }
+.feature__for { font-size: 15px; margin: -6px 0 22px; padding: 12px 16px; border-left: 3px solid var(--primary); background: var(--soft); border-radius: 0 12px 12px 0; }
+.section--soft .feature__for { background: #fff; }
+.feature__for strong { color: var(--dark); }
+.live--soon { color: #b26a00; background: #fff1d6; }
+.live--soon::before { background: #ff9f43; }
+.shot { position: relative; z-index: 1; width: min(620px, 100%); margin: 0; border-radius: 16px; overflow: hidden; background: #fff; box-shadow: var(--shadow-lg); animation: floaty 8s ease-in-out infinite; }
+.shot__bar { display: flex; align-items: center; gap: 6px; padding: 10px 14px; background: #f3f4fa; border-bottom: 1px solid var(--border); }
+.shot__bar i { width: 10px; height: 10px; border-radius: 50%; background: #ff6159; }
+.shot__bar i:nth-child(2) { background: #ffbd2e; }
+.shot__bar i:nth-child(3) { background: #28c941; }
+.shot__bar span { margin-left: 10px; font-size: 12px; font-weight: 700; color: var(--muted, #6b7090); }
+.shot img { display: block; width: 100%; height: auto; }
+@media (max-width: 1080px) { .metiers { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 760px) {
+  .metiers { grid-template-columns: 1fr; }
+  .feature-group { padding: 70px 0 0; }
+}
