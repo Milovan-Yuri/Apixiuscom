@@ -702,3 +702,22 @@ a.info:hover { box-shadow: var(--shadow); transform: translateX(4px); }
   .metiers { grid-template-columns: 1fr; }
   .feature-group { padding: 70px 0 0; }
 }
+
+/* ===== v5 : aperçus du logiciel ===== */
+.shot { padding: 4px; background: var(--grad); border-radius: 18px; box-shadow: 0 40px 70px -30px rgba(58, 91, 226, .55), 0 18px 40px -20px rgba(216, 76, 200, .35); overflow: visible; }
+.shot__bar { border-radius: 14px 14px 0 0; background: #f6f7fc; }
+.shot img { border-radius: 0 0 14px 14px; background: #fff; }
+.shot--mini { position: absolute; z-index: 2; width: 46%; left: -6%; bottom: -14%; animation-delay: -3s; }
+.shot--mini img { border-radius: 14px; }
+.feature--rev .shot--mini { left: auto; right: -6%; }
+.feature__visual:has(.shot--mini) { padding-bottom: 40px; }
+.showcase { display: grid; grid-template-columns: 1.35fr 1fr; gap: 28px; align-items: start; }
+.showcase__side { display: grid; gap: 28px; }
+.showcase figure { margin: 0; }
+.showcase figcaption { margin-top: 14px; font-size: 14.5px; font-weight: 600; color: var(--dark); display: flex; gap: 8px; align-items: center; }
+.showcase figcaption b { font-size: 12px; color: var(--primary); background: var(--soft); padding: 3px 10px; border-radius: 20px; }
+.showcase .shot { animation: none; width: 100%; transition: transform .4s; }
+.showcase .shot:hover { transform: translateY(-6px); }
+.shots-note { text-align: center; font-size: 13px; margin-top: 26px; opacity: .75; }
+@media (max-width: 1080px) { .showcase { grid-template-columns: 1fr; } }
+@media (max-width: 760px) { .shot--mini { width: 52%; left: -2%; bottom: -10%; } .feature--rev .shot--mini { right: -2%; } }
