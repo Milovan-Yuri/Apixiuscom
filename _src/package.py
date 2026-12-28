@@ -25,7 +25,7 @@ elif mode in ('site', 'complet'):
     files = {}
     for p in ROOT.rglob('*'):
         rel = p.relative_to(ROOT)
-        if p.is_file() and rel.parts[0] not in skip and rel.as_posix() != 'data/inscrits.csv':
+        if p.is_file() and p.suffix != '.zip' and rel.parts[0] not in skip and rel.as_posix() != 'data/inscrits.csv':
             files[rel.as_posix()] = rel.as_posix()
 else:
     sys.exit('Mode inconnu : coming-soon ou site')
