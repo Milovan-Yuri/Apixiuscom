@@ -26,6 +26,16 @@ I = {
  'star': '<path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3 6.4 20.2l1.1-6.2L3 9.6l6.2-.9L12 3Z"/>',
  'check': '<path d="M20 6 9 17l-5-5"/>',
 }
+I.update({
+ 'kds': '<rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4M12 7c-1.5 1.5-2 2.6-2 3.6a2 2 0 0 0 4 0c0-1-.5-2.1-2-3.6Z"/>',
+ 'go': '<path d="M5 17a2 2 0 1 0 0 .01M19 17a2 2 0 1 0 0 .01M7 17h8l2-6h-5l-2 3H5M14 7h3l2 4"/>',
+ 'retail': '<path d="M6 7h12l1 14H5L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0M9 12v4M12 12v4M15 12v4"/>',
+ 'qr': '<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3M21 14v7h-4M17 21v-2"/>',
+ 'stockpro': '<path d="M21 8 12 3 3 8v8l9 5 9-5V8Z"/><path d="m3 8 9 5 9-5M12 13v8M16.5 5.5l-9 5"/>',
+ 'fin': '<rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4M16 3v3M8 3v3"/>',
+ 'resto': '<path d="M7 3v8a2 2 0 0 0 2 2v8M11 3v8a2 2 0 0 1-2 2M17 21V3c-2 1-3 4-3 8h3"/>',
+})
+
 def svg(name): return f'<svg viewBox="0 0 24 24">{I[name]}</svg>'
 SHAPES = '''  <div class="shapes" aria-hidden="true">
     <span class="shape s-tri" data-depth="0.6" style="top:22%;left:6%"><svg viewBox="0 0 40 40"><path d="M20 5 36 33H4Z"/></svg></span>

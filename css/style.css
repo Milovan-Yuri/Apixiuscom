@@ -750,3 +750,18 @@ a.info:hover { box-shadow: var(--shadow); transform: translateX(4px); }
 .feature__more:hover { text-decoration: underline; }
 @media (max-width: 1080px) { .mod-intro__inner { grid-template-columns: 1fr; gap: 40px; } .mod-price { position: static; max-width: 460px; } }
 @media (max-width: 760px) { .fgroups, .mod-shots--multi { grid-template-columns: 1fr; } }
+.mod-specs { display: grid; grid-template-columns: 1.3fr 1fr; gap: 26px; }
+@media (max-width: 760px) { .mod-specs { grid-template-columns: 1fr; } }
+/* v6 : tarifs par métier */
+.pricing--2 { grid-template-columns: repeat(2, 1fr); max-width: 820px; margin: 0 auto; }
+.section__head--gap { margin-top: 90px; }
+.plan li a { color: inherit; font-weight: 700; text-decoration: underline; text-decoration-color: currentColor; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.pricing__note strong { color: var(--dark); }
+.options__title { text-align: center; font-size: 20px; margin: 10px 0 22px; }
+.options + .options__title { margin-top: 50px; }
+.option a { color: inherit; }
+.option a:hover { color: var(--primary); }
+.hotel__price--3 { grid-template-columns: repeat(3, 1fr); }
+.hotel__price--3 strong { font-size: 26px; }
+@media (max-width: 1080px) { .pricing--2 { grid-template-columns: 1fr; } }
+.hotel__price--3 .per { display: block; margin-top: 2px; }

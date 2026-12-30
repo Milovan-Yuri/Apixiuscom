@@ -12,21 +12,26 @@ document.querySelectorAll('.billing__btn').forEach(btn => btn.addEventListener('
   updateCalc();
 }));
 
-// Tarifs du pack Hôtel (à ajuster ici si les prix changent)
-const HOTEL = { base: 399, included: 10, perRoom: 35, resto: 249 };
+// Tarifs ApixStay : définis dans _src/gen/tarifs.py (window.APIX_HOTEL)
+const HOTEL = window.APIX_HOTEL || { tiers: [[15, 490], [40, 990], [80, 1690]], resto: 419 };
 const rooms = document.getElementById('rooms');
 const resto = document.getElementById('resto');
 function updateCalc() {
   if (!rooms) return;
   const n = +rooms.value, k = period === 'year' ? 10 : 1;
-  const extra = Math.max(0, n - HOTEL.included);
-  const lines = [[`Pack Hôtel (jusqu'à ${HOTEL.included} chambres)`, HOTEL.base * k]];
-  if (extra) lines.push([`${extra} chambre${extra > 1 ? 's' : ''} supplémentaire${extra > 1 ? 's' : ''} × ${HOTEL.perRoom * k} DH`, extra * HOTEL.perRoom * k]);
-  if (resto.checked) lines.push(['Caisse Pro restaurant', HOTEL.resto * k]);
-  document.getElementById('roomsOut').textContent = n;
-  document.getElementById('calcLines').innerHTML = lines.map(([l, v]) => `<div><span>${l}</span><b>${fmt(v)}</b></div>`).join('');
-  document.getElementById('calcTotal').textContent = fmt(lines.reduce((s, [, v]) => s + v, 0));
-  document.getElementById('calcPer').textContent = period === 'year' ? 'HT / an' : 'HT / mois';
+  const tier = HOTEL.tiers.find(([max]) => n <= max);
+  const lines = [];
+  if (tier) {
+    const i = HOTEL.tiers.indexOf(tier);
+    const from = i ? HOTEL.tiers[i - 1][0] + 1 : 1;
+    lines.push([`ApixStay, ${from === 1 ? 'jusqu’à' : 'de ' + from + ' à'} ${tier[0]} chambres`, tier[1] * k]);
+  }
+  if (resto.checked) lines.push(['Pack Restaurant (−30 %)', HOTEL.resto * k]);
+  document.getElementById('roomsOut').textContent = n + (tier ? '' : '+');
+  document.getElementById('calcLines').innerHTML = (tier ? '' : `<div><span>Plus de ${HOTEL.tiers.at(-1)[0]} chambres</span><b>Sur devis</b></div>`) +
+    lines.map(([l, v]) => `<div><span>${l}</span><b>${fmt(v)}</b></div>`).join('');
+  document.getElementById('calcTotal').textContent = tier ? fmt(lines.reduce((s, [, v]) => s + v, 0)) : 'Sur devis';
+  document.getElementById('calcPer').textContent = !tier ? '' : period === 'year' ? 'HT / an' : 'HT / mois';
   rooms.style.setProperty('--p', ((n - rooms.min) / (rooms.max - rooms.min) * 100) + '%');
 }
 if (rooms) { rooms.addEventListener('input', updateCalc); resto.addEventListener('change', updateCalc); updateCalc(); }

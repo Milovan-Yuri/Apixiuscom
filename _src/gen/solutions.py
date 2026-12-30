@@ -48,7 +48,7 @@ M = [
  dict(id='order', ic='qr', c='c2', name='ApixOrder', sub='Commande par QR code', shot='order',
   h='Vos clients commandent depuis leur table',
   p="Le client scanne le QR code de sa table, consulte la carte et commande. Un serveur valide sur la caisse, ou la commande est acceptée automatiquement.",
-  f=["Un QR code par table, carte en français, arabe ou anglais", "Validation par un serveur ou acceptation automatique",
+  f=["Un QR code par table, carte toujours à jour avec la caisse", "Validation par un serveur ou acceptation automatique",
      "Boutons « Appeler un serveur » et « Demander l'addition »", "Suivi de la commande par le client : en préparation, prête",
      "Rapports dédiés"],
   who='Restaurants, cafés, terrasses',
@@ -59,7 +59,7 @@ M = [
   f=["Commandes à emporter et en livraison, heure souhaitée, téléphone et adresse",
      "Zones de livraison avec frais, livreurs et argent à récupérer",
      "Tableau de suivi : en préparation, prêtes, en livraison, remises",
-     "Commande en ligne par le client", "Plateformes de livraison, avec leur commission dans les rapports"],
+     "Commande en ligne sans commission, heure différée", "Commandes des plateformes saisies, commission dans les rapports"],
   who='Restaurants, snacks, pizzerias, dark kitchens',
   t=tags('En option : 100 DH / mois'), rows=[]),
  dict(group='Stock & commerce', gtext="Chaque vente met à jour votre stock, du simple suivi jusqu'aux achats fournisseurs.",
@@ -67,7 +67,7 @@ M = [
   h="Sachez toujours ce qu'il vous reste",
   p="Suivez un produit en un clic : il sort du stock à chaque vente. Les niveaux s'affichent même sur les touches de la caisse.",
   f=["Sortie automatique du stock à chaque vente", "Entrées de marchandise, pertes et corrections avec motif",
-     "Inventaire, même sur téléphone, avec écarts valorisés", "Coût moyen pondéré et valeur du stock"],
+     "Inventaire à l'aveugle, même sur téléphone", "Coût moyen pondéré et stock à la fin d'un jour"],
   who='Restaurants, cafés, commerces',
   t=tags('Inclus dès le pack Essentiel'), rows=[]),
  dict(id='stock-pro', ic='stockpro', c='c6', name='ApixStock Pro', sub='Stock avancé et achats', shot='stock-pro',
@@ -82,16 +82,16 @@ M = [
   h='Une caisse pensée pour le magasin',
   p="La caisse boutique d'Apixius : scan des codes-barres, déclinaisons d'articles et vente au poids, avec le même stock que le reste du logiciel.",
   f=["Scan des codes-barres, saisie « 3*code », ventes mises en attente", "Déclinaisons d'un même article : taille, couleur…",
-     "Retours, échanges et bons d'achat", "Étiquettes avec codes-barres internes", "Articles vendus au poids, avec balance"],
+     "Retours, échanges et bons d'achat", "Étiquettes avec codes-barres internes", "Produits au poids : lecture des étiquettes de balance"],
   who='Boutiques, épiceries, supérettes',
   t=tags('En option : 100 DH / mois'), rows=[]),
  dict(group='Hébergement & loisirs', gtext="Des modules métiers reliés à la caisse : la chambre, la réservation et la partie de billard arrivent sur la bonne addition.",
   id='stay', ic='hotel', c='c5', name='ApixStay', sub='Hôtel et riad', shot='stay', shot2='stay-plan',
   h='La réception de votre hôtel ou riad',
   p="Chambres, réservations, arrivées et départs sur un seul écran. Le restaurant et le bar de l'hôtel utilisent la même caisse : les consommations passent sur la chambre.",
-  f=["Plan des réservations par nuit, options et confirmations", "Arrivées, départs, clients présents et changement de chambre",
+  f=["Plan des chambres jour par jour, sans surréservation possible", "Arrivées, départs, clients présents et changement de chambre",
      "Compte de séjour : nuits, consommations « sur la chambre », solde au départ",
-     "Fiches d'hébergement et fichier de déclaration du jour", "Ménage sur téléphone, maintenance et objets trouvés"],
+     "Fiches de police et fichier de déclaration du jour", "Ménage sur téléphone, maintenance et objets trouvés"],
   who="Hôtels, riads, maisons d'hôtes, avec ou sans restaurant",
   t=tags("Pack Hôtel : 399 DH / mois jusqu'à 10 chambres", '+35 DH par chambre au-delà'), rows=[]),
  dict(id='book', ic='booking', c='c3', name='ApixBook', sub='Réservations de tables', shot='book',
@@ -117,7 +117,7 @@ M = [
   h='Faites revenir vos clients',
   p="Le club de fidélité de votre établissement : points sur chaque ticket, cadeaux posés en caisse comme une remise, et une page en ligne pour chaque membre.",
   f=["Points sur chaque ticket, bonus, plafond et expiration", "Cadeaux contre des points et offres : bienvenue, anniversaire…",
-     "Page en ligne du membre, inscription en ligne, QR code sur le ticket", "Niveaux Bronze, Argent, Or et parrainage",
+     "Page en ligne du membre, inscription en ligne, QR code sur le ticket", "Carte membre, niveaux et parrainage",
      "Relances par e-mail, avec l'accord du client"],
   who='Restaurants, cafés, commerces',
   t=tags('Inclus dans le pack Pro', 'En option : 50 DH / mois'),
@@ -137,15 +137,19 @@ M = [
      "Export PDF, Excel et CSV pour le comptable, journal des ventes", "Envoi automatique par e-mail après chaque Z, chaque jour, semaine ou mois"],
   who='Gérants et comptables',
   t=tags('En option : 50 DH / mois', 'Inclus dans le pack Gestion'), rows=[]),
- dict(id='fin', ic='compta', c='c1', name='ApixFin & ApixTap', sub='En préparation', soon=True,
-  h='Bientôt : la comptabilité et le paiement en ligne',
-  p="Deux modules sont en cours de construction. Ils ne sont pas encore disponibles.",
-  f=["ApixFin : le pont vers votre comptable, avec plan comptable, correspondances et écritures",
-     "ApixTap : le paiement par carte en ligne"],
-  who='Tous les établissements',
-  t=tags('Bientôt disponible', 'ApixFin prévu dans le pack Gestion'),
-  rows=[('ApixFin', 'Écritures comptables · en préparation'), ('ApixTap', 'Paiement par carte en ligne · annoncé')]),
+ dict(id='fin', ic='fin', c='c1', name='ApixFin', sub='Pont comptable',
+  h='Le pont entre votre caisse et votre comptable',
+  p="Les écritures sont tirées des rapports Z, vos dépenses, votre banque et votre trésorerie sont suivies, et vous voyez votre résultat du mois.",
+  f=["Écritures tirées des Z, mois validé puis figé, export FEC, CSV et Excel", "Dépenses avec photo du justificatif, paiement des fournisseurs et lettrage",
+     "Banque, remises d'espèces, règlements par carte et trésorerie prévue", "Import et rapprochement des relevés bancaires",
+     "TVA à déclarer, résultat du mois et budget comparé au réalisé"],
+  who='Restaurants, cafés, hôtels, et leur comptable',
+  t='', rows=[('Mois de mars', 'Validé · export FEC prêt'), ('TVA à déclarer', 'Par taux, sur la période'), ('Trésorerie', 'Prévue à 7, 30, 60 et 90 jours')]),
 ]
+
+_P = {x['id']: x['price'] for x in _MD}
+for _m in M:
+    if _m['id'] in _P: _m['t'] = tags(*_P[_m['id']])
 
 def visual(m):
     if m.get('shot'):
@@ -171,7 +175,7 @@ def visual(m):
 
 out = [f'''<!--
 title: Solutions – ApixPOS, ApixKDS, ApixStock, ApixStay, ApixPool… | Apixius
-description: Tous les modules d'Apixius : caisse, écran de cuisine, commande par QR code, livraison, stock, commerce, hôtel, réservations, billard, personnel et rapports.
+description: Tous les modules d'Apixius : caisse, écran de cuisine, commande par QR code, livraison, stock, commerce, hôtel, réservations, billard, fidélité, personnel, rapports et comptabilité.
 active: solutions
 -->''']
 out.append(page_hero('Nos solutions',

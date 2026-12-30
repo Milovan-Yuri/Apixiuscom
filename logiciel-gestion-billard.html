@@ -4,12 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Logiciel de gestion de salle de billard – ApixPool | Apixius</title>
-  <meta name="description" content="ApixPool, le logiciel pour salle de billard et café avec billard : partie ou location à l'heure, qui perd paie, file d'attente et taux d'occupation des tables.">
+  <meta name="description" content="ApixPool, le logiciel pour salle de billard et café avec billard : partie ou location à l'heure, la note suit le joueur, qui perd paie, file d'attente et taux d'utilisation des tables.">
   <link rel="canonical" href="https://apixius.com/logiciel-gestion-billard.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Apixius">
   <meta property="og:title" content="Logiciel de gestion de salle de billard – ApixPool | Apixius">
-  <meta property="og:description" content="ApixPool, le logiciel pour salle de billard et café avec billard : partie ou location à l'heure, qui perd paie, file d'attente et taux d'occupation des tables.">
+  <meta property="og:description" content="ApixPool, le logiciel pour salle de billard et café avec billard : partie ou location à l'heure, la note suit le joueur, qui perd paie, file d'attente et taux d'utilisation des tables.">
   <meta property="og:url" content="https://apixius.com/logiciel-gestion-billard.html">
   <meta property="og:image" content="https://apixius.com/img/icon-512.png">
   <meta property="og:locale" content="fr_MA">
@@ -70,8 +70,8 @@
   <div class="container page-hero__inner reveal">
     <nav class="crumbs" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a><span>/</span><a href="solutions.html">Solutions</a><span>/</span><span>ApixPool</span></nav>
     <span class="badge">Gestion de billard</span>
-    <h1>Le logiciel de gestion pour salle de billard, où l'addition suit le joueur</h1>
-    <p>Avec ApixPool, chaque partie ou location à l'heure va automatiquement sur la bonne addition, et les consommations des joueurs aussi.</p>
+    <h1>Le logiciel de gestion pour salle de billard, où la note suit le joueur</h1>
+    <p>Avec ApixPool, chaque partie ou location à l'heure va automatiquement sur la bonne note, avec les consommations du joueur.</p>
   </div>
   <svg class="wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
     <path d="M0 64 C240 120 480 0 720 40 C960 80 1200 120 1440 56 V120 H0 Z" fill="#fff"/>
@@ -85,12 +85,12 @@
       <span class="module__icon c8"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 10.5v3"/></svg></span>
       <span class="eyebrow">ApixPool · Gestion de billard</span>
       <h2>Pourquoi choisir ApixPool ?</h2>
-      <p>Dans une salle de billard, le temps de jeu non facturé, c'est de l'argent perdu. ApixPool chronomètre chaque table et calcule le prix selon vos règles : partie, location à l'heure, minimum et arrondi.</p><p>La règle de la salle s'applique : qui a perdu paie, ou les joueurs partagent, ou un autre payeur règle. Une file d'attente par type de table indique qui joue ensuite, et les rapports montrent le taux d'occupation de chaque table.</p>
+      <p>Dans une salle de billard, le temps de jeu non facturé, c'est de l'argent perdu. ApixPool suit chaque table et calcule le prix selon vos règles : partie ou location à l'heure, minimum et arrondi, avec une alerte de durée. Le prix est figé au début de la partie.</p><p>À la fin, la partie va sur la note du perdant, des perdants à parts égales, de tous les joueurs ou d'un autre payeur. Une file d'attente par type de table propose le suivant à la place du perdant, et le score comme la note suivent le joueur, même à une autre table.</p>
     </div>
     <aside class="mod-price reveal">
       <span class="eyebrow">Tarif</span>
-      <strong>150 DH HT / mois</strong>
-      <small>toutes les tables incluses</small>
+      <strong>149 DH HT / mois</strong>
+      <small>inclus dans le pack Salle de jeux</small>
       <ul><li>Essai gratuit 14 jours</li><li>Sans carte bancaire</li><li>Mise en service accompagnée</li></ul>
       <a href="inscription.html?type=acces" class="btn btn--primary btn--block">Demander un accès</a>
       <a href="tarifs.html" class="mod-price__link">Voir tous les tarifs →</a>
@@ -124,49 +124,73 @@
     </div>
     <div class="fgroups">
       <div class="fgroup reveal">
-        <h3><span class="module__icon module__icon--sm c8"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 10.5v3"/></svg></span>Tarifs</h3>
-        <ul class="feature__list"><li><span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>Partie ou location à l'heure</li><li><span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>Minimum et arrondi réglables</li></ul>
+        <h3><span class="module__icon module__icon--sm c8"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 10.5v3"/></svg></span>Tables de jeu</h3>
+        <ul class="feature__list"><li><span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>Partie ou location à l'heure</li><li><span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>Minimum et arrondi</li><li><span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>Alerte de durée</li><li><span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>Prix figé au début de la partie</li></ul>
       </div>
       <div class="fgroup reveal">
-        <h3><span class="module__icon module__icon--sm c8"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 10.5v3"/></svg></span>Qui paie</h3>
-        <ul class="feature__list"><li><span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>Qui a perdu paie, ou partage, ou un autre payeur</li><li><span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>La partie va sur la bonne addition, avec les consommations</li></ul>
+        <h3><span class="module__icon module__icon--sm c8"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 10.5v3"/></svg></span>La note suit le joueur</h3>
+        <ul class="feature__list"><li><span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>Partie sur la note du perdant, des perdants à parts égales ou de tous les joueurs</li><li><span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>Ou sur la note d'un autre payeur</li><li><span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>Score et note suivent le joueur, même à une autre table</li></ul>
       </div>
       <div class="fgroup reveal">
         <h3><span class="module__icon module__icon--sm c8"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 10.5v3"/></svg></span>File d'attente</h3>
-        <ul class="feature__list"><li><span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>File d'attente par type de table</li><li><span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>Le suivant prend la place du perdant</li></ul>
+        <ul class="feature__list"><li><span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>File d'attente par type de table</li><li><span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>Le suivant est proposé à la place du perdant</li></ul>
+      </div>
+      <div class="fgroup reveal">
+        <h3><span class="module__icon module__icon--sm c8"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 10.5v3"/></svg></span>Corrections tracées</h3>
+        <ul class="feature__list"><li><span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>Durée corrigée ou partie annulée</li><li><span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>L'ancienne ligne reste visible, barrée</li></ul>
       </div>
       <div class="fgroup reveal">
         <h3><span class="module__icon module__icon--sm c8"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 10.5v3"/></svg></span>Rapports</h3>
-        <ul class="feature__list"><li><span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>Nombre de parties</li><li><span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>Taux d'occupation des tables</li><li><span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>Historique d'un client</li></ul>
+        <ul class="feature__list"><li><span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>Nombre de parties</li><li><span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>Taux d'utilisation des tables et chiffre par heure</li><li><span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>Historique billard sur la fiche client</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== RÉGLAGES ET MATÉRIEL ========== -->
+<section class="section section--soft">
+  <div class="container">
+    <div class="section__head reveal">
+      <span class="eyebrow">Réglages et matériel</span>
+      <h2>ApixPool s'adapte à votre établissement</h2>
+    </div>
+    <div class="mod-specs">
+      <div class="fgroup reveal">
+        <h3><span class="module__icon module__icon--sm c3"><svg viewBox="0 0 24 24"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg></span>Ce que vous réglez</h3>
+        <ul class="feature__list"><li><span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>Types de table : produit de partie et d'heure, minimum, arrondi, alerte, dessin</li><li><span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>Tables de la salle</li></ul>
+      </div>
+      <div class="fgroup reveal">
+        <h3><span class="module__icon module__icon--sm c4"><svg viewBox="0 0 24 24"><path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M6 14h12v7H6z"/></svg></span>Matériel</h3>
+        <ul class="feature__list"><li><span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>Aucun matériel particulier</li></ul>
       </div>
     </div>
   </div>
 </section>
 
 <!-- ========== POUR QUI ========== -->
-<section class="section section--soft">
+<section class="section">
   <div class="container">
     <div class="section__head reveal">
       <span class="eyebrow">Pour qui ?</span>
       <h2>ApixPool est fait pour vous si vous gérez…</h2>
     </div>
-    <div class="mini-grid mini-grid--3"><div class="mini reveal"><h3>Salles de billard</h3><p>Plusieurs tables et une file d'attente.</p></div><div class="mini reveal"><h3>Cafés avec billard</h3><p>Les parties et les consommations sur la même addition.</p></div><div class="mini reveal"><h3>Salles de loisirs</h3><p>Un temps de jeu facturé à la minute près.</p></div></div>
+    <div class="mini-grid mini-grid--3"><div class="mini reveal"><h3>Salles de billard</h3><p>Plusieurs tables et une file d'attente.</p></div><div class="mini reveal"><h3>Cafés avec billard</h3><p>Les parties et les consommations sur la même note.</p></div><div class="mini reveal"><h3>Salles de jeux</h3><p>Un temps de jeu facturé selon vos règles.</p></div></div>
   </div>
 </section>
 
 <!-- ========== FAQ ========== -->
-<section class="section">
+<section class="section section--soft">
   <div class="container faq-wrap">
     <div class="section__head reveal">
       <span class="eyebrow">Questions fréquentes</span>
       <h2>Vos questions sur ApixPool</h2>
     </div>
-    <div class="faq reveal"><details open><summary>Peut-on facturer à la partie et à l'heure ?</summary><p>Oui, les deux. Vous réglez aussi un minimum et un arrondi.</p></details><details><summary>Comment est géré « qui perd paie » ?</summary><p>À la fin de la partie, vous indiquez le perdant : la partie va sur son addition. Les joueurs peuvent aussi partager, ou un autre payeur peut régler.</p></details><details><summary>Les consommations vont-elles sur la même addition ?</summary><p>Oui, ApixPool est relié à la caisse ApixPOS.</p></details><details><summary>Puis-je essayer avant de m'abonner ?</summary><p>Oui. Vous pouvez tester Apixius gratuitement pendant 14 jours, sans carte bancaire. Nous vous aidons à le paramétrer avec vos produits.</p></details></div>
+    <div class="faq reveal"><details open><summary>Qui paie la partie ?</summary><p>Celui qu'on désigne à la fin : le perdant par défaut, ou un partage entre les perdants ou tous les joueurs, ou un autre payeur.</p></details><details><summary>Le prix change-t-il pendant une partie ?</summary><p>Non. Il est figé au début de la partie.</p></details><details><summary>Une partie oubliée bloque-t-elle la clôture de caisse ?</summary><p>Non. Elle avertit seulement, et la partie compte le jour où elle se termine.</p></details><details><summary>Peut-on facturer à la partie et à l'heure ?</summary><p>Oui, les deux, avec un minimum et un arrondi réglés par type de table.</p></details><details><summary>Puis-je essayer avant de m'abonner ?</summary><p>Oui. Vous pouvez tester Apixius gratuitement pendant 14 jours, sans carte bancaire. Nous vous aidons à le paramétrer avec vos produits.</p></details></div>
   </div>
 </section>
 
 <!-- ========== MODULES LIÉS ========== -->
-<section class="section section--soft">
+<section class="section">
   <div class="container">
     <div class="section__head reveal">
       <span class="eyebrow">Tout est connecté</span>
@@ -186,16 +210,16 @@
         <p>Fidélité</p>
         <span class="module__link">Découvrir <span>→</span></span>
       </a>
+      <a href="rapports-ventes-restaurant.html" class="module reveal">
+        <span class="module__icon c6"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span>
+        <h3>ApixReporting</h3>
+        <p>Rapports détaillés</p>
+        <span class="module__link">Découvrir <span>→</span></span>
+      </a>
       <a href="gestion-de-stock-restaurant.html" class="module reveal">
         <span class="module__icon c3"><svg viewBox="0 0 24 24"><path d="M21 8 12 3 3 8v8l9 5 9-5V8Z"/><path d="m3 8 9 5 9-5M12 13v8"/></svg></span>
         <h3>ApixStock</h3>
         <p>Gestion de stock</p>
-        <span class="module__link">Découvrir <span>→</span></span>
-      </a>
-      <a href="logiciel-planning-pointage-personnel.html" class="module reveal">
-        <span class="module__icon c4"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.5 3.4-5.5 6.5-5.5s5.7 2 6.5 5.5M16 4.5a3.5 3.5 0 0 1 0 7M18.5 14.8c1.6.8 2.6 2.6 3 5.2"/></svg></span>
-        <h3>ApixTeam</h3>
-        <p>Personnel</p>
         <span class="module__link">Découvrir <span>→</span></span>
       </a>
     </div>
@@ -221,7 +245,7 @@
   </div>
 </section>
 
-<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Apixius ApixPool", "applicationCategory": "BusinessApplication", "operatingSystem": "Web, Windows, Android, iOS", "description": "ApixPool, le logiciel pour salle de billard et café avec billard : partie ou location à l'heure, qui perd paie, file d'attente et taux d'occupation des tables.", "url": "https://apixius.com/logiciel-gestion-billard.html", "publisher": {"@type": "Organization", "name": "Apixius", "url": "https://apixius.com/"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Peut-on facturer à la partie et à l'heure ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui, les deux. Vous réglez aussi un minimum et un arrondi."}}, {"@type": "Question", "name": "Comment est géré « qui perd paie » ?", "acceptedAnswer": {"@type": "Answer", "text": "À la fin de la partie, vous indiquez le perdant : la partie va sur son addition. Les joueurs peuvent aussi partager, ou un autre payeur peut régler."}}, {"@type": "Question", "name": "Les consommations vont-elles sur la même addition ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui, ApixPool est relié à la caisse ApixPOS."}}, {"@type": "Question", "name": "Puis-je essayer avant de m'abonner ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. Vous pouvez tester Apixius gratuitement pendant 14 jours, sans carte bancaire. Nous vous aidons à le paramétrer avec vos produits."}}]}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://apixius.com/"}, {"@type": "ListItem", "position": 2, "name": "Solutions", "item": "https://apixius.com/solutions.html"}, {"@type": "ListItem", "position": 3, "name": "ApixPool", "item": "https://apixius.com/logiciel-gestion-billard.html"}]}]</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Apixius ApixPool", "applicationCategory": "BusinessApplication", "operatingSystem": "Web, Windows, Android, iOS", "description": "ApixPool, le logiciel pour salle de billard et café avec billard : partie ou location à l'heure, la note suit le joueur, qui perd paie, file d'attente et taux d'utilisation des tables.", "url": "https://apixius.com/logiciel-gestion-billard.html", "publisher": {"@type": "Organization", "name": "Apixius", "url": "https://apixius.com/"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Qui paie la partie ?", "acceptedAnswer": {"@type": "Answer", "text": "Celui qu'on désigne à la fin : le perdant par défaut, ou un partage entre les perdants ou tous les joueurs, ou un autre payeur."}}, {"@type": "Question", "name": "Le prix change-t-il pendant une partie ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Il est figé au début de la partie."}}, {"@type": "Question", "name": "Une partie oubliée bloque-t-elle la clôture de caisse ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Elle avertit seulement, et la partie compte le jour où elle se termine."}}, {"@type": "Question", "name": "Peut-on facturer à la partie et à l'heure ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui, les deux, avec un minimum et un arrondi réglés par type de table."}}, {"@type": "Question", "name": "Puis-je essayer avant de m'abonner ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. Vous pouvez tester Apixius gratuitement pendant 14 jours, sans carte bancaire. Nous vous aidons à le paramétrer avec vos produits."}}]}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://apixius.com/"}, {"@type": "ListItem", "position": 2, "name": "Solutions", "item": "https://apixius.com/solutions.html"}, {"@type": "ListItem", "position": 3, "name": "ApixPool", "item": "https://apixius.com/logiciel-gestion-billard.html"}]}]</script>
 
 <!-- ========== PIED DE PAGE ========== -->
 <footer class="footer">

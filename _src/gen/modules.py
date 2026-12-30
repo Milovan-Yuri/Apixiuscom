@@ -9,10 +9,13 @@ from modules_data import MODULES, COMMUN_FAQ
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 I.update({
+ 'reglages': '<path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/>',
+ 'materiel': '<path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M6 14h12v7H6z"/>',
  'kds': '<rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4M12 7c-1.5 1.5-2 2.6-2 3.6a2 2 0 0 0 4 0c0-1-.5-2.1-2-3.6Z"/>',
  'go': '<path d="M5 17a2 2 0 1 0 0 .01M19 17a2 2 0 1 0 0 .01M7 17h8l2-6h-5l-2 3H5M14 7h3l2 4"/>',
  'retail': '<path d="M6 7h12l1 14H5L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0M9 12v4M12 12v4M15 12v4"/>',
  'qr': '<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3M21 14v7h-4M17 21v-2"/>',
+ 'fin': '<rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4M16 3v3M8 3v3"/>',
  'stockpro': '<path d="M21 8 12 3 3 8v8l9 5 9-5V8Z"/><path d="m3 8 9 5 9-5M12 13v8M16.5 5.5l-9 5"/>',
 })
 BY = {m['id']: m for m in MODULES}
@@ -116,8 +119,28 @@ active: solutions
   </div>
 </section>
 
-<!-- ========== POUR QUI ========== -->
+<!-- ========== RÉGLAGES ET MATÉRIEL ========== -->
 <section class="section section--soft">
+  <div class="container">
+    <div class="section__head reveal">
+      <span class="eyebrow">Réglages et matériel</span>
+      <h2>{m['name']} s'adapte à votre établissement</h2>
+    </div>
+    <div class="mod-specs">
+      <div class="fgroup reveal">
+        <h3><span class="module__icon module__icon--sm c3">{svg('reglages')}</span>Ce que vous réglez</h3>
+        <ul class="feature__list">{''.join(f'<li><span>{CHECK}</span>{x}</li>' for x in m['settings'])}</ul>
+      </div>
+      <div class="fgroup reveal">
+        <h3><span class="module__icon module__icon--sm c4">{svg('materiel')}</span>Matériel</h3>
+        <ul class="feature__list">{''.join(f'<li><span>{CHECK}</span>{x}</li>' for x in m['hardware'])}</ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== POUR QUI ========== -->
+<section class="section">
   <div class="container">
     <div class="section__head reveal">
       <span class="eyebrow">Pour qui ?</span>
@@ -128,7 +151,7 @@ active: solutions
 </section>
 
 <!-- ========== FAQ ========== -->
-<section class="section">
+<section class="section section--soft">
   <div class="container faq-wrap">
     <div class="section__head reveal">
       <span class="eyebrow">Questions fréquentes</span>
@@ -139,7 +162,7 @@ active: solutions
 </section>
 
 <!-- ========== MODULES LIÉS ========== -->
-<section class="section section--soft">
+<section class="section">
   <div class="container">
     <div class="section__head reveal">
       <span class="eyebrow">Tout est connecté</span>
