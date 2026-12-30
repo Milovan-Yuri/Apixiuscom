@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /data/
+Disallow: /inc/
+
+Sitemap: https://apixius.com/sitemap.xml

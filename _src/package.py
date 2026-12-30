@@ -33,6 +33,8 @@ else:
 contents = {}
 if mode == 'complet':
     files.pop('coming-soon.html', None)
+    files.pop('sitemap.xml', None)  # site pas encore ouvert à Google
+    files.pop('robots.txt', None)
     files['accueil.html'] = files.pop('index.html')
     for dest, src in files.items():
         if dest.endswith('.html'):

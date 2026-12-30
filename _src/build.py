@@ -8,6 +8,7 @@ title: Titre de l'onglet
 description: Description pour Google
 active: accueil|solutions|tarifs|services|contact
 css: fichier.css (optionnel)
+Les pages modules sont générées par _src/gen/modules.py (à lancer avant ce script).
 js: fichier.js (optionnel)
 -->
 """
@@ -32,6 +33,7 @@ for page in sorted((SRC / 'pages').glob('*.html')):
             .replace('{{title}}', meta['title'])
             .replace('{{description}}', meta['description'])
             .replace('{{extra_css}}', extra_css)
+            .replace('{{canonical}}', 'https://apixius.com/' + ('' if page.name == 'index.html' else page.name))
             + header + body + partial('footer.html').replace('{{extra_js}}', extra_js))
     (ROOT / page.name).write_text(html, encoding='utf-8')
     print('ok', page.name)
