@@ -62,6 +62,14 @@ M = [
      "Commande en ligne sans commission, heure différée", "Commandes des plateformes saisies, commission dans les rapports"],
   who='Restaurants, snacks, pizzerias, dark kitchens',
   t=tags('En option : 100 DH / mois'), rows=[]),
+ dict(id='kiosk', ic='kiosk', c='c8', name='ApixKiosk', sub='Borne de commande',
+  h='La borne de commande en libre-service',
+  p="Le client choisit ses plats sur un écran tactile, paie au comptoir et reçoit un numéro d'appel. La borne lit la carte de la caisse en direct.",
+  f=["Carte avec photos, options et menus étape par étape, en arabe de droite à gauche", "Bon « À payer » avec numéro : rien n'est une vente avant le paiement",
+     "Écran d'appel « En préparation » et « Prêt » sur une télévision", "Propositions de vente : passer en menu, ajouter une boisson",
+     "Fidélité ApixClub et produits « Épuisé »"],
+  who='Fast-foods, snacks, cafés, boulangeries, food courts',
+  t='', rows=[('Commande 42', 'Sur place · 2 menus · à payer au comptoir'), ('Commande 41', 'À emporter · en préparation'), ('Commande 40', 'Prête · appelée sur l\'écran')]),
  dict(group='Stock & commerce', gtext="Chaque vente met à jour votre stock, du simple suivi jusqu'aux achats fournisseurs.",
   id='stock', ic='stock', c='c3', name='ApixStock', sub='Stock simple', shot='stock',
   h="Sachez toujours ce qu'il vous reste",
@@ -112,6 +120,14 @@ M = [
      "Rapports : parties, taux d'occupation, historique d'un client"],
   who='Salles de billard, cafés avec billard',
   t=tags('En option : 150 DH / mois', 'Toutes les tables incluses'), rows=[]),
+ dict(id='bowl', ic='bowl', c='c2', name='ApixBowl', sub='Bowling et loisirs',
+  h='Les pistes de bowling dans la caisse',
+  p="Pistes de bowling et salles louées à l'heure (karaoké, PS5, réalité virtuelle) : ouverture, parties, chaussures, réservations, anniversaires et contrôle du soir.",
+  f=["Pistes sur le plan de salle, états calculés tout seuls", "Ouverture sur un écran : joueurs, parties ou durée, chaussures par pointure",
+     "Réservations en ligne sans doublon, ApixBook compris", "Anniversaires et entreprises : devis, dossier d'événement, fiche du jour",
+     "Contrôle du soir : parties comptées et parties vendues"],
+  who='Bowlings, complexes de loisirs, hôtels et golfs',
+  t='', rows=[('Piste 3', 'En jeu · 5 joueurs · fin prévue 19:40'), ('Piste 4', 'Réservée · 20:00 · anniversaire'), ('Karaoké 1', "À l'heure · 45 min restantes")]),
  dict(group='Clients, équipe & pilotage', gtext="Vos clients, votre équipe et vos chiffres, au même endroit que votre activité.",
   id='club', ic='fidelite', c='c7', name='ApixClub', sub='Fidélité',
   h='Faites revenir vos clients',
@@ -175,7 +191,7 @@ def visual(m):
 
 out = [f'''<!--
 title: Solutions – ApixPOS, ApixKDS, ApixStock, ApixStay, ApixPool… | Apixius
-description: Tous les modules d'Apixius : caisse, écran de cuisine, commande par QR code, livraison, stock, commerce, hôtel, réservations, billard, fidélité, personnel, rapports et comptabilité.
+description: Tous les modules d'Apixius : caisse, écran de cuisine, commande par QR code, livraison, stock, commerce, hôtel, réservations, billard, bowling, borne de commande, fidélité, personnel, rapports et comptabilité.
 active: solutions
 -->''']
 out.append(page_hero('Nos solutions',
@@ -199,7 +215,8 @@ METIERS = [
  ('resto', 'c7', 'Restaurant & café', ['caisse', 'kds', 'order', 'go', 'club'], 'Caisse, écran de cuisine, QR code à table et livraison.'),
  ('retail', 'c5', 'Commerce & boutique', ['caisse', 'retail', 'stock', 'club'], 'Codes-barres, variantes et stock à jour à chaque vente.'),
  ('hotel', 'c3', 'Hôtel & riad', ['stay', 'book', 'caisse', 'order'], 'Chambres, réservations, et restaurant relié à la note.'),
- ('billard', 'c8', 'Salle de billard', ['pool', 'caisse', 'team', 'stock'], 'Temps de jeu chronométré et consommations sur la même note.'),
+ ('bowl', 'c8', 'Bowling & loisirs', ['bowl', 'pool', 'caisse', 'club'], 'Pistes, billard, karaoké et consommations sur la même note.'),
+ ('kiosk', 'c2', 'Fast-food & snack', ['caisse', 'kiosk', 'kds', 'club'], 'Borne de commande, écran de cuisine et numéro d\'appel.'),
 ]
 names = {m['id']: m['name'] for m in M}
 cards = ''

@@ -29,6 +29,7 @@ MODS = [  # (id, libellé, prix)
  ('kds', 'ApixKDS (écran de cuisine)', 149), ('order', 'ApixOrder (QR code)', 149), ('go', 'ApixGo (emporter et livraison)', 199),
  ('club', 'ApixClub (fidélité)', 149), ('book', 'ApixBook (réservations)', 99), ('team', 'ApixTeam (personnel)', 199),
  ('fin', 'ApixFin (comptabilité)', 199), ('retail', 'ApixRetail (boutique)', 149), ('pool', 'ApixPool (billard)', 149),
+ ('kiosk', 'ApixKiosk (par borne, 149 DH dès la 3e)', 199), ('bowl', 'ApixBowl (bowling, ApixBook compris)', 499),
 ]
 P = {i: p for i, _, p in MODS}
 

@@ -765,3 +765,5 @@ a.info:hover { box-shadow: var(--shadow); transform: translateX(4px); }
 .hotel__price--3 strong { font-size: 26px; }
 @media (max-width: 1080px) { .pricing--2 { grid-template-columns: 1fr; } }
 .hotel__price--3 .per { display: block; margin-top: 2px; }
+.metiers { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+@media (max-width: 560px) { .metiers { grid-template-columns: 1fr; } }

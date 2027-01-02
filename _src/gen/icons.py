@@ -33,6 +33,8 @@ I.update({
  'qr': '<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3M21 14v7h-4M17 21v-2"/>',
  'stockpro': '<path d="M21 8 12 3 3 8v8l9 5 9-5V8Z"/><path d="m3 8 9 5 9-5M12 13v8M16.5 5.5l-9 5"/>',
  'fin': '<rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4M16 3v3M8 3v3"/>',
+ 'bowl': '<circle cx="12" cy="13" r="8"/><circle cx="10" cy="10" r="1"/><circle cx="13.5" cy="9.5" r="1"/><circle cx="12" cy="13" r="1"/>',
+ 'kiosk': '<rect x="6" y="2" width="12" height="15" rx="2"/><path d="M9 21h6M12 17v4M9 7h6M9 11h4"/>',
  'resto': '<path d="M7 3v8a2 2 0 0 0 2 2v8M11 3v8a2 2 0 0 1-2 2M17 21V3c-2 1-3 4-3 8h3"/>',
 })
 
