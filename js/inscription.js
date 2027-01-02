@@ -11,6 +11,11 @@ const params = new URLSearchParams(location.search);
 const type = params.get('type');
 if (type && form.querySelector(`input[name=type][value="${type}"]`)) form.querySelector(`input[name=type][value="${type}"]`).checked = true;
 if (params.get('pack')) packSelect.value = params.get('pack');
+// Module pré-coché : inscription.html?module=ApixBowl
+if (params.get('module')) {
+  const box = [...form.querySelectorAll('input[name="modules[]"]')].find(i => i.value === params.get('module'));
+  if (box) box.checked = true;
+}
 
 const sync = () => {
   const t = form.querySelector('input[name=type]:checked').value;

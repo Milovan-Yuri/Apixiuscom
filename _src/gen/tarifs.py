@@ -57,7 +57,7 @@ def postes(full, pos):
 def plan(key, name, desc, full, pos, mods, pack, featured):
     total = BASE + full * POSTE_COMPLET + pos * POSTE_CAISSE + sum(P[m] for m in mods)
     lis = [f'<li>ApixPOS : caisse, plan de salle, rapport Z</li>', f'<li>{postes(full, pos)}</li>']
-    lis += [f'<li><a href="{BY[m]["slug"]}.html">{BY[m]["name"]}</a> · {BY[m]["badge"][0].lower() + BY[m]["badge"][1:]}</li>' for m in mods]
+    lis += [f'<li><a href="{BY[m]["slug"]}.html">{BY[m]["name"]}</a> · {BY[m]["badge"][0].lower() + BY[m]["badge"][1:]}{" <em>(à venir, inclus dès son lancement)</em>" if BY[m].get("soon") else ""}</li>' for m in mods]
     cls = 'plan plan--featured' if featured else 'plan'
     btn = 'btn--white' if featured else 'btn--ghost-dark'
     save = f'<p class="plan__save{"" if featured else " plan__save--dark"}">Module par module : <s>{fmt(total)}</s> · {fmt(total - pack)} économisés chaque mois</p>'
@@ -84,7 +84,9 @@ base_opts = ''.join([
   option('phone', 'c3', 'Poste caisse (caisse, tablette, téléphone ou écran de cuisine)', fmt(POSTE_CAISSE)),
   option('setup', 'c6', 'Serveur de secours local (bascule automatique)', fmt(SECOURS)),
 ])
-mod_opts = ''.join(option(BY[i]['ic'], BY[i]['c'], lab, fmt(p), BY[i]['slug'] + '.html') for i, lab, p in MODS)
+mod_opts = ''.join(option(BY[i]['ic'], BY[i]['c'], lab, fmt(p), BY[i]['slug'] + '.html') for i, lab, p in MODS if not BY[i].get('soon'))
+SOON = [m for m in MODULES if m.get('soon')]
+soon_opts = ''.join(f'<div class="option option--soon"><span class="module__icon module__icon--sm {m["c"]}">{svg(m["ic"])}</span><span><a href="{m["slug"]}.html">{m["name"]} ({m["badge"][0].lower() + m["badge"][1:]})</a></span><strong>À venir</strong></div>' for m in SOON)
 mod_opts += option('multi', 'c8', 'Espace groupe (par restaurant relié)', fmt(GROUPE))
 tiers = ''.join(f'<div>{price(p)}{PER}<small>{"jusqu" if k == 0 else "de " + str(HOTEL[k-1][0] + 1) + " à"}{"’à" if k == 0 else ""} {n} chambres</small></div>'
                 for k, (n, p) in enumerate(HOTEL))
@@ -163,6 +165,9 @@ js: tarifs.js
     <div class="options reveal">{base_opts}</div>
     <h3 class="options__title reveal">Les modules</h3>
     <div class="options reveal">{mod_opts}</div>
+    <h3 class="options__title reveal">Bientôt disponibles</h3>
+    <p class="options__note reveal">Ces modules sont en cours de finalisation : leur tarif sera communiqué au lancement. <a href="inscription.html?type=acces">Soyez prévenu en premier →</a></p>
+    <div class="options reveal">{soon_opts}</div>
   </div>
 </section>
 

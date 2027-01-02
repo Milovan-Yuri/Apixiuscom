@@ -23,7 +23,14 @@ CHECK = svg('check')
 esc = lambda s: html.escape(s, quote=True)
 
 def faq_items(m):
-    return [COMMUN_FAQ[q] if isinstance(q, str) else q for q in m['faq']]
+    soon = (f"Quand {m['name']} sera-t-il disponible ?",
+            f"{m['name']} est en cours de finalisation et n'est pas encore ouvert à la vente. Laissez vos coordonnées : vous serez prévenu dès son lancement, avec son tarif.")
+    out = []
+    for q in m['faq']:
+        if q == 'essai' and m.get('soon'): out.append(soon)
+        else: out.append(COMMUN_FAQ[q] if isinstance(q, str) else q)
+    if m.get('soon') and soon not in out: out.append(soon)
+    return out
 
 def shots(m):
     if not m['shots']:
@@ -61,7 +68,7 @@ def page(m):
       <a href="{BY[i]['slug']}.html" class="module reveal">
         <span class="module__icon {BY[i]['c']}">{svg(BY[i]['ic'])}</span>
         <h3>{BY[i]['name']}</h3>
-        <p>{BY[i]['badge']}</p>
+        <p>{BY[i]['badge']}{' · <em class="soon-tag">à venir</em>' if BY[i].get('soon') else ''}</p>
         <span class="module__link">Découvrir <span>→</span></span>
       </a>''' for i in m['links'])
     faq_html = ''.join(f'<details{" open" if k == 0 else ""}><summary>{q}</summary><p>{a}</p></details>' for k, (q, a) in enumerate(faqs))
@@ -78,9 +85,27 @@ def page(m):
         {"@type": "ListItem", "position": 2, "name": "Solutions", "item": "https://apixius.com/solutions.html"},
         {"@type": "ListItem", "position": 3, "name": m['name'], "item": f"https://apixius.com/{m['slug']}.html"}]},
     ]
-    hero = page_hero(m['badge'], m['h1'], m['lead'],
+    hero = page_hero(('À venir · ' if m.get('soon') else '') + m['badge'], m['h1'], m['lead'],
                      f'<a href="solutions.html">Solutions</a><span>/</span><span>{m["name"]}</span>')
     intro = ''.join(f'<p>{p}</p>' for p in m['intro'])
+    if m.get('soon'):
+        aside = f'''<aside class="mod-price mod-price--soon reveal">
+      <span class="eyebrow">Bientôt disponible</span>
+      <strong>Lancement à venir</strong>
+      <small>{m['name']} n'est pas encore ouvert à la vente. Laissez vos coordonnées pour être prévenu en premier.</small>
+      <ul><li>Prévenu dès le lancement</li><li>Tarif communiqué au lancement</li><li>Sans engagement</li></ul>
+      <a href="inscription.html?type=acces&amp;module={m['name']}" class="btn btn--primary btn--block">Être prévenu du lancement</a>
+      <a href="solutions.html" class="mod-price__link">Voir les modules disponibles →</a>
+    </aside>'''
+    else:
+        aside = f'''<aside class="mod-price reveal">
+      <span class="eyebrow">Tarif</span>
+      <strong>{price_main}</strong>
+      <small>{price_sub}</small>
+      <ul><li>Essai gratuit 14 jours</li><li>Sans carte bancaire</li><li>Mise en service accompagnée</li></ul>
+      <a href="inscription.html?type=acces" class="btn btn--primary btn--block">Demander un accès</a>
+      <a href="tarifs.html" class="mod-price__link">Voir tous les tarifs →</a>
+    </aside>'''
     return f'''<!--
 title: {m['title']}
 description: {m['desc']}
@@ -96,14 +121,7 @@ active: solutions
       <h2>Pourquoi choisir {m['name']} ?</h2>
       {intro}
     </div>
-    <aside class="mod-price reveal">
-      <span class="eyebrow">Tarif</span>
-      <strong>{price_main}</strong>
-      <small>{price_sub}</small>
-      <ul><li>Essai gratuit 14 jours</li><li>Sans carte bancaire</li><li>Mise en service accompagnée</li></ul>
-      <a href="inscription.html?type=acces" class="btn btn--primary btn--block">Demander un accès</a>
-      <a href="tarifs.html" class="mod-price__link">Voir tous les tarifs →</a>
-    </aside>
+    {aside}
   </div>
 </section>
 {shots(m)}
@@ -112,7 +130,7 @@ active: solutions
   <div class="container">
     <div class="section__head reveal">
       <span class="eyebrow">Fonctionnalités</span>
-      <h2>Tout ce que fait {m['name']}</h2>
+      <h2>{'Ce que fera ' if m.get('soon') else 'Tout ce que fait '}{m['name']}</h2>
     </div>
     <div class="fgroups">{groups}
     </div>
@@ -183,7 +201,7 @@ for m in MODULES:
     print('ok', m['slug'])
 
 # plan du site
-pages = ['', 'solutions.html', 'tarifs.html', 'services.html', 'contact.html', 'inscription.html'] + [m['slug'] + '.html' for m in MODULES]
+pages = ['', 'solutions.html', 'logiciel-village-loisirs-camping.html', 'tarifs.html', 'services.html', 'contact.html', 'inscription.html'] + [m['slug'] + '.html' for m in MODULES]
 xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + \
       ''.join(f'  <url><loc>https://apixius.com/{p}</loc></url>\n' for p in pages) + '</urlset>\n'
 open(os.path.join(ROOT, 'sitemap.xml'), 'w').write(xml)

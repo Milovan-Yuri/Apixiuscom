@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paiement de l'addition par QR code et liaison TPE – ApixTap | Apixius</title>
+  <meta name="description" content="ApixTap, le paiement relié à la caisse : le client scanne le QR code de l'addition et paie tout, sa part ou un montant libre sur son téléphone, avec pourboire. La caisse envoie aussi le montant au terminal de paiement.">
+  <link rel="canonical" href="https://apixius.com/paiement-qr-code-addition-restaurant.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Apixius">
+  <meta property="og:title" content="Paiement de l'addition par QR code et liaison TPE – ApixTap | Apixius">
+  <meta property="og:description" content="ApixTap, le paiement relié à la caisse : le client scanne le QR code de l'addition et paie tout, sa part ou un montant libre sur son téléphone, avec pourboire. La caisse envoie aussi le montant au terminal de paiement.">
+  <meta property="og:url" content="https://apixius.com/paiement-qr-code-addition-restaurant.html">
+  <meta property="og:image" content="https://apixius.com/img/icon-512.png">
+  <meta property="og:locale" content="fr_MA">
+  <meta name="theme-color" content="#3a5be2">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ========== EN-TÊTE ========== -->
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="index.html" class="logo" aria-label="Apixius, accueil">
+      <img class="logo__img logo__img--light" src="img/logo-apixius-blanc.png" alt="Apixius" width="151" height="40">
+      <img class="logo__img logo__img--dark" src="img/logo-apixius.png" alt="" width="151" height="40" aria-hidden="true">
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <a href="index.html" data-nav="accueil">Accueil</a>
+      <a href="solutions.html" data-nav="solutions" class="active">Solutions</a>
+      <a href="logiciel-village-loisirs-camping.html" data-nav="onesystem">OneSystem</a>
+      <a href="tarifs.html" data-nav="tarifs">Tarifs</a>
+      <a href="services.html" data-nav="services">Services</a>
+      <a href="contact.html" data-nav="contact">Contact</a>
+      <div class="nav__mobile-actions">
+        <a href="inscription.html" class="btn btn--ghost-dark">Connexion</a>
+        <a href="inscription.html" class="btn btn--primary">Demander un accès</a>
+      </div>
+    </nav>
+
+    <div class="header__actions">
+      <a href="inscription.html" class="header__login">Connexion</a>
+      <a href="inscription.html" class="btn btn--white">Demander un accès</a>
+    </div>
+
+    <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+<!-- ========== BANNIÈRE ========== -->
+<section class="hero page-hero">
+  <div class="hero__blob hero__blob--1"></div>
+  <div class="hero__blob hero__blob--2"></div>
+  <canvas class="particles" id="particles" aria-hidden="true"></canvas>
+  <div class="shapes" aria-hidden="true">
+    <span class="shape s-tri" data-depth="0.6" style="top:22%;left:6%"><svg viewBox="0 0 40 40"><path d="M20 5 36 33H4Z"/></svg></span>
+    <span class="shape s-ring" data-depth="0.3" style="top:68%;left:22%"></span>
+    <span class="shape s-cross" data-depth="0.8" style="top:26%;right:12%"><svg viewBox="0 0 30 30"><path d="M15 3v24M3 15h24"/></svg></span>
+    <span class="shape s-wave" data-depth="0.5" style="top:70%;right:20%"><svg viewBox="0 0 80 20"><path d="M2 10c8-10 14-10 19 0s11 10 19 0 14-10 19 0 11 10 19 0"/></svg></span>
+    <span class="shape s-dots" data-depth="0.25" style="top:30%;right:3%"></span>
+    <span class="shape s-circle" data-depth="0.4" style="top:18%;left:40%"></span>
+  </div>
+  <div class="container page-hero__inner reveal">
+    <nav class="crumbs" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a><span>/</span><a href="solutions.html">Solutions</a><span>/</span><span>ApixTap</span></nav>
+    <span class="badge">À venir · Paiement</span>
+    <h1>Le paiement de l'addition par QR code, et la caisse reliée au terminal de paiement</h1>
+    <p>Avec ApixTap, le client scanne le QR code imprimé sur l'addition et paie sur son téléphone : tout, sa part ou un montant libre, avec un pourboire pour le serveur. Et la caisse envoie le montant directement au terminal de paiement.</p>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 64 C240 120 480 0 720 40 C960 80 1200 120 1440 56 V120 H0 Z" fill="#fff"/>
+  </svg>
+</section>
+
+<!-- ========== INTRODUCTION ========== -->
+<section class="section mod-intro">
+  <div class="container mod-intro__inner">
+    <div class="reveal">
+      <span class="module__icon c3"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4M16 14.5a2.5 2.5 0 0 1 0 1M18 13.5a4 4 0 0 1 0 3"/></svg></span>
+      <span class="eyebrow">ApixTap · Paiement</span>
+      <h2>Pourquoi choisir ApixTap ?</h2>
+      <p>Attendre l'addition, puis le terminal, puis la monnaie : c'est souvent le moment le plus long du repas. Avec ApixTap, un QR code est imprimé sur l'addition. Le client voit sa note et paie tout, une part (pour 2, 3 ou 4 personnes) ou un montant libre, avec un pourboire réglable qui va au serveur de la table.</p><p>La carte est saisie sur la page sécurisée du prestataire de paiement : Apixius ne voit jamais le numéro de carte. Un paiement ne compte qu'après la confirmation du prestataire, puis il devient un paiement ordinaire, avec son ticket, sa TVA et sa place dans le Z. Les mêmes mécanismes serviront à la borne ApixKiosk et aux billets en ligne d'ApixPass.</p>
+    </div>
+    <aside class="mod-price mod-price--soon reveal">
+      <span class="eyebrow">Bientôt disponible</span>
+      <strong>Lancement à venir</strong>
+      <small>ApixTap n'est pas encore ouvert à la vente. Laissez vos coordonnées pour être prévenu en premier.</small>
+      <ul><li>Prévenu dès le lancement</li><li>Tarif communiqué au lancement</li><li>Sans engagement</li></ul>
+      <a href="inscription.html?type=acces&amp;module=ApixTap" class="btn btn--primary btn--block">Être prévenu du lancement</a>
+      <a href="solutions.html" class="mod-price__link">Voir les modules disponibles →</a>
+    </aside>
+  </div>
+</section>
+
+<!-- ========== FONCTIONNALITÉS ========== -->
+<section class="section">
+  <div class="container">
+    <div class="section__head reveal">
+      <span class="eyebrow">Fonctionnalités</span>
+      <h2>Ce que fera ApixTap</h2>
+    </div>
+    <div class="fgroups">
+      <div class="fgroup reveal">
+        <h3><span class="module__icon module__icon--sm c3"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4M16 14.5a2.5 2.5 0 0 1 0 1M18 13.5a4 4 0 0 1 0 3"/></svg></span>Payer l'addition sur son téléphone</h3>
+        <ul class="feature__list"><li><span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>QR code imprimé sur l'addition</li><li><span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>Paiement de tout, d'une part (2, 3, 4 personnes) ou d'un montant libre</li><li><span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>Pourboire réglable, versé au serveur de la table</li></ul>
+      </div>
+      <div class="fgroup reveal">
+        <h3><span class="module__icon module__icon--sm c3"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4M16 14.5a2.5 2.5 0 0 1 0 1M18 13.5a4 4 0 0 1 0 3"/></svg></span>Sécurité</h3>
+        <ul class="feature__list"><li><span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>Carte saisie sur la page sécurisée du prestataire : Apixius ne la voit jamais</li><li><span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>Paiement compté seulement après la confirmation signée du prestataire</li><li><span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>Deux téléphones sur la même addition : la part de chacun est réservée 10 minutes</li><li><span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>Une addition payée deux fois est remboursée automatiquement</li></ul>
+      </div>
+      <div class="fgroup reveal">
+        <h3><span class="module__icon module__icon--sm c3"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4M16 14.5a2.5 2.5 0 0 1 0 1M18 13.5a4 4 0 0 1 0 3"/></svg></span>Caisse reliée au terminal</h3>
+        <ul class="feature__list"><li><span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>La caisse envoie le montant au terminal de paiement</li><li><span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>Une réponse perdue n'est jamais prise pour un refus ni débitée deux fois</li></ul>
+      </div>
+      <div class="fgroup reveal">
+        <h3><span class="module__icon module__icon--sm c3"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4M16 14.5a2.5 2.5 0 0 1 0 1M18 13.5a4 4 0 0 1 0 3"/></svg></span>Dans tout Apixius</h3>
+        <ul class="feature__list"><li><span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>Paiement ordinaire : ticket, TVA et Z</li><li><span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>Paiement à la borne ApixKiosk</li><li><span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>Billets en ligne ApixPass</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== RÉGLAGES ET MATÉRIEL ========== -->
+<section class="section section--soft">
+  <div class="container">
+    <div class="section__head reveal">
+      <span class="eyebrow">Réglages et matériel</span>
+      <h2>ApixTap s'adapte à votre établissement</h2>
+    </div>
+    <div class="mod-specs">
+      <div class="fgroup reveal">
+        <h3><span class="module__icon module__icon--sm c3"><svg viewBox="0 0 24 24"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg></span>Ce que vous réglez</h3>
+        <ul class="feature__list"><li><span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>Parts proposées et montant libre</li><li><span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>Pourboire proposé au client</li><li><span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>Prestataire de paiement et terminal relié</li></ul>
+      </div>
+      <div class="fgroup reveal">
+        <h3><span class="module__icon module__icon--sm c4"><svg viewBox="0 0 24 24"><path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M6 14h12v7H6z"/></svg></span>Matériel</h3>
+        <ul class="feature__list"><li><span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>Le téléphone du client</li><li><span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>Le terminal de paiement du prestataire, relié à la caisse</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== POUR QUI ========== -->
+<section class="section">
+  <div class="container">
+    <div class="section__head reveal">
+      <span class="eyebrow">Pour qui ?</span>
+      <h2>ApixTap est fait pour vous si vous gérez…</h2>
+    </div>
+    <div class="mini-grid mini-grid--3"><div class="mini reveal"><h3>Restaurants</h3><p>L'addition réglée sans attendre le terminal.</p></div><div class="mini reveal"><h3>Cafés et terrasses</h3><p>Chacun paie sa part depuis son téléphone.</p></div><div class="mini reveal"><h3>Fast-foods et bornes</h3><p>Le paiement par carte à la borne.</p></div></div>
+  </div>
+</section>
+
+<!-- ========== FAQ ========== -->
+<section class="section section--soft">
+  <div class="container faq-wrap">
+    <div class="section__head reveal">
+      <span class="eyebrow">Questions fréquentes</span>
+      <h2>Vos questions sur ApixTap</h2>
+    </div>
+    <div class="faq reveal"><details open><summary>Apixius voit-il le numéro de carte du client ?</summary><p>Non. La carte est saisie sur la page sécurisée du prestataire de paiement. Apixius garde au plus les 4 derniers chiffres.</p></details><details><summary>Deux clients peuvent-ils payer la même addition en même temps ?</summary><p>Oui. La part de chacun est réservée pendant 10 minutes, et une addition payée deux fois est remboursée automatiquement.</p></details><details><summary>Avec quelles banques ApixTap fonctionnera-t-il ?</summary><p>La liaison avec les prestataires marocains est en préparation. Le lancement se fera dès la signature du premier contrat.</p></details><details><summary>Quand ApixTap sera-t-il disponible ?</summary><p>ApixTap est en cours de finalisation et n'est pas encore ouvert à la vente. Laissez vos coordonnées : vous serez prévenu dès son lancement, avec son tarif.</p></details></div>
+  </div>
+</section>
+
+<!-- ========== MODULES LIÉS ========== -->
+<section class="section">
+  <div class="container">
+    <div class="section__head reveal">
+      <span class="eyebrow">Tout est connecté</span>
+      <h2>À associer avec ApixTap</h2>
+      <p>Les modules d'Apixius partagent les mêmes données : ajoutez-les quand vous en avez besoin.</p>
+    </div>
+    <div class="modules modules--4">
+      <a href="logiciel-caisse-restaurant.html" class="module reveal">
+        <span class="module__icon c1"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M7 20h10M12 16v4M7 9h4"/></svg></span>
+        <h3>ApixPOS</h3>
+        <p>Caisse enregistreuse</p>
+        <span class="module__link">Découvrir <span>→</span></span>
+      </a>
+      <a href="borne-de-commande-restaurant.html" class="module reveal">
+        <span class="module__icon c8"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="15" rx="2"/><path d="M9 21h6M12 17v4M9 7h6M9 11h4"/></svg></span>
+        <h3>ApixKiosk</h3>
+        <p>Borne de commande · <em class="soon-tag">à venir</em></p>
+        <span class="module__link">Découvrir <span>→</span></span>
+      </a>
+      <a href="billetterie-club-beach-club-qr-code.html" class="module reveal">
+        <span class="module__icon c5"><svg viewBox="0 0 24 24"><path d="M3 8a2 2 0 0 0 2-2h14a2 2 0 0 0 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 0-2 2H5a2 2 0 0 0-2-2v-2a2 2 0 0 0 0-4V8Z"/><path d="M14 6v12" stroke-dasharray="2 2"/></svg></span>
+        <h3>ApixPass</h3>
+        <p>Billetterie · <em class="soon-tag">à venir</em></p>
+        <span class="module__link">Découvrir <span>→</span></span>
+      </a>
+      <a href="commande-qr-code-restaurant.html" class="module reveal">
+        <span class="module__icon c2"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3M21 14v7h-4M17 21v-2"/></svg></span>
+        <h3>ApixOrder</h3>
+        <p>Menu QR code</p>
+        <span class="module__link">Découvrir <span>→</span></span>
+      </a>
+    </div>
+    <div class="modules__more reveal"><a href="solutions.html" class="btn btn--ghost-dark">Voir tous les modules</a></div>
+  </div>
+</section>
+
+<!-- ========== APPEL À L'ACTION ========== -->
+<section class="cta">
+  <div class="container">
+    <div class="cta__box reveal">
+      <div class="cta__blob"></div>
+      <span class="shape s-ring deco" style="top:20%;left:6%"></span>
+      <span class="shape s-cross deco" style="bottom:18%;right:8%"><svg viewBox="0 0 30 30"><path d="M15 3v24M3 15h24"/></svg></span>
+      <span class="shape s-tri deco" style="top:14%;right:22%"><svg viewBox="0 0 40 40"><path d="M20 5 36 33H4Z"/></svg></span>
+      <h2>Prêt à simplifier votre gestion ?</h2>
+      <p>Testez Apixius gratuitement, sans carte bancaire, ou demandez une démo adaptée à votre établissement.</p>
+      <div class="hero__cta">
+        <a href="inscription.html" class="btn btn--white btn--lg">Demander un accès</a>
+        <a href="inscription.html?type=devis" class="btn btn--outline-white btn--lg">Demander un devis</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Apixius ApixTap", "applicationCategory": "BusinessApplication", "operatingSystem": "Web, Windows, Android, iOS", "description": "ApixTap, le paiement relié à la caisse : le client scanne le QR code de l'addition et paie tout, sa part ou un montant libre sur son téléphone, avec pourboire. La caisse envoie aussi le montant au terminal de paiement.", "url": "https://apixius.com/paiement-qr-code-addition-restaurant.html", "publisher": {"@type": "Organization", "name": "Apixius", "url": "https://apixius.com/"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Apixius voit-il le numéro de carte du client ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. La carte est saisie sur la page sécurisée du prestataire de paiement. Apixius garde au plus les 4 derniers chiffres."}}, {"@type": "Question", "name": "Deux clients peuvent-ils payer la même addition en même temps ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. La part de chacun est réservée pendant 10 minutes, et une addition payée deux fois est remboursée automatiquement."}}, {"@type": "Question", "name": "Avec quelles banques ApixTap fonctionnera-t-il ?", "acceptedAnswer": {"@type": "Answer", "text": "La liaison avec les prestataires marocains est en préparation. Le lancement se fera dès la signature du premier contrat."}}, {"@type": "Question", "name": "Quand ApixTap sera-t-il disponible ?", "acceptedAnswer": {"@type": "Answer", "text": "ApixTap est en cours de finalisation et n'est pas encore ouvert à la vente. Laissez vos coordonnées : vous serez prévenu dès son lancement, avec son tarif."}}]}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://apixius.com/"}, {"@type": "ListItem", "position": 2, "name": "Solutions", "item": "https://apixius.com/solutions.html"}, {"@type": "ListItem", "position": 3, "name": "ApixTap", "item": "https://apixius.com/paiement-qr-code-addition-restaurant.html"}]}]</script>
+
+<!-- ========== PIED DE PAGE ========== -->
+<footer class="footer">
+  <div class="container footer__grid">
+    <div class="footer__brand">
+      <a href="index.html" class="logo" aria-label="Apixius, accueil">
+        <img class="logo__img" src="img/logo-apixius-blanc.png" alt="Apixius" width="151" height="40">
+      </a>
+      <p>L'ERP SaaS tout-en-un pour piloter votre établissement : caisse, stock, cuisine, QR code, hôtel, billard et plus encore.</p>
+    </div>
+    <div>
+      <h4>Solutions</h4>
+      <a href="logiciel-caisse-restaurant.html">ApixPOS</a>
+      <a href="gestion-de-stock-restaurant.html">ApixStock</a>
+      <a href="ecran-cuisine-kds.html">ApixKDS</a>
+      <a href="commande-qr-code-restaurant.html">ApixOrder</a>
+      <a href="programme-fidelite-clients.html">ApixClub</a>
+      <a href="logiciel-planning-pointage-personnel.html">ApixTeam</a>
+      <a href="logiciel-gestion-hotel-riad.html">ApixStay</a>
+      <a href="logiciel-gestion-billard.html">ApixPool</a>
+    </div>
+    <div>
+      <h4>Apixius</h4>
+      <a href="logiciel-village-loisirs-camping.html">OneSystem</a>
+          <a href="tarifs.html">Tarifs</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+      <a href="inscription.html">Connexion</a>
+      <a href="inscription.html?type=devis">Demander un devis</a>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <a href="mailto:contact@apixius.com">contact@apixius.com</a>
+      <a href="contact.html">Formulaire de contact</a>
+    </div>
+  </div>
+  <div class="container footer__bottom">
+    <span>© <span id="year">2026</span> Apixius. Tous droits réservés.</span>
+    <div><a href="mentions-legales.html">Mentions légales</a><a href="confidentialite.html">Confidentialité</a><a href="cgv.html">CGV</a></div>
+  </div>
+</footer>
+
+<a href="#" class="to-top" id="toTop" aria-label="Revenir en haut"><svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
+
+<script src="js/main.js"></script>
+</body>
+</html>

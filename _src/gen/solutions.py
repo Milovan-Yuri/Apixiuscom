@@ -128,6 +128,13 @@ M = [
      "Contrôle du soir : parties comptées et parties vendues"],
   who='Bowlings, complexes de loisirs, hôtels et golfs',
   t='', rows=[('Piste 3', 'En jeu · 5 joueurs · fin prévue 19:40'), ('Piste 4', 'Réservée · 20:00 · anniversaire'), ('Karaoké 1', "À l'heure · 45 min restantes")]),
+ dict(id='pass', ic='pass', c='c5', name='ApixPass', sub='Billetterie',
+  h="L'entrée et le bar sur le même billet",
+  p="Le client paie son entrée à la porte et reçoit un billet avec un QR code, qui paie ensuite ses consommations au bar ou à table.",
+  f=["Billets par formule vendus à la porte, imprimés ou envoyés sur le téléphone", "Contrôle à l'entrée : écran vert ou rouge",
+     "Montant à consommer déduit de la note au bar", "L'argent compté une seule fois : avance, puis vente"],
+  who='Clubs, beach clubs, piscines, rooftops, parcs de jeux',
+  t='', rows=[('Entrée + 150', 'Billet n° 218 · reste 90 DH'), ('Entrée + 1 conso', 'Billet n° 219 · entré à 23:42'), ('Contrôle', 'Déjà entré · 23:15')]),
  dict(group='Clients, équipe & pilotage', gtext="Vos clients, votre équipe et vos chiffres, au même endroit que votre activité.",
   id='club', ic='fidelite', c='c7', name='ApixClub', sub='Fidélité',
   h='Faites revenir vos clients',
@@ -161,11 +168,23 @@ M = [
      "TVA à déclarer, résultat du mois et budget comparé au réalisé"],
   who='Restaurants, cafés, hôtels, et leur comptable',
   t='', rows=[('Mois de mars', 'Validé · export FEC prêt'), ('TVA à déclarer', 'Par taux, sur la période'), ('Trésorerie', 'Prévue à 7, 30, 60 et 90 jours')]),
+ dict(id='tap', ic='tap', c='c3', name='ApixTap', sub='Paiement',
+  h="L'addition payée sur le téléphone",
+  p="Le client scanne le QR code de l'addition et paie tout, sa part ou un montant libre, avec un pourboire. La caisse envoie aussi le montant au terminal de paiement.",
+  f=["QR code sur l'addition, paiement par parts ou montant libre", "Pourboire versé au serveur de la table",
+     "Carte saisie chez le prestataire : Apixius ne la voit jamais", "Caisse reliée au terminal de paiement"],
+  who='Restaurants, cafés, fast-foods',
+  t='', rows=[('Table 12', 'Payé 1/3 · 140 DH + pourboire'), ('Table 7', 'Addition réglée sur téléphone'), ('Terminal', 'Montant envoyé · 385 DH')]),
 ]
 
 _P = {x['id']: x['price'] for x in _MD}
+_SOON = {x['id'] for x in _MD if x.get('soon')}
 for _m in M:
     if _m['id'] in _P: _m['t'] = tags(*_P[_m['id']])
+    if _m['id'] in _SOON:
+        _m['soon'] = True
+        _m['t'] = tags('À venir', 'Pas encore ouvert à la vente')
+        _m['sub'] = _m['sub'] + ' · à venir'
 
 def visual(m):
     if m.get('shot'):

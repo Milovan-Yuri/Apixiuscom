@@ -767,3 +767,36 @@ a.info:hover { box-shadow: var(--shadow); transform: translateX(4px); }
 .hotel__price--3 .per { display: block; margin-top: 2px; }
 .metiers { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
 @media (max-width: 560px) { .metiers { grid-template-columns: 1fr; } }
+/* v7 : modules à venir */
+.soon-tag { font-style: normal; font-weight: 700; color: var(--magenta); }
+.mod-price--soon::before { background: linear-gradient(90deg, #f5a623, #d84cc8); }
+.form__chips .is-soon span { opacity: .55; filter: grayscale(.7); border-style: dashed; }
+.form__chips .is-soon span small { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--magenta); margin-left: 2px; }
+.form__chips .is-soon input:checked + span { opacity: 1; filter: none; }
+.form__chips .is-soon input:checked + span small { color: #fff; }
+.option--soon { border-style: dashed; }
+.option--soon strong { color: var(--magenta); font-size: 13px; text-transform: uppercase; letter-spacing: .04em; }
+.options__note { text-align: center; max-width: 620px; margin: -10px auto 22px; font-size: 15px; }
+.options__note a { font-weight: 700; color: var(--primary); }
+.plan li em { font-style: normal; font-size: 13px; opacity: .8; }
+/* v7 : OneSystem */
+.onesys { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; padding: 30px; border-radius: var(--radius); background: var(--soft); }
+.onesys::before { content: ""; position: absolute; inset: 88px 50% 30px; border-left: 2px dashed rgba(58, 91, 226, .25); }
+.onesys__core { grid-column: 1 / -1; position: relative; z-index: 1; text-align: center; padding: 22px; border-radius: 22px; background: var(--grad); color: #fff; box-shadow: var(--glow); margin-bottom: 14px; }
+.onesys__core strong { display: block; font-size: 26px; color: #fff; }
+.onesys__core span { font-size: 14px; opacity: .9; }
+.onesys__node { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 18px 10px; border-radius: 18px; background: #fff; box-shadow: var(--shadow); font-weight: 700; color: var(--dark); font-size: 14.5px; text-align: center; }
+.onesys__node i { font-style: normal; }
+.onesys-example { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+.onesys-example li { background: #fff; border-radius: 18px; padding: 20px; box-shadow: var(--shadow); }
+.onesys-example strong { display: block; font-size: 32px; line-height: 1; margin-bottom: 6px; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.onesys-example span { font-size: 14.5px; font-weight: 600; color: var(--dark); }
+.metiers--3 { grid-template-columns: repeat(3, 1fr); }
+.metier__mods a em { font-style: normal; font-size: 10.5px; text-transform: uppercase; color: var(--magenta); margin-left: 3px; }
+.onesys-band { display: grid; grid-template-columns: 1.1fr 1fr; gap: 50px; align-items: center; background: var(--dark); color: rgba(255,255,255,.8); border-radius: 30px; padding: 56px; position: relative; overflow: hidden; }
+.onesys-band h2 { color: #fff; }
+.onesys-band .eyebrow { color: #7fd6f5; }
+.onesys-band__places { display: flex; flex-wrap: wrap; gap: 10px; }
+.onesys-band__places span { padding: 9px 16px; border-radius: 30px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.14); color: #fff; font-weight: 600; font-size: 14.5px; }
+@media (max-width: 1080px) { .metiers--3 { grid-template-columns: repeat(2, 1fr); } .onesys-band { grid-template-columns: 1fr; padding: 40px 28px; } }
+@media (max-width: 760px) { .metiers--3, .onesys-example { grid-template-columns: 1fr; } .onesys { grid-template-columns: repeat(2, 1fr); padding: 20px; } }
