@@ -1,0 +1,180 @@
+360	Lots of takeaway and delivery orders.
+361	Hotels with a restaurant
+362	A kitchen serving the dining room and hotel guests.
+363	Ordering kiosk · <em class="soon-tag">coming soon</em>
+364	Stock management software for restaurants, cafés and shops – {0} | Apixius
+365	{0} tracks your stock automatically: deducted with every sale, goods in, losses, blind stocktake on a phone, weighted average cost and stock at the end of each day.
+366	Does stock go down automatically with each sale?
+367	Yes. As soon as tracking is enabled on a product, each sale at the till deducts it.
+368	Does running out of stock block the sale?
+369	No. Stock can go negative: a sale is never blocked.
+370	Do staff see the stock during the stocktake?
+371	No. Counting is blind and the variance only appears on validation.
+372	What is the difference with {0}?
+373	{0} tracks the products sold. {1} adds recipes and food cost, several stock locations, suppliers and purchasing.
+374	Simple stock management, updated with every sale
+375	With {0}, every product sold is deducted from stock automatically. You know what you have left, what you have lost and what your stock is worth.
+376	{0} · Stock management
+377	Counting stock by hand takes time and lets losses slip through. {0} is linked to the POS: just tick “Track stock” on a product, and every sale deducts it. A cancellation puts it back in stock, or records it as a loss if it had already been prepared.
+378	Stock is the sum of its movements, never an overwritten figure: goods in, losses and corrections are recorded with their reason. The stocktake is blind, even on a phone, and the variance only appears on validation.
+379	included in the Restaurant and Shop packs
+380	Stock list with quantities, average cost and value – {0} (demo data)
+381	Stock list with quantities, average cost and value
+382	Automatic tracking
+383	“Track stock” in one click on a product
+384	Automatic deduction with every sale
+385	A cancellation puts the product back in stock, or records it as a loss if already prepared
+386	Movements
+387	Goods received
+388	Losses and breakage
+389	Corrections with a reason
+390	Stock is the sum of movements, never an overwritten figure
+391	Stocktake
+392	Blind counting, on a phone too
+393	On all stock or one category
+394	Variance calculated on validation
+395	Value and display
+396	Weighted average cost locked at each movement
+397	Stock level in the product list
+398	Stock level on the POS buttons, if you wish
+399	Movement reports and stock at the end of a day
+400	Tracked products
+401	Stock display on the POS buttons
+402	A phone or tablet for the stocktake
+403	Restaurants and cafés
+404	Drinks, finished products, desserts.
+405	Shops
+406	The stock of every item sold.
+407	The minibar and products sold at the bar.
+408	Advanced stock &amp; purchasing
+409	Retail POS
+410	Detailed reports
+411	Recipe cards, food cost and supplier purchasing – {0} | Apixius
+412	{0}: recipe cards and food cost, stock locations and transfers, automatic supplier orders, receiving, invoice matching, in-house production, batches and expiry dates.
+413	What is food cost?
+414	It is the share of a dish's selling price that corresponds to the cost of its ingredients. {0} calculates it from your recipe cards and purchase prices.
+415	Does the purchase order deduct stock?
+416	No. Only receiving brings goods into stock.
+417	Can I track a homemade sauce?
+418	Yes, as a produced preparation, with its cost calculated from the ingredients.
+419	How do I spot a supplier price increase?
+420	Each invoice is compared with the last purchase price, and the difference is flagged.
+421	Recipe cards, food cost and supplier purchasing in the same software
+422	{0} includes all of {1} and adds recipes, several stock locations and the full supplier workflow. You know the real cost of every dish.
+423	{0} · Advanced stock &amp; purchasing
+424	For a restaurant, margin depends on ingredient cost. With {0} recipe cards, selling a dish deducts its ingredients from stock, and the cost price and food cost ratio of each recipe are calculated from your purchase prices.
+425	On the purchasing side, the software suggests an order based on shortages, sends the purchase order by e-mail, records deliveries and compares each supplier invoice with the order and the delivery. A price increase is flagged straight away.
+426	{0} included · in the Restaurant Pro pack
+427	Supplier purchase orders and deliveries – {0} (demo data)
+428	Supplier purchase orders and deliveries
+429	Recipes and food cost
+430	Recipe cards with ingredients, yield and sub-recipes
+431	Selling a dish deducts its ingredients
+432	Cost price and food cost ratio of each dish
+433	Stock locations
+434	Storeroom, bar, kitchen…
+435	Each outlet draws from its own stock location
+436	Transfers between locations
+437	Stocktake by location
+438	Suppliers and orders
+439	Items and prices by supplier
+440	Automatic order suggestion based on shortages
+441	Purchase order in A4 or by e-mail
+442	Partial delivery or refusal, supplier returns
+443	Supplier invoices
+444	Invoice entry
+445	Comparison with the order and the delivery
+446	Missing items, price differences and increases flagged
+447	Production and traceability
+448	Homemade preparations (sauces, doughs…) produced and stocked at ingredient cost
+449	Batch number and expiry date on receipt
+450	List of items expiring soon
+451	Usual supplier per item
+452	Purchase packaging
+453	Stock locations and linked outlets
+454	Items tracked by batch
+455	No special hardware
+456	A phone or tablet for the stocktake
+457	Restaurants with a production kitchen
+458	Calculate the cost of every dish.
+459	Groups and multi-site businesses
+460	A storeroom, a bar, a kitchen and transfers.
+461	Delicatessens
+462	Batches, expiry dates and suppliers.
+463	Apixius – The all-in-one SaaS ERP for restaurants, hotels and shops
+464	POS, stock, kitchen display, QR code ordering, delivery, loyalty, hotel, reservations, billiards, staff and accounting: Apixius brings all your management tools together in one online software, from {0} DH per month.
+465	All-in-one SaaS ERP
+466	Run <span class="typed" data-words="your POS|your stock|your team|your hotel|your business"><span class="typed__text">your business</span></span><br/>from a single software
+467	POS, stock, kitchen, QR code, delivery, hotel, billiards… Apixius brings all your management tools together in a simple, modular online platform you can access anywhere.
+468	<a class="btn btn--white btn--lg" href="inscription.html">Request access</a> <a class="btn btn--outline-white btn--lg" href="solutions.html">Discover the modules</a>
+469	From {0} DH / month
+470	<i></i><i></i><i></i><span>app.apixius.com</span>
+471	Dashboard
+472	<small>Today's sales</small><strong>{0} DH</strong><em class="up">+{1} %</em>
+473	<small>Reservations</small><strong>{0}</strong><em class="up">+{1}</em>
+474	<small>Items in stock</small><strong>{0}</strong><em class="down">-3 %</em>
+475	<span>Revenue</span><span class="pill">{0} days</span>
+476	<strong>New reservation</strong><small>Room {0} · {1} nights</small>
+477	<strong>Low stock</strong><small>{0} items to order</small>
+478	<strong>Table {0} freed</strong><small>Billiards · {1} h {2}</small>
+479	Designed for businesses that want to manage everything in one place
+480	Restaurants &amp; cafés
+481	Hotels &amp; riads
+482	Retail shops
+483	Billiards halls &amp; leisure
+484	Snack bars &amp; bakeries
+485	Our solutions
+486	Connected modules for every trade
+487	Enable only what you need. All your data flows automatically from one module to another.
+488	Take payments fast on a tablet or PC: tables, tickets and payments, even without internet.
+489	Learn more <span>→</span>
+490	Stock deducted with every sale, alerts, and with {0}: recipes and purchasing.
+491	The kitchen display: orders arrive by station, with no lost tickets.
+492	QR code at the table: your customers order, the order goes to the till and the kitchen.
+493	Staff records, rotas, time clock and leave: your team without spreadsheets.
+494	Room planning, arrivals, departures, and the restaurant linked to the guest's bill.
+495	Table, room or activity reservations, linked to your POS.
+496	Live billiard tables, timed games and billed playing time.
+497	<a class="btn btn--primary" href="solutions.html">See all modules</a>
+498	The software in pictures
+499	Designed for service, not for manuals
+500	Clear screens, made to be used standing up, in the middle of a rush, on a tablet or a PC.
+501	<i></i><i></i><i></i><span>{0} · Order taking</span>
+502	Order taking on the {0} POS (demo data)
+503	<b>{0}</b>Categories, options and sending to the kitchen in a few taps
+504	{0} kitchen display (demo data)
+505	<b>{0}</b>Tickets arrive in the kitchen by station
+506	<i></i><i></i><i></i><span>Dashboard</span>
+507	Today's sales dashboard (demo data)
+508	<b>Dashboard</b>Your figures for the day, hour by hour
+509	<strong>My modules</strong><span>Pro pack</span>
+510	<span class="dot c1"></span>{0}<i class="sw on"></i>
+511	<span class="dot c3"></span>{0}<i class="sw on"></i>
+512	<span class="dot c2"></span>{0}<i class="sw on"></i>
+513	<span class="dot c7"></span>{0}<i class="sw on"></i>
+514	<span class="dot c4"></span>{0}<i class="sw"></i>
+515	<span class="dot c6"></span>{0}<i class="sw"></i>
+516	Why Apixius
+517	A modular ERP that grows with your business
+518	No more software that doesn't talk to each other. Apixius centralises your sales, your team and your resources to save you time every day.
+519	<strong>Everything is connected</strong>A sale updates stock, the kitchen, loyalty and your reports automatically.
+520	<strong>Accessible anywhere</strong>Computer, tablet or mobile: your figures follow you.
+521	<strong>Pay for what you use</strong>Start with a pack, add modules when you need them.
+522	One software for your whole venue
+523	Leisure villages, campsites, resorts, beach clubs: restaurant, shop, grocery, fast food, hotel and activities share the same POS, the same customers, the same stock and a single Z report.
+524	Discover OneSystem
+525	<span>Leisure villages</span><span>Campsites</span><span>Club hotels</span><span>Beach clubs</span><span>Pools</span><span>Food courts</span><span>Bowling alleys</span><span>Golf courses</span><span>Leisure centres</span>
+526	<strong data-count="{0}">{1}</strong><span>modules available</span>
+527	<strong data-count="{0}">{1}</strong><span>single platform</span>
+528	<strong>{0}/7</strong><span>online access</span>
+529	<strong data-count="{0}">{1}</strong><span>languages: French, Arabic, English</span>
+530	Setup
+531	Up and running in a few days
+532	Changing software shouldn't be an ordeal. Our team takes care of everything with you.
+533	Try Apixius in your business, with no credit card.
+534	Configuration
+535	We configure your modules, your tills and your users.
+536	Import &amp; training
+537	We import your products and train your teams.
+538	Ongoing support
+539	A team available to support you every day.

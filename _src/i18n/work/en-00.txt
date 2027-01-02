@@ -1,0 +1,180 @@
+0	QR code ticketing for clubs, beach clubs and pools – {0} | Apixius
+1	{0}, ticketing linked to the POS: QR code tickets sold at the door, entry control, and a drinks credit deducted at the bar. For clubs, beach clubs, rooftops and day passes.
+2	Is the unused credit refunded?
+3	No, never in cash. It stays on the ticket until the end of the night, then it is counted as a sale.
+4	Can a ticket be shared as a photo?
+5	The first person to scan it uses it. The next one sees “Already in” or an empty balance.
+6	Does the club pay VAT twice?
+7	No. The drinks credit is an advance that becomes a sale only once: at the bar, or at the end of the night for the unused balance.
+8	When will {0} be available?
+9	{0} is being finalised and is not yet on sale. Leave your details: you will be notified as soon as it launches, with its price.
+10	Home
+11	Solutions
+12	Apixius, home
+13	Main navigation
+14	Pricing
+15	Services
+16	Contact
+17	<a class="btn btn--ghost-dark" href="inscription.html">Log in</a> <a class="btn btn--primary" href="inscription.html">Request access</a>
+18	<a class="header__login" href="inscription.html">Log in</a> <a class="btn btn--white" href="inscription.html">Request access</a>
+19	Open the menu
+20	Breadcrumb
+21	<a href="index.html">Home</a><span>/</span><a href="solutions.html">Solutions</a><span>/</span><span>{0}</span>
+22	Coming soon · Ticketing
+23	Ticketing linked to the bar: entry and drinks on the same ticket
+24	With {0}, customers pay for entry at the door and receive a ticket with a QR code. At the bar or at the table, that ticket pays for their drinks: it deducts an amount from the bill, or gives a drink of their choice.
+25	{0} · Ticketing
+26	Why choose {0}?
+27	A standalone ticketing tool cannot deduct an amount from a bill; a POS can. {0} brings the door and the bar together in the same software. Tickets are sold by package (“Entry + {1}”, “Entry + {2} drink”, “Entry only”, “Guest”), one ticket per person, printed or sent to the customer's phone.
+28	At the entrance, the ticket is scanned: the screen turns green or red (entry OK, already in, not tonight, too late…). At the bar, the ticket becomes a payment method, and the balance is shown after each bill. Money is counted only once: the drinks credit is an advance, which becomes a sale at the bar or, for the unused balance, at the end of the night.
+29	Coming soon
+30	Launch coming soon
+31	{0} is not yet on sale. Leave your details to be the first to know.
+32	Notified at launch
+33	Price announced at launch
+34	No commitment
+35	Notify me at launch
+36	See available modules →
+37	Features
+38	What {0} will do
+39	Door sales
+40	Tickets by package, for a given night, paid in cash or by card
+41	One ticket per person, with its QR code and number
+42	Ticket printed, or sent to the phone via a link
+43	Lost ticket reissued: the old QR code becomes worthless
+44	Unused ticket cancelled and refunded
+45	Entry control
+46	Ticket scan: green or red screen
+47	Clear messages: entry OK, already in (with the time), not tonight, expired, too late, cancelled
+48	Same control for a ticket bought with a reservation
+49	Drinks at the bar or at the table
+50	“Entry ticket” as a payment method, balance shown in large print
+51	Several tickets on the same bill
+52	Difference paid another way if the bill exceeds the balance
+53	“One drink” package: one drink of choice from a list
+54	Money counted only once
+55	The entry part is a sale, the drinks part an advance
+56	A drink becomes a sale when paid with the ticket
+57	The unused balance becomes a sale at the end of the night
+58	Advances shown separately in the Z report and the cash float
+59	Security
+60	Random secret QR code, with no name or amount
+61	Two bars scanning the same ticket: only one is served
+62	Separate rights: sell tickets, control entry
+63	Settings and hardware
+64	{0} adapts to your business
+65	What you configure
+66	Packages: entry part, drinks part, drinks list, entry cut-off time
+67	“Entry” product with adjustable VAT
+68	End of day set after closing time ({0} a.m. for example)
+69	Door and bar as separate outlets, tickets recognised everywhere
+70	Hardware
+71	A scanner that reads QR codes, at the door and at the bar
+72	Manual number entry as a backup
+73	The network receipt printer
+74	The ticket can also be scanned directly on the customer's phone screen
+75	Who is it for?
+76	{0} is made for you if you run…
+77	Clubs and nightclubs
+78	Entry and the bar on the same ticket.
+79	Beach clubs and pools
+80	The day pass with a drinks credit.
+81	Rooftops, concerts, play parks
+82	An entry that is spent on site.
+83	Frequently asked questions
+84	Your questions about {0}
+85	Everything is connected
+86	Works well with {0}
+87	Apixius modules share the same data: add them when you need them.
+88	Cash register
+89	Discover <span>→</span>
+90	Reservations
+91	Payment · <em class="soon-tag">coming soon</em>
+92	Accounting bridge · <em class="soon-tag">coming soon</em>
+93	<a class="btn btn--ghost-dark" href="solutions.html">See all modules</a>
+94	Ready to simplify your management?
+95	Try Apixius for free, with no credit card, or ask for a demo tailored to your business.
+96	<a class="btn btn--white btn--lg" href="inscription.html">Request access</a> <a class="btn btn--outline-white btn--lg" href="inscription.html?type=devis">Request a quote</a>
+97	The all-in-one SaaS ERP to run your business: POS, stock, kitchen, QR code, hotel, billiards and more.
+98	Log in
+99	Request a quote
+100	Contact form
+101	© <span id="year">{0}</span> Apixius. All rights reserved.
+102	<a href="mentions-legales.html">Legal notice</a><a href="confidentialite.html">Privacy</a><a href="cgv.html">Terms</a>
+103	Back to top
+104	Self-service ordering kiosk for fast food and snack bars – {0} | Apixius
+105	{0}, the self-service ordering kiosk: menu with photos, options and combos, payment at the counter, order number, “Preparing / Ready” screen, upselling and loyalty.
+106	Does the kiosk need a payment terminal?
+107	No. Customers order at the kiosk and pay at the counter, in cash or by card. Card payment directly at the kiosk will come later.
+108	Is a tablet enough?
+109	Yes, to start with: an Android tablet on a stand with a network printer.
+110	What if the customer abandons their order?
+111	It clears itself, with no sale, no cancellation in the Z report and no stock loss.
+112	Do I need to rebuild the menu for the kiosk?
+113	No. The kiosk reads the POS menu, options, combos and prices live.
+114	Coming soon · Ordering kiosk
+115	The self-service ordering kiosk for fast food, snack bars and cafés
+116	With {0}, customers choose their dishes on a touch screen, pay at the counter and receive an order number. A TV shows orders being prepared and ready.
+117	{0} · Ordering kiosk
+118	At peak times, queues drive customers away. An ordering kiosk takes orders alongside the counter: customers choose eat-in or takeaway, browse the menu with photos and prices, build their combos step by step and see the price update. The screen switches to right-to-left in Arabic.
+119	The kiosk reads the POS menu live: no second menu to maintain. Customers receive a slip with a number and a barcode, staff take payment at the till, and the order goes to the kitchen. An abandoned order clears itself, leaving no trace in the Z report or in stock. And the kiosk suggests upgrading to a combo or adding a drink at the right moment.
+120	The customer journey
+121	“Touch to order” standby screen and language choice
+122	Eat-in or takeaway, menu with photos, categories and prices
+123	Options and combos step by step, price updated
+124	Basket cleared after abandonment, “Call a team member” button
+125	Right-to-left display in Arabic
+126	Payment
+127	“To pay” slip with number and barcode, paid at the counter
+128	Nothing is a sale before payment: no trace in the Z report or stock if abandoned
+129	The paid order goes to the kitchen with its ticket
+130	The order-status screen
+131	Order number from {0} to {1}, printed large on the slip and the kitchen ticket
+132	“Preparing” and “Ready” TV screen, with a sound
+133	Status from the kitchen screen or the “Ready” button
+134	Table marker number for table service
+135	Sell more
+136	Suggestions: upgrade to a combo, complete the order, add what's missing
+137	One suggestion at a time, “No thanks” as visible as “Yes”
+138	{0} loyalty: card scanned at the kiosk
+139	“Sold out” product refused at the kiosk, on the QR code and online
+140	The figures
+141	Sales per kiosk and average basket compared with the counter
+142	Journey steps and abandonments
+143	Accepted suggestions and added amount
+144	Downtime of each kiosk
+145	Per kiosk: eat-in, takeaway, languages, abandonment delays, table markers, loyalty
+146	Products or categories hidden at the kiosk (alcohol, restricted products)
+147	Upselling rules
+148	Order-status screen: display time, numbers for counter sales too
+149	Logo, colours and theme
+150	Exit from full screen protected by a manager code
+151	To try it: an Android tablet on a stand
+152	At the counter: a {0}-inch touch screen; free-standing: a {1} to {2}-inch kiosk or a touch PC
+153	Network receipt printer (Ethernet)
+154	Barcode or QR scanner that works like a keyboard
+155	A TV with a browser for the order-status screen
+156	Fast food and snack bars
+157	Shorter queues at peak times.
+158	Cafés and bakeries
+159	The counter is freed up to take payments.
+160	Food courts and franchises
+161	A shared menu across several outlets.
+162	Kitchen display
+163	Loyalty
+164	Stock management
+165	Terms and conditions of sale | Apixius
+166	Terms and conditions of sale and use of the Apixius software.
+167	<a href="index.html">Home</a><span>/</span><span>Terms and conditions of sale</span>
+168	Legal information
+169	Terms and conditions of sale
+170	{0}. Purpose
+171	These terms govern the subscription to the Apixius online software (hereinafter “the Service”) offered by Apixius to business customers.
+172	{0}. Subscriptions and prices
+173	The Service is offered as packs, workstations and modules, billed per business, monthly or yearly, at the prices shown on the <a href="tarifs.html">Pricing</a> page. Prices are in dirhams excluding tax. The annual subscription includes two months free. The Service can also be purchased: the purchase includes one year of updates, followed by annual maintenance, without which the licence is not renewed.
+174	{0}. Free trial
+175	A {0}-day free trial is offered with no credit card. At the end of the trial, the customer is free to subscribe or not.
+176	{0}. Setup
+177	Setup (installation, configuration, {0}-hour training) is billed once, {1} DH excl. tax. Menu import, on-site visits and additional training are billed on quotation.
+178	{0}. Availability and support
+179	Apixius uses reasonable means to ensure access to the Service {0} hours a day. Support can be reached by e-mail at contact@apixius.com.

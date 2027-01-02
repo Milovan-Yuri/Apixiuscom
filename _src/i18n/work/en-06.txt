@@ -1,0 +1,180 @@
+1080	Reservation planner by table – {0} (demo data)
+1081	Reservation planner by table
+1082	List, table planner and monthly calendar
+1083	Children, allergies and occasion
+1084	Coloured tags
+1085	Reserved table shown on the floor plan
+1086	“In {0} min” and “+{1} min” markers
+1087	The customer's arrival opens the table on the POS
+1088	Seating assistance
+1089	Free table suggestions
+1090	Neighbouring tables to join for groups
+1091	Waiting list with an estimate
+1092	The decision stays with the team
+1093	Online booking
+1094	Public booking page with time slots
+1095	Automatic acceptance up to a number of covers
+1096	Tracking and cancellation by the customer
+1097	E-mails and reminder, with the customer's consent
+1098	Deposits and tracking
+1099	Deposit, down payment or guarantee recorded on the customer account
+1100	No-show rate
+1101	Reservations by service
+1102	Lunch and dinner services
+1103	Reservation length and buffers between two reservations
+1104	Deposit from N people and amount per person
+1105	Deposit type and displayed conditions
+1106	Tags, colours and settings per outlet
+1107	Fully booked services at weekends.
+1108	Hotel restaurants
+1109	Hotel guests and outside customers.
+1110	Private dining rooms
+1111	Groups and events with a deposit.
+1112	OneSystem – one software for leisure villages, campsites, resorts and complexes | Apixius
+1113	Apixius OneSystem: one POS and management software for leisure villages, campsites, club hotels, beach clubs and food courts. Restaurant, shop, grocery, snack bar, hotel and activities with a single Z report.
+1114	What is OneSystem?
+1115	OneSystem is the idea at the heart of Apixius: one software for all the outlets of the same venue. Restaurants, cafés, shops, grocery, snack bar, hotel and activities share the same POS, the same customers, the same stock and a single Z report.
+1116	Can the figures of each outlet be kept separate?
+1117	Yes. Each outlet has its menu, its workstations and its team, and its figures can be read separately in the reports. The manager sees everything and runs the Z report for the whole venue.
+1118	Is Apixius suitable for a campsite?
+1119	Yes, for all the campsite's outlets: restaurant, snack bar, bar, grocery, shop and activities, as well as fixed accommodation with {0}. Management of tent and caravan pitches is not planned for now.
+1120	Can a hotel guest charge everything to their room?
+1121	Yes. Meals, drinks, a game of bowling or the minibar go on the guest folio and are settled at check-out.
+1122	Do I need all the modules?
+1123	No. You start with the POS and add the modules each outlet needs. Some modules, such as {0}, {1} and {2}, are coming soon.
+1124	<a href="index.html">Home</a><span>/</span><span>OneSystem</span>
+1125	One software for <span class="typed" data-words="your whole venue|all your outlets|your leisure villages|your campsites"><span class="typed__text">your whole venue</span></span>
+1126	Restaurants, cafés, shop, grocery, fast food, hotel and activities: with OneSystem, all the outlets of one site share the same POS, the same customers, the same stock and a single Z report.
+1127	The idea
+1128	One venue, several activities, one system
+1129	In a leisure village, a campsite or a resort, there is often a restaurant, a snack bar, a bar, a grocery, a shop, rooms and activities. Each often has its own software: customers, stock and figures are scattered, and every evening everything has to be counted again.
+1130	With <strong>OneSystem</strong>, all these outlets run in Apixius. Every dirham is counted only once, from one module to another, and you see the activity of the whole venue on a single screen.
+1131	<strong>OneSystem</strong><span>{0} POS · {1} Z report · {2} loyalty</span>
+1132	Fast food
+1133	Grocery
+1134	Games
+1135	Why OneSystem
+1136	The whole venue, run from one place
+1137	One licence, one Z report
+1138	The whole venue has one licence, one receipt series and one Z report per day, whatever the number of outlets. Each outlet's figures can be read in the reports.
+1139	The same ordering engine everywhere
+1140	POS, QR code at the table, kiosk, online ordering and delivery go through the same engine: one menu, prices calculated in one place.
+1141	Each outlet keeps its place
+1142	Each restaurant, café or shop has its menu, its workstations and its team. A café waiter only takes orders at the café.
+1143	Everything on the room
+1144	The hotel guest charges their meal, their game of bowling or their minibar to the room, and settles everything at check-out.
+1145	Shared loyalty
+1146	Customers earn and use their points in all the venue's outlets: at the restaurant, the shop and the bowling alley alike.
+1147	Central stock
+1148	A central storeroom supplies the kitchens, the bars and the mini-market, with tracked transfers between locations.
+1149	For which venues?
+1150	Wherever several activities sit side by side
+1151	A few examples of venues where OneSystem simplifies management, with the modules useful to each.
+1152	Leisure villages and complexes
+1153	Restaurants, cafés, bowling, billiards, karaoke, shops and snack bar on the same site.
+1154	<a href="logiciel-caisse-restaurant.html">{0}</a><a href="logiciel-gestion-bowling-loisirs.html">{1} <em>coming soon</em></a><a href="logiciel-gestion-billard.html">{2}</a><a href="logiciel-caisse-boutique-magasin.html">{3}</a><a href="borne-de-commande-restaurant.html">{4} <em>coming soon</em></a><a href="programme-fidelite-clients.html">{5}</a>
+1155	Campsites and holiday villages
+1156	The restaurant, the pool snack bar, the grocery, the shop and the campsite's activities in the same software. Fixed accommodation (rooms, bungalows, chalets) is managed with {0}.
+1157	<a href="logiciel-caisse-restaurant.html">{0}</a><a href="logiciel-caisse-boutique-magasin.html">{1}</a><a href="logiciel-gestion-hotel-riad.html">{2}</a><a href="borne-de-commande-restaurant.html">{3} <em>coming soon</em></a><a href="billetterie-club-beach-club-qr-code.html">{4} <em>coming soon</em></a><a href="programme-fidelite-clients.html">{5}</a>
+1158	Club hotels and resorts
+1159	Reception, restaurants, bars, shop and activities, with a single bill for the guest.
+1160	<a href="logiciel-gestion-hotel-riad.html">{0}</a><a href="logiciel-caisse-restaurant.html">{1}</a><a href="commande-qr-code-restaurant.html">{2}</a><a href="logiciel-reservation-restaurant.html">{3}</a><a href="logiciel-planning-pointage-personnel.html">{4}</a><a href="logiciel-comptabilite-tresorerie-restaurant.html">{5} <em>coming soon</em></a>
+1161	Beach clubs, pools and parks
+1162	Entry or day pass, the bar, the restaurant and the shop, with a drinks credit on the ticket.
+1163	<a href="billetterie-club-beach-club-qr-code.html">{0} <em>coming soon</em></a><a href="logiciel-caisse-restaurant.html">{1}</a><a href="commande-qr-code-restaurant.html">{2}</a><a href="logiciel-caisse-boutique-magasin.html">{3}</a><a href="programme-fidelite-clients.html">{4}</a>
+1164	Food courts and malls
+1165	Several counters, ordering kiosks, a shared menu and an order-status screen.
+1166	<a href="borne-de-commande-restaurant.html">{0} <em>coming soon</em></a><a href="ecran-cuisine-kds.html">{1}</a><a href="logiciel-caisse-restaurant.html">{2}</a><a href="programme-fidelite-clients.html">{3}</a><a href="rapports-ventes-restaurant.html">{4}</a>
+1167	Resorts, golf courses and leisure centres
+1168	A café, a shop, a grocery and an hourly activity on the same site.
+1169	<a href="logiciel-caisse-restaurant.html">{0}</a><a href="logiciel-caisse-boutique-magasin.html">{1}</a><a href="gestion-de-stock-restaurant.html">{2}</a><a href="logiciel-gestion-bowling-loisirs.html">{3} <em>coming soon</em></a><a href="logiciel-reservation-restaurant.html">{4}</a>
+1170	Example
+1171	A complete leisure complex, in a single software
+1172	We simulated several days of service at a large leisure complex, with all the modules: {0} outlets, {1} workstations and {2} people, for a single Z report per day.
+1173	A family goes bowling at {0}:00 and has dinner at {1}:00: both reservations are in the same diary. The hotel guest charges everything to their room. The manager sees all the outlets and closes the day in one go.
+1174	<strong>{0}</strong><span>restaurants</span>
+1175	<strong>{0}</strong><span>cafés</span>
+1176	<strong>{0}</strong><span>bowling lanes and {1} karaoke rooms</span>
+1177	<strong>{0}</strong><span>billiard tables</span>
+1178	<strong>{0}</strong><span>hotel rooms</span>
+1179	<strong>{0}</strong><span>souvenir shops</span>
+1180	<strong>{0}</strong><span>mini-market with sales by weight</span>
+1181	<strong>{0}</strong><span>kiosks at the snack bar</span>
+1182	Your questions about OneSystem
+1183	Do you run a venue with several activities? Let's talk about your project.
+1184	Legal notice | Apixius
+1185	Legal notice for the apixius.com website.
+1186	<a href="index.html">Home</a><span>/</span><span>Legal notice</span>
+1187	Legal notice
+1188	Website publisher
+1189	The apixius.com website is published by Apixius.
+1190	Contact: <a href="mailto:contact@apixius.com">contact@apixius.com</a>
+1191	Hosting
+1192	The website is hosted by OVH SAS, {0} rue Kellermann, {1} Roubaix, France.
+1193	Intellectual property
+1194	All content on this website (text, logos, visuals, code) is the property of Apixius or its partners. Any reproduction, in whole or in part, without prior written permission is prohibited.
+1195	Liability
+1196	The information on this website is provided for guidance only and may change. Apixius cannot be held liable for any error or omission, or for the use made of it.
+1197	Personal data
+1198	To find out more about how we process your data, see our <a href="confidentialite.html">privacy policy</a>.
+1199	Bill payment by QR code and card terminal integration – {0} | Apixius
+1200	{0}, payment linked to the POS: the customer scans the QR code on the bill and pays it all, their share or a custom amount on their phone, with a tip. The POS also sends the amount to the payment terminal.
+1201	Does Apixius see the customer's card number?
+1202	No. The card is entered on the payment provider's secure page. Apixius keeps at most the last {0} digits.
+1203	Can two customers pay the same bill at the same time?
+1204	Yes. Each person's share is reserved for {0} minutes, and a bill paid twice is refunded automatically.
+1205	Which banks will {0} work with?
+1206	Integration with Moroccan payment providers is in preparation. The launch will happen as soon as the first contract is signed.
+1207	Coming soon · Payment
+1208	Bill payment by QR code, and the POS linked to the payment terminal
+1209	With {0}, the customer scans the QR code printed on the bill and pays on their phone: all of it, their share or a custom amount, with a tip for the waiter. And the POS sends the amount straight to the payment terminal.
+1210	{0} · Payment
+1211	Waiting for the bill, then the terminal, then the change: it is often the longest part of the meal. With {0}, a QR code is printed on the bill. The customer sees their bill and pays it all, a share (for {1}, {2} or {3} people) or a custom amount, with an adjustable tip that goes to the table's waiter.
+1212	The card is entered on the payment provider's secure page: Apixius never sees the card number. A payment only counts after the provider's confirmation, then it becomes an ordinary payment, with its receipt, its VAT and its place in the Z report. The same mechanisms will be used for the {0} kiosk and {1} online tickets.
+1213	Paying the bill on a phone
+1214	QR code printed on the bill
+1215	Pay it all, a share ({0}, {1}, {2} people) or a custom amount
+1216	Adjustable tip, paid to the table's waiter
+1217	Card entered on the provider's secure page: Apixius never sees it
+1218	Payment counted only after the provider's signed confirmation
+1219	Two phones on the same bill: each person's share is reserved for {0} minutes
+1220	A bill paid twice is refunded automatically
+1221	POS linked to the terminal
+1222	The POS sends the amount to the payment terminal
+1223	A lost response is never taken as a refusal or charged twice
+1224	Across Apixius
+1225	Ordinary payment: receipt, VAT and Z report
+1226	Payment at the {0} kiosk
+1227	{0} online tickets
+1228	Suggested shares and custom amount
+1229	Tip suggested to the customer
+1230	Payment provider and linked terminal
+1231	The provider's payment terminal, linked to the POS
+1232	The bill settled without waiting for the terminal.
+1233	Everyone pays their share from their phone.
+1234	Fast food and kiosks
+1235	Card payment at the kiosk.
+1236	Ticketing · <em class="soon-tag">coming soon</em>
+1237	Loyalty programme for restaurants, cafés and shops – {0} | Apixius
+1238	{0}, the loyalty programme linked to the POS: points printed on the receipt, rewards, welcome and birthday offers, tiers, referrals, member card and online page.
+1239	Does the customer need to download an app?
+1240	No. Their card is a web page, and the QR code printed on the receipt leads to it.
+1241	Does a reward change the VAT?
+1242	It is applied as a discount on the line: VAT is calculated on the discounted price.
+1243	Can someone cheat by adding points?
+1244	Every correction is recorded with its author and a reason, and alerts flag unusual corrections.
+1245	Can offers be sent by SMS or WhatsApp?
+1246	Not yet. Reminders are sent by e-mail, only to customers who have given their consent.
+1247	The loyalty programme that brings your customers back
+1248	{0} creates your business's loyalty club: points on every receipt, rewards applied at the till, and an online page for each member.
+1249	{0} · Loyalty
+1250	Keeping customers costs less than finding new ones. {0} replaces cardboard cards with a programme linked to the POS: customers earn points on every receipt according to the amount, and their new balance is printed on the receipt (“+N points, balance S”).
+1251	Rewards (free product, amount or percentage) are applied to the order as a discount. Automatic offers (welcome, birthday, long-absent customer), multiplied points and tiers make customers want to come back. The customer installs nothing: their card is a web page.
+1252	Points
+1253	Points earned on every receipt according to the amount
+1254	Points taken back in case of a refund
+1255	Balance printed on the receipt
+1256	Rewards
+1257	Free product, amount or percentage in exchange for points
+1258	Applied to the order from the till
+1259	Conditions: minimum amount, once a day, dates, category

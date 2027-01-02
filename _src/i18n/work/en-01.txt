@@ -1,0 +1,180 @@
+180	{0}. Customer data
+181	The customer remains the owner of their data and can request an export at any time. Data is processed in accordance with the <a href="confidentialite.html">privacy policy</a>.
+182	{0}. Hardware and third-party services
+183	POS hardware is billed separately, on quotation. It is never tied to the licence.
+184	{0}. Governing law
+185	These terms are governed by Moroccan law.
+186	QR code table ordering for restaurants and cafés – {0} | Apixius
+187	{0}: your customers scan the QR code on their table, browse the menu on their phone and order. The waiter approves, the order goes to the kitchen. Call a waiter and request the bill.
+188	Does the customer need to install an app?
+189	No. They scan the QR code with their phone camera and the menu opens in the browser.
+190	Can a customer order anything without control?
+191	No. By default, a waiter approves each order on the POS before it goes to the kitchen.
+192	What if I change a price?
+193	The QR menu follows the POS immediately.
+194	Can the customer pay on their phone?
+195	Not yet. Payment is made at the till, as usual. Online payment will come later.
+196	Can I try before subscribing?
+197	Yes. You can try Apixius free for {0} days, with no credit card. We help you set it up with your products.
+198	QR code menu
+199	QR code table ordering, linked to your POS
+200	With {0}, customers scan the QR code on their table, browse your menu on their phone and order. A waiter approves the order on the POS, then it goes to the kitchen.
+201	{0} · QR code menu
+202	The QR code menu has become second nature for customers: no waiting to order, a menu always up to date with prices, options and combos. But a QR code that opens a plain PDF saves nobody any time.
+203	{0} is linked to {1}: the menu follows the POS immediately, each QR code knows its table, and the customer's order is approved by a waiter before going to the kitchen (or accepted automatically if you enable it). Customers can also call a waiter or request the bill from their phone.
+204	Price
+205	{0} DH excl. tax / month
+206	included in the Restaurant Pro pack
+207	{0}-day free trial
+208	No credit card
+209	Guided setup
+210	Request access
+211	See all prices →
+212	Preview
+213	{0} in pictures
+214	<i></i><i></i><i></i><span>{0}</span>
+215	QR orders received on the POS, to accept or decline – {0} (demo data)
+216	QR orders received on the POS, to accept or decline
+217	Real screenshots of the software, with demo data.
+218	Everything {0} does
+219	The menu on the phone
+220	One QR code per table, or a “menu only” QR
+221	Menu always up to date: POS prices, options and combos
+222	The customer installs no app
+223	The customer's order
+224	The customer builds their order and sends it
+225	A waiter approves it on the POS before it goes to the kitchen
+226	Automatic acceptance if you enable it
+227	Customer tracking: accepted, preparing, ready (with {0})
+228	Calls
+229	“Call a waiter” and “Request the bill”
+230	Alert and sound on the POS
+231	“On my way” for the waiter taking the call
+232	Security
+233	Secret QR code, different from the table number, and renewable
+234	The customer never sees the table's bill
+235	Limits per order: number of lines, amount, pending requests
+236	Reports
+237	Response time and refusals
+238	Customer calls
+239	Share of QR orders in sales
+240	Products or categories hidden on the QR menu (still sold at the till)
+241	Limits per order
+242	Automatic acceptance
+243	Alert sound
+244	A4 sheet of QR codes to print
+245	The customer's phone
+246	A printed sheet of QR codes
+247	Restaurants
+248	Less waiting at lunchtime.
+249	Cafés and terraces
+250	Customers order without waiting for the waiter.
+251	Hotels
+252	Ordering at the restaurant or by the pool.
+253	Takeaway &amp; delivery
+254	Privacy policy | Apixius
+255	How Apixius collects and protects your personal data.
+256	<a href="index.html">Home</a><span>/</span><span>Privacy policy</span>
+257	Privacy policy
+258	Data controller
+259	Apixius — <a href="mailto:contact@apixius.com">contact@apixius.com</a>
+260	Data collected
+261	When you fill in the contact form, we collect: your name, the name of your business, your e-mail, your phone number, your type of business and your message.
+262	Purposes
+263	Answering your requests for information, a demo or a free trial;
+264	Sending you information about Apixius, if you have agreed to it.
+265	Legal basis and compliance
+266	This processing is based on your consent. It is carried out in accordance with Moroccan law no. 09-08 on the protection of individuals with regard to the processing of personal data. [Where applicable: CNDP declaration no. [number].]
+267	Retention period
+268	Your data is kept for {0} years from our last exchange, then deleted.
+269	Recipients
+270	Your data is intended solely for the Apixius team. It is neither sold nor transferred to third parties. It is hosted by OVH, in Europe.
+271	Your rights
+272	You have the right to access, correct and object to the processing of your data. To exercise it, write to contact@apixius.com.
+273	Cookies
+274	This site uses no advertising or audience-measurement cookies. Fonts are loaded from Google Fonts.
+275	Contact – Free trial and demo | Apixius
+276	Contact Apixius for a free trial with no credit card, a demo or a question about our management solutions.
+277	<a href="index.html">Home</a><span>/</span><span>Contact</span>
+278	Let's talk about <span class="typed" data-words="your business|your project|your free trial"><span class="typed__text">your business</span></span>
+279	A question, a demo, a free trial? Leave us a message and we will get back to you quickly.
+280	Our details
+281	A team that listens
+282	Fill in the form or write to us directly by e-mail: we will get back to you quickly.
+283	<small>E-mail</small><strong>contact@apixius.com</strong>
+284	<small>Free trial</small><strong>{0} days, no credit card</strong>
+285	<small>Personalised demo</small><strong>Tailored to your business</strong>
+286	Request a trial or a demo
+287	Full name *
+288	Business *
+289	E-mail *
+290	Phone *
+291	Type of business
+292	Restaurant / café
+293	Hotel / riad
+294	Retail
+295	Billiards hall / leisure
+296	Other
+297	Pack you are interested in
+298	I don't know yet
+299	Café / Snack bar
+300	Restaurant
+301	Restaurant Pro
+302	Shop
+303	Games hall
+304	Hotel
+305	Custom
+306	Your request
+307	Free trial
+308	Demo
+309	Pilot customer
+310	Question
+311	Message
+312	Tell us about your business…
+313	Do not fill in
+314	I agree that my data may be used to answer my request, in accordance with the <a href="confidentialite.html">privacy policy</a>.
+315	Send my request
+316	Kitchen display system (KDS) for restaurants – {0} | Apixius
+317	{0} replaces paper tickets in the kitchen: dishes by preparation station, colours by waiting time, Pass view, waiter notified on their POS and preparation times measured.
+318	What is a KDS screen?
+319	KDS stands for Kitchen Display System: a screen in the kitchen that shows orders instead of printed tickets.
+320	Do I need to keep the kitchen printer?
+321	No, if the preparation station is set to “screen only”. But the printer serves as a backup: if the screen stops responding, the paper ticket prints automatically.
+322	Does the waiter know when it's ready?
+323	Yes. An “N ready” counter appears on their table in the POS, with a chime.
+324	Does a table change follow through to the kitchen?
+325	Yes. The table and the waiter are refreshed on every display.
+326	The kitchen display (KDS) that replaces paper tickets
+327	With {0}, dishes arrive on a screen in the kitchen, by preparation station. Cooks see what is waiting, what is late and what is ready, and the waiter is notified.
+328	{0} · Kitchen display
+329	Tickets that fall, get lost or get stained are part of daily kitchen life. A kitchen display, or KDS (Kitchen Display System), shows dishes by preparation station, sorted by course, with a colour based on waiting time: normal, nearly late, late.
+330	{0} receives orders from the dining room, the QR code ({1}) and takeaway ({2}). When a dish is ready, the table shows “N ready” on the POS and the waiter hears a chime. If the screen stops responding, the paper ticket prints automatically.
+331	each screen counts as a till workstation ({0} DH)
+332	{0} kitchen display with dishes by station – {1} (demo data)
+333	{0} kitchen display with dishes by station
+334	The kitchen display
+335	Dishes shown by preparation station: hot, cold, pastry, bar…
+336	Sorted by course: starters, mains, desserts
+337	Colour by waiting time: normal, nearly late, late
+338	“TAKEAWAY {0}:{1}” labels for {2} orders
+339	Kitchen actions
+340	Ready, redo or seen, on one dish or the whole ticket
+341	A cancelled dish stays on screen until the kitchen has seen it
+342	The pass
+343	“Pass” view: ready dishes, grouped by order
+344	“Served” button to clear the pass
+345	In the dining room
+346	“N ready” shown on the POS tables
+347	Banner in the waiter's order
+348	Chime when a waiter's dishes are ready
+349	Tracking
+350	Preparation time by station
+351	Waiting time at the pass
+352	Late dishes
+353	Preparation stations shown on each screen
+354	“Screen only” stations, with no paper ticket
+355	Alert delays set by preparation station
+356	Any screen or tablet with a browser
+357	Kitchen printer as a backup: the paper ticket prints if the screen stops responding
+358	A kitchen with several stations and busy services.
+359	Fast food and dark kitchens

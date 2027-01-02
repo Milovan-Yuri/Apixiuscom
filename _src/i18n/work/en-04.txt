@@ -1,0 +1,180 @@
+720	Cancelling a line already sent to the kitchen
+721	Changing tables and merging bills
+722	Refund, reopening, corrected payment method
+723	Nothing is ever deleted: every action is recorded
+724	Till closing
+725	X report at any time
+726	Numbered, locked Z report, manual or automatic
+727	Cash float counted in notes and coins
+728	Today's dashboard
+729	Receipts and invoices
+730	Chained receipts that cannot be altered
+731	Duplicate, summary bill and receipt by e-mail
+732	Numbered invoices and credit notes, in A4 or on a receipt
+733	Receipts printed in one or two languages
+734	Business continuity
+735	Order taking without a network, sent as soon as the connection returns
+736	Backup server on a second PC
+737	Online version that can serve as a backup
+738	Rights by role, outlet and workstation: allowed, manager code or forbidden
+739	End-of-day time and automatic Z report
+740	Kitchen ticket routing: product type, preparation station, printer
+741	POS pages, button layout, product photos and themes
+742	Product import from Excel
+743	One till per workstation or per waiter
+744	Network thermal receipt printers (ESC/POS), in the dining room and the kitchen
+745	Cash drawer connected to the printer, every opening recorded
+746	Touch PC, Android tablet or phone
+747	Table service, several dining rooms, sending to the kitchen by station.
+748	Cafés and bars
+749	Fast payment at the counter and on the terrace.
+750	Snack bars and fast food
+751	Quick orders, takeaway with {0}.
+752	Accounting, expenses and cash flow for restaurants – {0} | Apixius
+753	{0}, the bridge between your POS and your accountant: entries drawn from Z reports, FEC, CSV and Excel export, expenses with receipts, bank, reconciliation, VAT to declare and monthly result.
+754	Does {0} replace my accountant?
+755	No. {0} prepares the entries and gives you your figures, but it does not produce balance sheets, depreciation or filed returns. It saves your accountant time.
+756	Which formats does it export to?
+757	FEC, CSV and Excel.
+758	Can bank statements be imported?
+759	Yes, in CSV or Excel, then reconciled with the recorded transactions.
+760	Where do the sales come from?
+761	From the POS Z reports, which are locked: entries do not change afterwards.
+762	Coming soon · Accounting bridge
+763	The bridge between your POS and your accountant
+764	{0} turns your sales into accounting entries, tracks your expenses, your bank and your cash flow, and gives you your monthly result.
+765	{0} · Accounting bridge
+766	Re-entering each day's sales for the accountant wastes time and creates errors. {0} draws entries directly from the Z reports: sales, VAT by rate, payments and internal accounts. The month is validated then locked, and exported in FEC, CSV or Excel.
+767	Expenses are recorded with a photo of the receipt, suppliers are paid and matched, and bank statements are imported to be reconciled. You see the VAT to declare, your forecast cash flow at {0}, {1}, {2} and {3} days, and your monthly result with the food cost ratio and the staff cost ratio.
+768	Accounting entries
+769	Entries drawn from Z reports: sales, VAT by rate, payments, internal accounts
+770	Month validated then locked
+771	FEC, CSV and Excel export
+772	Expenses and suppliers
+773	Expenses with a photo of the receipt
+774	Supplier payments and matching
+775	Aged balance
+776	Bank and cash flow
+777	Bank accounts
+778	Cash deposits
+779	Card settlements with fees
+780	Forecast cash flow at {0}, {1}, {2} and {3} days
+781	Bank statements
+782	Statement import in CSV or Excel
+783	Reconciliation with transactions
+784	Management
+785	VAT to declare by period
+786	Monthly result with food cost ratio and staff cost ratio
+787	Budget versus actual
+788	VAT period
+789	Monthly budget
+790	A phone to photograph receipts
+791	Clean figures to hand over every month.
+792	Tourist tax and hotel sales in the entries.
+793	Accountants
+794	Less data entry, ready-to-use exports.
+795	Staff
+796	Billiards hall management software – {0} | Apixius
+797	{0}, the software for billiards halls and cafés with billiards: per game or hourly rental, the bill follows the player, loser pays, waiting list and table utilisation.
+798	Who pays for the game?
+799	Whoever is chosen at the end: the loser by default, or a split between the losers or all players, or another payer.
+800	Does the price change during a game?
+801	No. It is locked at the start of the game.
+802	Does a forgotten game block the till closing?
+803	No. It only gives a warning, and the game counts on the day it ends.
+804	Can I charge per game and per hour?
+805	Yes, both, with a minimum and rounding set per table type.
+806	Billiards management
+807	Billiards hall management software where the bill follows the player
+808	With {0}, each game or hourly rental automatically goes on the right bill, along with the player's drinks.
+809	{0} · Billiards management
+810	In a billiards hall, unbilled playing time is lost money. {0} tracks each table and calculates the price according to your rules: per game or hourly rental, minimum and rounding, with a duration alert. The price is locked at the start of the game.
+811	At the end, the game goes on the bill of the loser, the losers in equal shares, all players or another payer. A waiting list per table type offers the next player the loser's place, and both the score and the bill follow the player, even to another table.
+812	included in the Games hall pack
+813	Live billiard tables, with time and amount – {0} (demo data)
+814	Live billiard tables, with time and amount
+815	Game tables
+816	Per game or hourly rental
+817	Minimum and rounding
+818	Duration alert
+819	Price locked at the start of the game
+820	The bill follows the player
+821	Game on the bill of the loser, the losers in equal shares or all players
+822	Or on another payer's bill
+823	Score and bill follow the player, even to another table
+824	Waiting list
+825	Waiting list per table type
+826	The next player is offered the loser's place
+827	Corrected duration or cancelled game
+828	The old line remains visible, crossed out
+829	Reports
+830	Number of games
+831	Table utilisation and revenue per hour
+832	Billiards history on the customer record
+833	Table types: game and hour products, minimum, rounding, alert, drawing
+834	Tables in the hall
+835	Billiards halls
+836	Several tables and a waiting list.
+837	Cafés with billiards
+838	Games and drinks on the same bill.
+839	Games halls
+840	Playing time billed according to your rules.
+841	Bowling &amp; leisure · <em class="soon-tag">coming soon</em>
+842	Bowling and leisure centre management software – {0} | Apixius
+843	{0} manages bowling lanes and rooms rented by the hour (karaoke, PS5, virtual reality): lane opening, games, shoes, online bookings, birthdays and game control.
+844	Does Apixius count the scores?
+845	No. The centre's scoring system counts them. {0} sells, assigns groups and takes payment, then compares games sold and games played in the evening.
+846	Can I sell by the hour rather than by the game?
+847	Yes. Each activity type accepts per-player games or lane hours, which also works for karaoke and PS5.
+848	Can two staff members book the same lane?
+849	No. The duplicate is refused when saving, even for an online booking.
+850	Is {0} linked to my scoring system?
+851	Not yet: staff open the lane in Apixius and on the scoring console. The link will be made with each manufacturer's agreement.
+852	Coming soon · Bowling &amp; leisure
+853	Management software for bowling alleys and leisure centres
+854	{0} manages your bowling lanes and rooms rented by the hour directly in the POS: opening, games, shoes, bookings, birthdays and evening control.
+855	{0} · Bowling &amp; leisure
+856	In a leisure centre, everything moves fast: groups arriving, lanes freeing up, shoes to lend, a birthday at {0}:00. {1} places your lanes on the floor plan, with their status calculated automatically: free, booked, in play, overtime or out of order. A lane is opened on a single screen, with the players, games or duration and shoes.
+857	Bookings ({0} included) refuse duplicates, even online, and the family bowling at {1}:00 and dining at {2}:00 is in the same diary. In the evening, the manager compares the games counted by the scoring system with the games sold, and sees the difference in dirhams. The same module handles karaoke, PS5 or virtual reality by the hour.
+858	Lanes on the floor
+859	Lanes placed on the floor plan, twin lanes grouped in pairs
+860	Five statuses calculated automatically: free, booked, in play, overtime, out of order
+861	Opening on a single screen: players by rate, games or duration, shoes
+862	Expected end time calculated automatically
+863	Lane out of order with dates and reason
+864	During play
+865	One button to add a game, with a “next game” rate
+866	Adding a player, changing lanes or several lanes for one group
+867	Group bill paid in advance or at the end
+868	All payments: cash, card, customer account, hotel room, loyalty
+869	Shoes lent by size, reminder for pairs not returned
+870	{0} included: a lane is never booked twice
+871	Duration calculated from players and games
+872	Online booking with tracking by link
+873	Deposit, waiting list, public holiday and school holiday rates
+874	Birthdays and companies
+875	Priced quote, sent, accepted, with a new version if needed
+876	Event file: child, cake, room, host, schedule
+877	Day sheet printed in A4
+878	On arrival, the quote goes on the bill at the promised prices
+879	Control and figures
+880	Game counter of each lane entered in the evening
+881	Games counted and games sold compared, difference in dirhams
+882	Control right separate from lane opening
+883	Occupancy, revenue per lane and per hour, spend per player, breakdowns
+884	Activity types: bowling, kids' bowling, karaoke, PS5… (duration, players, shoes, payment, bookable online)
+885	Rate per game per player or per lane hour
+886	Buffer between two groups and “ending soon” alert
+887	Shoe stock by size, or a simple “rental” product
+888	Prices by day, time and period, and packages with a drink
+889	Deposit on booking and quote validity period
+890	The usual tills: touch PC or tablet, network printer
+891	The centre's scoring system stays separate: {0} does not control the bowling machines
+892	Bowling alleys
+893	Lanes, groups and shoes to keep track of.
+894	Leisure complexes
+895	Bowling, billiards, karaoke and café in the same software.
+896	Hotels and golf courses
+897	A bowling alley linked to the room bill.
+898	Hotel management software (PMS) for hotels and riads in Morocco – {0} | Apixius
+899	{0}, the PMS for hotels, riads and guesthouses: room plan, bookings without overbooking, guest folio, police forms, tourist tax, housekeeping on a phone and RevPAR.

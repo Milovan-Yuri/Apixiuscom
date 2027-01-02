@@ -1,3 +1,33 @@
+// Textes affichés par JavaScript, traduits selon la langue de la page (<html lang>)
+const APIX_LANG = document.documentElement.lang || 'fr';
+const APIX_DICT = {
+  en: {
+    "Merci de remplir les champs obligatoires (*) et d'accepter la politique de confidentialité.": "Please fill in the required fields (*) and accept the privacy policy.",
+    "Merci de remplir les champs obligatoires (*) et d'accepter les conditions.": "Please fill in the required fields (*) and accept the terms.",
+    "Envoi en cours…": "Sending…",
+    "Merci ! Votre demande a bien été envoyée. Nous vous recontactons très vite.": "Thank you! Your request has been sent. We will get back to you very soon.",
+    "Merci ! Votre demande est bien enregistrée. Nous vous recontactons très vite pour activer votre compte.": "Thank you! Your request has been recorded. We will get back to you very soon to activate your account.",
+    "L'envoi n'a pas fonctionné. Écrivez-nous directement à": "Sending failed. Write to us directly at",
+    "Envoyer ma demande": "Send my request",
+    "Envoyer ma demande d'accès": "Send my access request", "Demander mon devis": "Request my quote", "Devenir client pilote": "Become a pilot customer",
+    "jusqu’à": "up to", "de": "from", "à": "to", "chambres": "rooms", "Pack Restaurant (−30 %)": "Restaurant pack (−30%)",
+    "Plus de": "More than", "Sur devis": "On quotation", "HT / an": "excl. tax / year", "HT / mois": "excl. tax / month"
+  },
+  ar: {
+    "Merci de remplir les champs obligatoires (*) et d'accepter la politique de confidentialité.": "يرجى ملء الحقول الإلزامية (*) والموافقة على سياسة الخصوصية.",
+    "Merci de remplir les champs obligatoires (*) et d'accepter les conditions.": "يرجى ملء الحقول الإلزامية (*) والموافقة على الشروط.",
+    "Envoi en cours…": "جارٍ الإرسال…",
+    "Merci ! Votre demande a bien été envoyée. Nous vous recontactons très vite.": "شكرًا! تم إرسال طلبك بنجاح. سنتواصل معك قريبًا جدًا.",
+    "Merci ! Votre demande est bien enregistrée. Nous vous recontactons très vite pour activer votre compte.": "شكرًا! تم تسجيل طلبك. سنتواصل معك قريبًا جدًا لتفعيل حسابك.",
+    "L'envoi n'a pas fonctionné. Écrivez-nous directement à": "لم ينجح الإرسال. راسلنا مباشرة على",
+    "Envoyer ma demande": "أرسل طلبي",
+    "Envoyer ma demande d'accès": "أرسل طلب الوصول", "Demander mon devis": "اطلب عرض السعر", "Devenir client pilote": "كن زبونًا رائدًا",
+    "jusqu’à": "حتى", "de": "من", "à": "إلى", "chambres": "غرفة", "Pack Restaurant (−30 %)": "باقة Restaurant (−30%)",
+    "Plus de": "أكثر من", "Sur devis": "حسب عرض سعر", "HT / an": "دون رسوم / سنويًا", "HT / mois": "دون رسوم / شهريًا", " DH": " درهم"
+  }
+};
+window.T = t => (APIX_DICT[APIX_LANG] || {})[t] || t;
+
 // Apixius – interactions
 const header = document.getElementById('header');
 const burger = document.getElementById('burger');

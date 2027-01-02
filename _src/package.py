@@ -39,7 +39,10 @@ if mode == 'complet':
     for dest, src in files.items():
         if dest.endswith('.html'):
             h = (ROOT / src).read_text(encoding='utf-8')
-            h = h.replace('href="index.html', 'href="accueil.html')
+            if '/' in dest:  # en/ et ar/ : leur accueil reste index.html ; seul le lien vers le français change
+                h = h.replace('href="../index.html', 'href="../accueil.html')
+            else:
+                h = h.replace('href="index.html', 'href="accueil.html').replace('href="en/accueil.html', 'href="en/index.html').replace('href="ar/accueil.html', 'href="ar/index.html')
             h = h.replace('<meta charset="UTF-8">', '<meta charset="UTF-8">\n  <meta name="robots" content="noindex">', 1)
             contents[dest] = h
     files['index.html'] = 'coming-soon.html'

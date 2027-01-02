@@ -1,0 +1,180 @@
+1260	Bonuses and offers
+1261	Points multiplied by day, time, product or category
+1262	Welcome and birthday offers
+1263	Offer for long-absent customers
+1264	Points-free offers and referrals
+1265	Member area
+1266	Personal page via a link or a QR code printed on the receipt
+1267	Balance, rewards and history
+1268	Online sign-up with dated consent
+1269	The member can leave the club
+1270	Card and tiers
+1271	Member card with a barcode to scan at the till
+1272	Tiers (for example Silver, Gold) based on spending or visits over {0} months
+1273	Rewards reserved for a tier
+1274	Tracking
+1275	Filtered member lists: spending, visits, absent customers
+1276	CSV export
+1277	Alerts on unusual manual corrections
+1278	Amount per point, minimum receipt and maximum points
+1279	Points expiry (never by default)
+1280	Bonuses, rewards and tiers
+1281	E-mail reminders: at most one per week, only with consent
+1282	Online sign-up
+1283	Barcode scanner for the member card
+1284	QR code printed on the receipt
+1285	Bring lunchtime customers back.
+1286	Cafés
+1287	A free drink after a few visits, without a cardboard card.
+1288	Offers for the best customers.
+1289	Sales reports and statistics for restaurants – {0} | Apixius
+1290	{0}: sales pivot tables by product, waiter, hour or VAT, ready-made templates, PDF, Excel and CSV export, sales journal and automatic e-mail delivery.
+1291	Can my accountant receive the figures directly?
+1292	Yes, through a scheduled delivery in Excel or CSV.
+1293	Do reports change after a correction?
+1294	A correction counts on the day it is made. Z reports never change.
+1295	Can I see several restaurants together?
+1296	Yes, with the group space.
+1297	What is the difference with the included dashboard?
+1298	The included dashboard shows today's figures. {0} cross-references all the data, over the period of your choice, and exports it.
+1299	Sales reports that answer your real questions
+1300	{0} gives you custom reports: choose the rows and columns, save your templates and receive your reports by e-mail.
+1301	{0} · Detailed reports
+1302	Which product sells best on Saturday night? Which waiter has the highest average ticket? How much VAT per rate this month? {0} answers in a few clicks, with pivot tables you build yourself: category, product, waiter, day, hour, payment method, VAT…
+1303	Reports can be exported in PDF, Excel and CSV for your accountant, the sales journal is built from locked Z reports, and your reports can be sent automatically by e-mail after each Z report or as often as you like. With the group space, you bring several restaurants together.
+1304	included in the Café, Restaurant and Games hall packs
+1305	Sales pivot table by category and product – {0} (demo data)
+1306	Sales pivot table by category and product
+1307	Today's dashboard – {0} (demo data)
+1308	Pivot tables
+1309	Rows and columns of your choice: category, product, waiter, day, hour, payment method, VAT…
+1310	Subtotals
+1311	Templates
+1312	Ready-made templates
+1313	Templates saved by you
+1314	Period and filters
+1315	Exports
+1316	PDF, Excel and CSV export for the accountant
+1317	Sales journal built from locked Z reports
+1318	Automatic delivery
+1319	By e-mail after each Z report
+1320	Or every hour, day, week or month
+1321	Recipients of your choice
+1322	All your modules
+1323	Kitchen, reservations, billiards, staff, stock
+1324	Hotel, QR code, delivery, loyalty, expenses
+1325	Several restaurants with the group space
+1326	Saved templates
+1327	Scheduled deliveries and recipients
+1328	Managers
+1329	Run the business without staying at the restaurant.
+1330	Ready-to-use exports.
+1331	Groups
+1332	Several businesses in the same reports.
+1333	Services – Setup, training, support and hardware | Apixius
+1334	Apixius supports you from A to Z: configuration, product import, training, support, POS hardware and backup server.
+1335	<a href="index.html">Home</a><span>/</span><span>Services</span>
+1336	Our services
+1337	We support you <span class="typed" data-words="from A to Z|every day|at every step"><span class="typed__text">from A to Z</span></span>
+1338	Changing software shouldn't be an ordeal. From installation to support, our team is by your side.
+1339	What we do for you
+1340	Much more than software
+1341	We stay by your side before, during and after setup.
+1342	We configure your modules, your tills, your users and their access rights to suit your organisation.
+1343	Data import
+1344	Products, prices, customers, suppliers: we take over your existing data for a start with no re-entry.
+1345	Team training
+1346	On-site or remote sessions so everyone is comfortable from day one.
+1347	Support &amp; assistance
+1348	A team you can reach by e-mail and through the contact form to answer your questions.
+1349	Touch PC, tablet, network receipt printer, cash drawer, barcode scanner: a quote tailored to your business, never imposed.
+1350	A backup PC on site: if the internet or a workstation goes down, the POS switches over automatically and keeps selling.
+1351	Multi-site
+1352	Roll-out across several sites, with a {0}% discount on the subscription from the second business.
+1353	Advice &amp; follow-up
+1354	We analyse your figures with you to help you get the most out of Apixius.
+1355	How it works
+1356	Your setup in {0} steps
+1357	Call &amp; demo
+1358	We get to know your business and show you Apixius applied to your activity.
+1359	You try the platform for {0} days, with no credit card.
+1360	Configuration &amp; training
+1361	We configure everything, import your products and train your teams.
+1362	Ongoing follow-up
+1363	Our support team stays with you and evolves your tool with you.
+1364	A single fee, no nasty surprises
+1365	Setup is billed <strong>only once, {0} DH excl. tax</strong>. It includes:
+1366	<strong>Full configuration</strong>Modules, tills, users, taxes and payment methods.
+1367	<strong>Installation</strong>On your workstations, tablets and printers.
+1368	<strong>Training for your teams</strong>{0} hours, remotely. Menu import, an on-site visit or more training: on quotation.
+1369	Free setup for the first customers
+1370	The first {0} businesses become pilot customers: free setup and −{1}% on the subscription for {2} months, in exchange for their testimonial.
+1371	Become a pilot customer
+1372	Solutions – {0}, {1}, {2}, {3}, {4}… | Apixius
+1373	All Apixius modules: POS, kitchen display, QR code ordering, delivery, stock, retail, hotel, reservations, billiards, bowling, ordering kiosk, loyalty, staff, reports and accounting.
+1374	<a href="index.html">Home</a><span>/</span><span>Solutions</span>
+1375	All your management tools, <span class="typed" data-words="finally connected|in a single software|accessible anywhere"><span class="typed__text">finally connected</span></span>
+1376	A POS at the centre, and modules you add depending on your trade. They share the same data: a sale updates stock, the kitchen, the room bill and your reports.
+1377	By trade
+1378	Which modules for your business?
+1379	A few common combinations. You can add or remove a module at any time.
+1380	Restaurant &amp; café
+1381	POS, kitchen display, QR code at the table and delivery.
+1382	<a href="#caisse">{0}</a><a href="#kds">{1}</a><a href="#order">{2}</a><a href="#go">{3}</a><a href="#club">{4}</a>
+1383	Retail &amp; shops
+1384	Barcodes, variants and stock updated with every sale.
+1385	<a href="#caisse">{0}</a><a href="#retail">{1}</a><a href="#stock">{2}</a><a href="#club">{3}</a>
+1386	Hotel &amp; riad
+1387	Rooms, reservations, and the restaurant linked to the bill.
+1388	<a href="#stay">{0}</a><a href="#book">{1}</a><a href="#caisse">{2}</a><a href="#order">{3}</a>
+1389	Bowling &amp; leisure
+1390	Lanes, billiards, karaoke and drinks on the same bill.
+1391	<a href="#bowl">{0}</a><a href="#pool">{1}</a><a href="#caisse">{2}</a><a href="#club">{3}</a>
+1392	Fast food &amp; snack bar
+1393	Ordering kiosk, kitchen display and order number.
+1394	<a href="#caisse">{0}</a><a href="#kiosk">{1}</a><a href="#kds">{2}</a><a href="#club">{3}</a>
+1395	{0} · The POS, included in every plan
+1396	The POS that keeps up with service
+1397	Order taking and payment, from the dining room to the counter. {0} runs on a touch PC, tablet and phone, and keeps taking orders when the internet or the server is down.
+1398	Floor plan by zone, table status, timer and several bills per table
+1399	Touch order taking: categories, options and combos, sent to the kitchen by station
+1400	Several payment methods, bill splitting, discounts, customer accounts, invoices and credit notes
+1401	Tracked corrections: nothing is deleted without a trace, chained receipts
+1402	Cash float, X and Z reports, today's dashboard
+1403	Offline working: the order is sent as soon as the network returns
+1404	<strong>Who is it for?</strong> Restaurants, cafés, bars, snack bars, fast food
+1405	<span class="tag tag--main">{0} DH excl. tax / month</span><span class="tag">{1} full workstation included · additional till workstation {2} DH</span>
+1406	All {0} features →
+1407	{0} screen (demo data)
+1408	Another {0} screen (demo data)
+1409	Modules
+1410	Food service
+1411	From the kitchen ticket to delivery, every order follows the same path.
+1412	Kitchen tickets on a screen, no longer on paper
+1413	Orders from the dining room, the QR code and takeaway arrive in the kitchen by preparation station. The waiter is notified on their POS when it is ready.
+1414	Tickets by preparation station, “to follow” dishes waiting to be called
+1415	Colours by waiting time
+1416	Dish or whole ticket “ready” in one tap
+1417	“Pass” view: what is ready to serve
+1418	Reports: preparation time, waiting time and delays
+1419	<strong>Who is it for?</strong> Restaurants with a kitchen
+1420	<span class="tag tag--main">{0} DH excl. tax / month</span><span class="tag">each screen counts as a till workstation ({1} DH)</span>
+1421	{0} · QR code ordering
+1422	Your customers order from their table
+1423	The customer scans the QR code on their table, browses the menu and orders. A waiter approves on the POS, or the order is accepted automatically.
+1424	One QR code per table, menu always in sync with the POS
+1425	Approval by a waiter or automatic acceptance
+1426	“Call a waiter” and “Request the bill” buttons
+1427	Order tracking by the customer: preparing, ready
+1428	Dedicated reports
+1429	<strong>Who is it for?</strong> Restaurants, cafés, terraces
+1430	<span class="tag tag--main">{0} DH excl. tax / month</span><span class="tag">included in the Restaurant Pro pack</span>
+1431	{0} · Takeaway and delivery
+1432	Takeaway and delivery, without a notebook
+1433	All takeaway and delivery orders on a tracking board, with the requested time, phone number, address and driver.
+1434	Takeaway and delivery orders, requested time, phone number and address
+1435	Delivery zones with fees, drivers and money to collect
+1436	Tracking board: preparing, ready, out for delivery, handed over
+1437	Commission-free online ordering, scheduled time
+1438	Platform orders entered, commission in reports
+1439	<strong>Who is it for?</strong> Restaurants, snack bars, pizzerias, dark kitchens

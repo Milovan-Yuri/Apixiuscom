@@ -1,0 +1,180 @@
+540	<a class="btn btn--ghost-dark" href="services.html">Discover our services</a>
+541	Simple packs, no surprises
+542	Prices excl. tax per business. Pay yearly and get {0} months free.
+543	For the counter and quick service.
+544	<strong>{0} DH</strong><span>excl. tax / month</span>
+545	{0} POS
+546	{0} workstations: {1} full + {2} till
+547	See details
+548	Recommended
+549	For the dining room, the kitchen and your regulars.
+550	{0} workstations: {1} full + {2} tills
+551	{0} (loyalty)
+552	To run the whole house.
+553	{0} workstations: {1} full + {2} tills
+554	{0} and {1}
+555	Also: <a href="tarifs.html">Shop ({0} DH)</a> and <a href="tarifs.html">Games hall ({1} DH)</a> packs, <a href="tarifs.html#hotel">hotels and riads from {2} DH / month →</a>
+556	Launch offer
+557	Become a pilot customer: −{0}% for {1} months
+558	Reserved for the first {0} businesses, in exchange for your feedback on Apixius. Setup is free.
+559	I want it
+560	Do you have questions?
+561	Here are the answers to the most common questions. For anything else, our team is here.
+562	Ask a question
+563	Do I need to install anything?
+564	No. Apixius runs entirely online, from your browser, on a computer, tablet or mobile. Only POS hardware (printer, cash drawer…) is needed if you require it.
+565	Can I try before committing?
+566	Yes. The trial is free and requires no credit card.
+567	Can I add modules later?
+568	Yes, you can add a module at any time from {0} DH per month, or move up to a higher pack.
+569	I have several businesses, how does it work?
+570	Each business has its own subscription, and you get a {0}% discount from the second one.
+571	Access request and quote – Create an account | Apixius
+572	Create your Apixius account, request a quote or become a pilot customer. {0}-day free trial with no credit card.
+573	<a href="index.html">Home</a><span>/</span><span>Access request</span>
+574	Customer area
+575	Create your <span class="typed" data-words="Apixius account|access|custom quote"><span class="typed__text">Apixius account</span></span>
+576	Request your access or a quote in a few minutes. We prepare your space and send you your login details by e-mail.
+577	Already a customer?
+578	The online customer area is coming soon. In the meantime, your login details are sent to you by e-mail.
+579	How does it work?
+580	<strong>You fill in the form</strong>A few details about your business.
+581	<strong>We get back to you</strong>To confirm your needs or send you your quote.
+582	<strong>You receive your access</strong>Your account is ready, the {0}-day free trial begins.
+583	<strong>No credit card</strong>No payment for the trial.
+584	<strong>No commitment</strong>You decide at the end of the trial.
+585	Create my account
+586	Quote request
+587	Pilot customer (−{0}%)
+588	You
+589	First name *
+590	Last name *
+591	Your login details will be sent there
+592	Your business
+593	Business name *
+594	City *
+595	Snack bar / bakery
+596	Number of businesses
+597	{0} to {1}
+598	More than {0}
+599	Your plan
+600	Preferred pack
+601	Café / Snack bar – {0} DH / month
+602	Restaurant – {0} DH / month
+603	Restaurant Pro – {0} DH / month
+604	Shop – {0} DH / month
+605	Games hall – {0} DH / month
+606	Hotel – from {0} DH / month
+607	Custom – from {0} DH / month
+608	Billing
+609	Monthly
+610	Yearly ({0} months free)
+611	Number of rooms
+612	Restaurant in the hotel?
+613	No
+614	Yes
+615	Extra modules or services <small>(optional)</small>
+616	Additional full workstation
+617	Additional till workstation
+618	{0} (kitchen)
+619	{0} (delivery)
+620	{0} (shop)
+621	{0} (hotel)
+622	{0} (reports)
+623	{0} (outside hotels)
+624	coming soon
+625	POS hardware
+626	Backup server
+627	Your message
+628	Number of tills, existing hardware, preferred start date…
+629	I agree that my data may be used to create my account and answer my request, in accordance with the <a href="confidentialite.html">privacy policy</a> and the <a href="cgv.html">terms of sale</a>.
+630	Send my access request
+631	POS software for shops, groceries and convenience stores – {0} | Apixius
+632	{0}, the POS for shops: barcode scanning, {1}*code entry, size and colour variants, returns and vouchers, EAN-13 labels and products sold by weight.
+633	Does my scale need to be compatible?
+634	It must print EAN-13 labels (prefixes {0} to {1}) with the weight or the price. The POS reads them when scanned.
+635	How does an exchange work?
+636	It is a return as a voucher, followed by a new sale paid with that voucher.
+637	My products have no barcodes: is that a problem?
+638	No. The POS generates internal EAN-13 codes and prints the labels on A4 sheets.
+639	Is Apixius suited to Morocco?
+640	Yes. Apixius is designed first and foremost for Morocco: amounts in dirhams, VAT by rate, ICE on invoices, optional stamp duty, and an interface in French, Arabic and English. Receipts can be printed in one or two languages.
+641	POS software for shops, groceries and convenience stores
+642	{0} adapts the Apixius POS to retail: barcode scanning, item variants, returns, labels and products sold by weight, with the same stock as the rest of the software.
+643	{0} · Retail POS
+644	A shop till has to be fast: scan, take payment, give change. With {0}, the shop till becomes the home screen: a scan followed by Enter adds the item, entering “{1}*code” adds several, and a sale can be put on hold to serve the next customer.
+645	Variants (size, colour…) are created automatically, returns are linked to the original receipt and refunded in cash or as a voucher. No barcodes on your products? The POS generates EAN-13 codes and prints the labels. Your scale's labels are read when scanned.
+646	included in the Shop pack
+647	Shop till with barcode scanning – {0} (demo data)
+648	Shop till with barcode scanning
+649	Shop till
+650	Scan then Enter to add an item
+651	“{0}*code” entry for several items
+652	Sales on hold
+653	Instant payment
+654	Barcodes and labels
+655	Several barcodes per product
+656	Internal EAN-13 codes generated
+657	Labels on A4 sheets: name, code and price
+658	Variants
+659	One model with up to {0} attributes: size, colour, volume…
+660	Variants created automatically
+661	Import from Excel
+662	Returns and vouchers
+663	Return linked to the original receipt
+664	Refund in cash or as a voucher
+665	Exchange and defective item
+666	Products sold by weight
+667	Price per kilo, litre or metre
+668	Reading scale labels with the weight or the price
+669	Type of business: shop or grocery
+670	Return period, with a warning
+671	Voucher validity period
+672	Scale code format
+673	Barcode scanner
+674	Network receipt printer
+675	A4 printer for labels
+676	Label-printing scale: its labels are read when scanned (the scale is not connected to the POS)
+677	Shops
+678	Clothing, shoes, accessories.
+679	Groceries and convenience stores
+680	Barcodes and products sold by weight.
+681	Concept stores
+682	A café and a shop in the same software.
+683	POS software for restaurants and cafés in Morocco – {0} | Apixius
+684	{0}, the touch POS software for restaurants, cafés and snack bars: floor plan, order taking, sending to the kitchen, split payment, Z report, invoices with ICE. Works even without internet.
+685	Can POS software work without internet?
+686	Yes. {0} keeps taking orders on the device when the internet or the network goes down. Orders are sent as soon as the connection returns, without ever counting twice.
+687	Can a receipt that has already been paid be changed?
+688	No. It is corrected with a refund or a change of payment method, and the original receipt remains visible. That is what makes your figures reliable.
+689	Can I limit what a waiter can do?
+690	Yes. Each right is set by role, by outlet and by workstation. An action can also require the manager's code.
+691	What hardware does the POS need?
+692	A touch PC, an Android tablet or a phone, and a network thermal receipt printer. The cash drawer connects to the printer. Card payment is currently made on a separate terminal.
+693	Restaurant POS software that keeps up with service
+694	{0} is the Apixius POS: floor plan, order taking, sending to the kitchen, payment and closing, on a touch PC, tablet or phone. It keeps taking orders when the network is down.
+695	{0} · Cash register
+696	A good restaurant POS must be fast in the middle of a rush, clear for waiters and reliable for the manager. {0} was designed for the dining room as well as the counter: you see each table on the floor plan, you take the order with its combos, options and extras, and it goes straight to the right station in the kitchen.
+697	Every action is recorded: a discount, a cancellation, a refund or a change of payment method leaves a trace, and receipts are chained so they can never be altered. In the evening, the numbered Z report closes the day and the dashboard gives you your figures.
+698	{0} full workstation included · additional till workstation {1} DH
+699	Touch order taking on the {0} POS – {1} (demo data)
+700	Touch order taking on the {0} POS
+701	Floor plan with table status – {0} (demo data)
+702	Floor plan with table status
+703	Payment screen and bill splitting – {0} (demo data)
+704	Payment screen and bill splitting
+705	Floor plan and order taking
+706	Floor plan with tables, zones and decor
+707	Several bills on the same table
+708	Step-by-step combos, options and extras
+709	Courses (starter, main, dessert…) to send the next one at the right time
+710	Order placed for a colleague
+711	Per-table timer that flags a forgotten table
+712	Payment
+713	Split payment by shares or by lines
+714	Several payment methods, change and tips
+715	Customer accounts: deposits and credit with a limit
+716	Internal accounts: staff meals, complimentary items, losses
+717	Optional stamp duty
+718	Tracked corrections
+719	Discount on one line or the whole bill, complimentary items

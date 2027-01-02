@@ -19,7 +19,7 @@ if (params.get('module')) {
 
 const sync = () => {
   const t = form.querySelector('input[name=type]:checked').value;
-  btn.textContent = LABELS[t];
+  btn.textContent = T(LABELS[t]);
   hotelRow.hidden = !(packSelect.value === 'hotel' || form.activite.value.startsWith('Hôtel'));
 };
 form.addEventListener('change', sync);
@@ -30,21 +30,21 @@ form.addEventListener('submit', async e => {
   msg.className = 'form__msg';
   if (!form.checkValidity()) {
     form.classList.add('was-validated');
-    msg.textContent = 'Merci de remplir les champs obligatoires (*) et d\'accepter les conditions.';
+    msg.textContent = T('Merci de remplir les champs obligatoires (*) et d\'accepter les conditions.');
     msg.classList.add('is-error');
     form.querySelector(':invalid')?.focus();
     return;
   }
-  btn.disabled = true; btn.textContent = 'Envoi en cours…';
+  btn.disabled = true; btn.textContent = T('Envoi en cours…');
   try {
     const res = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
     const data = await res.json();
     if (!res.ok || !data.ok) throw new Error(data.error);
     form.reset(); form.classList.remove('was-validated');
-    msg.textContent = 'Merci ! Votre demande est bien enregistrée. Nous vous recontactons très vite pour activer votre compte.';
+    msg.textContent = T('Merci ! Votre demande est bien enregistrée. Nous vous recontactons très vite pour activer votre compte.');
     msg.classList.add('is-ok');
   } catch (err) {
-    msg.innerHTML = 'L\'envoi n\'a pas fonctionné. Réessayez dans un instant ou écrivez-nous à <a href="mailto:contact@apixius.com">contact@apixius.com</a>.';
+    msg.innerHTML = T("L'envoi n'a pas fonctionné. Écrivez-nous directement à") + ' <a href="mailto:contact@apixius.com">contact@apixius.com</a>.';
     msg.classList.add('is-error');
   } finally {
     btn.disabled = false; sync();

@@ -1,0 +1,180 @@
+1440	{0} · Ordering kiosk · coming soon
+1441	The self-service ordering kiosk
+1442	Customers choose their dishes on a touch screen, pay at the counter and receive an order number. The kiosk reads the POS menu live.
+1443	Menu with photos, options and step-by-step combos, right-to-left in Arabic
+1444	“To pay” slip with a number: nothing is a sale before payment
+1445	“Preparing” and “Ready” order-status screen on a TV
+1446	Upselling: upgrade to a combo, add a drink
+1447	{0} loyalty and “Sold out” products
+1448	<strong>Who is it for?</strong> Fast food, snack bars, cafés, bakeries, food courts
+1449	<span class="tag tag--main">Coming soon</span><span class="tag">Not yet on sale</span>
+1450	Soon
+1451	<strong>Order {0}</strong><small>Eat-in · {1} combos · to pay at the counter</small>
+1452	<strong>Order {0}</strong><small>Takeaway · preparing</small>
+1453	<strong>Order {0}</strong><small>Ready · called on screen</small>
+1454	Stock &amp; retail
+1455	Every sale updates your stock, from simple tracking to supplier purchasing.
+1456	{0} · Simple stock
+1457	Always know what you have left
+1458	Track a product in one click: it is deducted from stock with every sale. Levels are even shown on the POS buttons.
+1459	Automatic stock deduction with every sale
+1460	Goods in, losses and corrections with a reason
+1461	Blind stocktake, even on a phone
+1462	Weighted average cost and stock at the end of a day
+1463	<strong>Who is it for?</strong> Restaurants, cafés, shops
+1464	<span class="tag tag--main">{0} DH excl. tax / month</span><span class="tag">included in the Restaurant and Shop packs</span>
+1465	{0} · Advanced stock and purchasing
+1466	Control your food costs and purchasing
+1467	Everything in {0}, plus recipes, several stock locations and the full supplier workflow. You know the real cost of every dish.
+1468	Recipes and sub-recipes: cost price, food cost, yield
+1469	Several stock locations and transfers
+1470	Suppliers, purchase orders suggested from thresholds, deliveries and returns
+1471	Supplier invoices compared with orders and deliveries
+1472	Production of preparations, batches and expiry dates
+1473	<strong>Who is it for?</strong> Restaurants with a production kitchen, groups, groceries
+1474	<span class="tag tag--main">{0} DH excl. tax / month</span><span class="tag">{1} included · in the Restaurant Pro pack</span>
+1475	{0} · Retail
+1476	A POS designed for shops
+1477	The Apixius shop till: barcode scanning, item variants and sales by weight, with the same stock as the rest of the software.
+1478	Barcode scanning, “{0}*code” entry, sales on hold
+1479	Variants of the same item: size, colour…
+1480	Returns, exchanges and vouchers
+1481	Labels with internal barcodes
+1482	Products sold by weight: reading scale labels
+1483	<strong>Who is it for?</strong> Shops, groceries, convenience stores
+1484	<span class="tag tag--main">{0} DH excl. tax / month</span><span class="tag">included in the Shop pack</span>
+1485	Hospitality &amp; leisure
+1486	Trade modules linked to the POS: the room, the reservation and the billiards game end up on the right bill.
+1487	{0} · Hotel and riad
+1488	The front desk of your hotel or riad
+1489	Rooms, bookings, arrivals and departures on a single screen. The hotel's restaurant and bar use the same POS: charges go to the room.
+1490	Day-by-day room plan, with no possible overbooking
+1491	Arrivals, departures, in-house guests and room changes
+1492	Guest folio: nights, charges “to the room”, balance at check-out
+1493	Police forms and the day's declaration file
+1494	Housekeeping on a phone, maintenance and lost property
+1495	<strong>Who is it for?</strong> Hotels, riads, guesthouses, with or without a restaurant
+1496	<span class="tag tag--main">From {0} DH excl. tax / month</span><span class="tag">up to {1} rooms · {2} DH from {3} to {4} rooms</span>
+1497	{0} · Table reservations
+1498	The reservation book, finally clear
+1499	All your table reservations, lunch and dinner, on a list or a planner. When the customer arrives, the reservation opens the table on the POS.
+1500	List and planner by table, lunch and dinner services, monthly calendar
+1501	Free table suggestions, even combined, and waiting list
+1502	Online booking by the customer, with an e-mail reminder
+1503	Deposit on the customer account and no-show rate in reports
+1504	<strong>Who is it for?</strong> Restaurants that take reservations
+1505	<span class="tag tag--main">{0} DH excl. tax / month</span><span class="tag">optional on all packs</span>
+1506	{0} · Billiards
+1507	The bill follows the player
+1508	For billiards halls and cafés with billiards: each game or hourly rental automatically goes on the right bill.
+1509	Per game or hourly rental, adjustable minimum and rounding
+1510	Loser pays, or split: the game goes on the right bill
+1511	Waiting list per table type, the next player takes the loser's place
+1512	Reports: games, occupancy rate, customer history
+1513	<strong>Who is it for?</strong> Billiards halls, cafés with billiards
+1514	<span class="tag tag--main">{0} DH excl. tax / month</span><span class="tag">included in the Games hall pack</span>
+1515	{0} · Bowling and leisure · coming soon
+1516	Bowling lanes in the POS
+1517	Bowling lanes and rooms rented by the hour (karaoke, PS5, virtual reality): opening, games, shoes, bookings, birthdays and evening control.
+1518	Lanes on the floor plan, statuses calculated automatically
+1519	Opening on one screen: players, games or duration, shoes by size
+1520	Online bookings with no duplicates, {0} included
+1521	Birthdays and companies: quote, event file, day sheet
+1522	Evening control: games counted and games sold
+1523	<strong>Who is it for?</strong> Bowling alleys, leisure complexes, hotels and golf courses
+1524	<strong>Lane {0}</strong><small>In play · {1} players · expected end {2}:{3}</small>
+1525	<strong>Lane {0}</strong><small>Booked · {1}:{2} · birthday</small>
+1526	<strong>Karaoke {0}</strong><small>Hourly · {1} min left</small>
+1527	{0} · Ticketing · coming soon
+1528	Entry and the bar on the same ticket
+1529	Customers pay for entry at the door and receive a ticket with a QR code, which then pays for their drinks at the bar or at the table.
+1530	Tickets by package sold at the door, printed or sent to the phone
+1531	Entry control: green or red screen
+1532	Drinks credit deducted from the bill at the bar
+1533	Money counted only once: advance, then sale
+1534	<strong>Who is it for?</strong> Clubs, beach clubs, pools, rooftops, play parks
+1535	<strong>Entry + {0}</strong><small>Ticket no. {1} · balance {2} DH</small>
+1536	<strong>Entry + {0} drink</strong><small>Ticket no. {1} · entered at {2}:{3}</small>
+1537	<strong>Control</strong><small>Already in · {0}:{1}</small>
+1538	Customers, team &amp; management
+1539	Your customers, your team and your figures, in the same place as your business.
+1540	Bring your customers back
+1541	Your business's loyalty club: points on every receipt, gifts applied at the till like a discount, and an online page for each member.
+1542	Points on every receipt, bonuses, cap and expiry
+1543	Gifts in exchange for points and offers: welcome, birthday…
+1544	Member's online page, online sign-up, QR code on the receipt
+1545	Member card, tiers and referrals
+1546	E-mail reminders, with the customer's consent
+1547	Live
+1548	<strong>Karim B.</strong><small>Gold tier · {0} points</small>
+1549	<strong>Salma E.</strong><small>Gift available: free coffee</small>
+1550	<strong>Youssef A.</strong><small>Referral · +{0} points</small>
+1551	A well-organised team
+1552	The team's records, clock-ins, rota and hours, where they already work: on the POS.
+1553	Clock-in by code on the POS, calculated hours, corrections with a reason
+1554	Weekly rota published to the team, replacements
+1555	Absences and leave: balance, seniority, public holidays
+1556	Advances from the till and monthly timesheet: hours, overtime, night hours
+1557	Staff cost against revenue
+1558	<strong>Who is it for?</strong> Every business with a team
+1559	Your sales from every angle
+1560	Custom reports: drag fields into rows or columns, save your reports and receive them automatically by e-mail.
+1561	Pivot table: category, product, waiter, hour, VAT…
+1562	Quick periods and saved reports
+1563	PDF, Excel and CSV export for the accountant, sales journal
+1564	Automatic e-mail delivery after each Z report, every day, week or month
+1565	<strong>Who is it for?</strong> Managers and accountants
+1566	<span class="tag tag--main">{0} DH excl. tax / month</span><span class="tag">included in the Café, Restaurant and Games hall packs</span>
+1567	{0} · Accounting bridge · coming soon
+1568	Entries are drawn from the Z reports, your expenses, your bank and your cash flow are tracked, and you see your monthly result.
+1569	Entries drawn from Z reports, month validated then locked, FEC, CSV and Excel export
+1570	Expenses with a photo of the receipt, supplier payments and matching
+1571	Bank, cash deposits, card settlements and forecast cash flow
+1572	Bank statement import and reconciliation
+1573	VAT to declare, monthly result and budget versus actual
+1574	<strong>Who is it for?</strong> Restaurants, cafés, hotels, and their accountant
+1575	<strong>March</strong><small>Validated · FEC export ready</small>
+1576	<strong>VAT to declare</strong><small>By rate, for the period</small>
+1577	<strong>Cash flow</strong><small>Forecast at {0}, {1}, {2} and {3} days</small>
+1578	{0} · Payment · coming soon
+1579	The bill paid on the phone
+1580	The customer scans the QR code on the bill and pays it all, their share or a custom amount, with a tip. The POS also sends the amount to the payment terminal.
+1581	QR code on the bill, payment by shares or custom amount
+1582	Tip paid to the table's waiter
+1583	Card entered with the provider: Apixius never sees it
+1584	POS linked to the payment terminal
+1585	<strong>Who is it for?</strong> Restaurants, cafés, fast food
+1586	<strong>Table {0}</strong><small>Paid {1}/3 · {2} DH + tip</small>
+1587	<strong>Table {0}</strong><small>Bill settled by phone</small>
+1588	<strong>Terminal</strong><small>Amount sent · {0} DH</small>
+1589	Included in every pack
+1590	The foundation shared by all modules
+1591	Your key figures for the day, in real time.
+1592	Users &amp; rights
+1593	Each employee only accesses what concerns them.
+1594	Run all your outlets from a single account.
+1595	Support included
+1596	A team you can reach to help you every day.
+1597	POS and management software pricing – from {0} DH excl. tax / month | Apixius
+1598	Apixius pricing: {0} POS from {1} DH excl. tax per month, Café {2} DH, Restaurant {3} DH, Restaurant Pro, Shop and Games hall packs, hotel from {4} DH. Modules à la carte, {5} months free with yearly billing.
+1599	<a href="index.html">Home</a><span>/</span><span>Pricing</span>
+1600	Simple pricing, <span class="typed" data-words="no surprises|suited to your trade|no imposed hardware"><span class="typed__text">no surprises</span></span>
+1601	Prices excluding tax, per business. Choose the pack for your trade, or build your own plan starting from the POS at {0} DH. Pay yearly and get {1} months free.
+1602	Billing period
+1603	Monthly
+1604	Yearly <em>{0} months free</em>
+1605	Packs by trade
+1606	Restaurants, cafés and snack bars
+1607	<strong data-month="{0} DH" data-year="{1} DH">{2} DH</strong><span class="per" data-month="excl. tax / month" data-year="excl. tax / year">excl. tax / month</span>
+1608	Module by module:
+1609	· {0} DH saved every month
+1610	{0}: POS, floor plan, Z report
+1611	<a href="rapports-ventes-restaurant.html">{0}</a> · detailed reports
+1612	<a href="gestion-de-stock-restaurant.html">{0}</a> · stock management
+1613	<a href="programme-fidelite-clients.html">{0}</a> · loyalty
+1614	To run the whole house, from the kitchen to the accounts.
+1615	<a href="gestion-stock-fiches-techniques-achats.html">{0}</a> · advanced stock &amp; purchasing
+1616	<a href="ecran-cuisine-kds.html">{0}</a> · kitchen display
+1617	<a href="commande-qr-code-restaurant.html">{0}</a> · QR code menu
+1618	<a href="logiciel-livraison-vente-a-emporter.html">{0}</a> · takeaway &amp; delivery
+1619	<a href="logiciel-planning-pointage-personnel.html">{0}</a> · staff

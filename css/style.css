@@ -800,3 +800,17 @@ a.info:hover { box-shadow: var(--shadow); transform: translateX(4px); }
 .onesys-band__places span { padding: 9px 16px; border-radius: 30px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.14); color: #fff; font-weight: 600; font-size: 14.5px; }
 @media (max-width: 1080px) { .metiers--3 { grid-template-columns: repeat(2, 1fr); } .onesys-band { grid-template-columns: 1fr; padding: 40px 28px; } }
 @media (max-width: 760px) { .metiers--3, .onesys-example { grid-template-columns: 1fr; } .onesys { grid-template-columns: repeat(2, 1fr); padding: 20px; } }
+/* v8 : langues */
+.lang { display: flex; gap: 2px; padding: 3px; border-radius: 30px; background: rgba(255,255,255,.12); }
+.lang a { padding: 5px 9px; border-radius: 30px; font-size: 13px; font-weight: 700; color: rgba(255,255,255,.85); line-height: 1; }
+.lang a.is-active { background: #fff; color: var(--primary); }
+.header.scrolled .lang { background: var(--soft); }
+.header.scrolled .lang a { color: var(--text); }
+.header.scrolled .lang a.is-active { background: var(--primary); color: #fff; }
+.lang--mobile { align-self: flex-start; background: var(--soft); margin-bottom: 6px; }
+.lang--mobile a { color: var(--text); }
+.lang--mobile a.is-active { background: var(--primary); color: #fff; }
+/* Arabe : sens de lecture et police */
+[dir="rtl"] body { font-family: "Cairo", "Plus Jakarta Sans", system-ui, sans-serif; }
+[dir="rtl"] h1, [dir="rtl"] h2, [dir="rtl"] h3, [dir="rtl"] h4, [dir="rtl"] .eyebrow { letter-spacing: 0; }
+[dir="rtl"] .eyebrow { text-transform: none; }

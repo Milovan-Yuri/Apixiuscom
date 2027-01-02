@@ -1,0 +1,180 @@
+900	Can a restaurant customer charge to their room?
+901	Yes. “Charge to room” is chosen at payment, and the balance is settled at check-out.
+902	Can two receptionists sell the same last room?
+903	No. Availability is checked night by night at the moment of booking.
+904	Do housekeeping staff see guests' names?
+905	No. They only see the rooms assigned to them.
+906	Is {0} linked to Booking or Expedia?
+907	Not yet: {0} has no channel manager. Bookings from platforms are entered at reception, with their channel and commission.
+908	How much does {0} cost for a {1}-room riad?
+909	{0} DH excl. tax per month up to {1} rooms. If you also have a restaurant, the Restaurant pack is −{2}%.
+910	Hotel management (PMS)
+911	Hotel management software for hotels, riads and guesthouses
+912	{0} runs your front desk: room plan, arrivals, departures and guest folio. The restaurant and bar use the same POS: charges go to the room.
+913	{0} · Hotel management (PMS)
+914	A small hotel or riad doesn't need complicated software, but a clear tool to know who is arriving, who is leaving and which rooms are ready. {0} brings all this together on a single front-desk screen, with no possible overbooking: availability is checked night by night.
+915	The guest folio fills itself: each night is charged in the evening to the guest's account, and restaurant charges are posted “To the room”. Police forms are printed for signature, the day's declaration file is prepared, and forms are deleted automatically after the chosen period.
+916	From {0} DH excl. tax / month
+917	up to {0} rooms · {1} DH from {2} to {3} rooms
+918	Front-desk screen: arrivals, departures, in-house guests – {0} (demo data)
+919	Front-desk screen: arrivals, departures, in-house guests
+920	Day-by-day room plan – {0} (demo data)
+921	Day-by-day room plan
+922	Front desk
+923	Bookings: option with a deadline, confirmed, cancelled
+924	Check-in, check-out, room change and “No-show”
+925	Blocked room periods
+926	No overbooking possible
+927	Guest folio
+928	Each night charged in the evening to the guest's account
+929	Restaurant and bar charges “To the room”
+930	Two possible payers: the company and the guest
+931	Tourist tax
+932	Balance settled at check-out
+933	Police forms
+934	One form per person, printed for signature
+935	Day's declaration file
+936	Automatic deletion after the chosen period
+937	No ID document photos kept
+938	Housekeeping and maintenance
+939	Housekeeping screen on a phone: only assigned rooms
+940	Allocation by floor, turndown and inspection
+941	Maintenance tickets and lost property
+942	Minibar counted and billed
+943	Packages and online booking
+944	Packages: breakfast, half board…, with VAT split
+945	Optional online booking, confirmed by reception
+946	E-mails to the guest
+947	Hotel figures
+948	Occupancy rate and average rate
+949	RevPAR and TRevPAR
+950	Channel commissions, cancellations and no-shows
+951	Room types, rooms and floors (Excel import)
+952	Check-in and check-out times, night charging time
+953	Option duration
+954	Channels and customer segments
+955	Tourist taxes and form retention period
+956	Packages, minibar and online booking link
+957	A4 printer for police forms
+958	A phone for housekeeping staff
+959	A clear front desk and a linked restaurant.
+960	Riads
+961	Few rooms, lots of services.
+962	Guesthouses
+963	A simple tool, even on a phone.
+964	Delivery, takeaway and online ordering software – {0} | Apixius
+965	{0} manages takeaway and delivery: promised time, zones and fees, drivers, commission-free online ordering, platform orders and kitchen ticket sent at the right time.
+966	Do Glovo or other platform orders come in automatically?
+967	Not yet. They are entered with their reference and their commission appears in the reports. Direct integration will come platform by platform.
+968	Does an order for {0}:00 go to the kitchen as soon as it is taken?
+969	No. The ticket waits for the right time, calculated from the preparation time and the zone's delivery time, unless you click “Start now”.
+970	How do I know what a driver owes me?
+971	The tracking board shows, for each driver, the orders in progress and the amount to bring back.
+972	Does online ordering take a commission?
+973	No. The {0} online ordering link is included in the module, with no commission on sales.
+974	Takeaway, delivery and commission-free online ordering
+975	{0} brings your takeaway and delivery orders together on a tracking board, with the promised time, phone number, address and driver. Your customers can also order online, commission-free.
+976	{0} · Takeaway &amp; delivery
+977	Delivery and takeaway account for a growing share of restaurant revenue. But you still need to track every order, know who is delivering it and how much money the driver must bring back, without giving {0} to {1}% commission to the platforms.
+978	With {0}, each business has its own online ordering link, with its time slots and opening hours. An order for {1}:00 doesn't go to the kitchen as soon as it is taken: the ticket waits for the right time, calculated from the preparation time and the delivery zone's lead time.
+979	Tracking board for takeaway and delivery orders – {0} (demo data)
+980	Tracking board for takeaway and delivery orders
+981	Takeaway
+982	Name, phone number and promised time
+983	“TAKEAWAY {0}:{1}” label on kitchen tickets
+984	Tracking: preparing, ready, handed over
+985	Delivery
+986	Zones with delivery fees, suggested minimum and lead time
+987	Today's address
+988	Departure with the driver
+989	What each driver must bring back
+990	Scheduled time
+991	The kitchen ticket is sent automatically at the right time
+992	Calculation: promised time, preparation time and zone lead time
+993	“Start now” button
+994	Commission-free online ordering
+995	One ordering link per business
+996	Available time slots, opening hours and maximum amount
+997	The team accepts (time kept or changed) or declines
+998	E-mail to the customer if they agreed
+999	Platforms and reports
+1000	Platform orders entered with their reference
+1001	Estimated commission in reports
+1002	Preparation time, handover time and delays against the promised time
+1003	Delivery zones
+1004	Preparation time per outlet
+1005	Online ordering link: modes, opening hours, limits
+1006	Platforms and their commission
+1007	The usual kitchen printers
+1008	Driver's till depending on workstation settings
+1009	Snack bars and pizzerias
+1010	Lots of phone orders.
+1011	Restaurants that deliver
+1012	Drivers to track and money to collect.
+1013	Dark kitchens
+1014	A {0}% takeaway and delivery business.
+1015	Rotas, time clock and staff management for restaurants – {0} | Apixius
+1016	{0}: clock-in by code on the POS, published weekly rota, absences and leave, advances from the till, monthly timesheet and staff cost against sales.
+1017	Does the software produce payslips?
+1018	No. It gives hours and amounts to the accountant, who runs payroll and calculates contributions.
+1019	What happens if someone forgets to clock out?
+1020	The period counts as zero until a manager corrects it: never a guessed hour.
+1021	Can staff see their rota?
+1022	Yes, after entering their clock-in code, and only what has been published.
+1023	Is a time clock device needed?
+1024	No. Staff clock in with their personal code on the POS.
+1025	Your team's rota, time clock and hours, on the POS
+1026	{0} manages your team's records, clock-ins, rota, leave and hours, where they already work: on the POS.
+1027	{0} · Staff
+1028	Paper rotas and hours noted in a notebook always end up causing disagreements. With {0}, each employee clocks in with their personal code on the POS, which serves as a time clock, and hours are calculated then approved by a manager.
+1029	The weekly rota is prepared then published to the team, with alerts on hours and rest. The monthly timesheet gives base hours, overtime, night hours and public holidays for your accountant. And you see staff cost against sales, hour by hour.
+1030	The team's weekly rota – {0} (demo data)
+1031	The team's weekly rota
+1032	Records and time clock
+1033	Staff records
+1034	Clock-in on the POS with a personal code
+1035	Hours calculated and approved
+1036	Rota
+1037	Weekly rota prepared then published
+1038	A4 sheet to post up
+1039	Alerts: hours, rest, contract
+1040	Planned versus actual
+1041	Colour by position
+1042	Absences and leave
+1043	Full-day absences
+1044	Leave balance and seniority entitlements
+1045	Paid public holidays
+1046	Suggested replacements
+1047	Pay and advances
+1048	Pay by month, day, hour or shift
+1049	Advances given from the till
+1050	Bonuses and deductions
+1051	Monthly timesheet: base hours, overtime, night hours, public holidays
+1052	Staff cost compared with sales hour by hour
+1053	Advice on how many staff to schedule
+1054	Weekly hour thresholds
+1055	Working days: {0} or {1}.{2}
+1056	Night hours
+1057	Employer charges as a percentage
+1058	Leave, seniority and public holiday rules
+1059	Alert limits, all set by you
+1060	The till workstation serves as a time clock: no device to buy
+1061	Teams working staggered hours.
+1062	Reception, housekeeping, kitchen.
+1063	Time tracking without a clock-in device.
+1064	Table reservation software for restaurants – {0} | Apixius
+1065	{0}, the restaurant reservation book: table planner, lunch and dinner services, online booking, e-mail reminder, deposit, waiting list and no-show tracking.
+1066	Can customers book online?
+1067	Yes, on a booking page with your time slots. They can track and cancel their reservation with the link received by e-mail.
+1068	Does the software refuse an overlapping reservation?
+1069	No, it warns. The decision always stays with the team.
+1070	Can a deposit be requested?
+1071	Yes. The deposit, down payment or guarantee is recorded on the customer account.
+1072	How are no-shows tracked?
+1073	They are flagged automatically and counted in the reports.
+1074	The online reservation book for your restaurant
+1075	{0} replaces the reservation notebook: table planner, online booking page and e-mail reminder. When the customer arrives, the reservation opens the table on the POS.
+1076	{0} · Reservations
+1077	A paper book doesn't tell you which table is free at {0}:00, or who never shows up. {1} displays your reservations as a list, a table planner or a monthly calendar, with children, allergies and the occasion.
+1078	The software suggests free tables, and neighbouring tables to join, without ever deciding for the team. The customer books online, receives an e-mail reminder if they agree and can cancel on their own. A deposit can be requested from a certain party size, and no-shows are counted.
+1079	optional on all packs

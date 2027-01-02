@@ -1,0 +1,84 @@
+1620	<a href="logiciel-comptabilite-tresorerie-restaurant.html">{0}</a> · accounting bridge <em>(coming soon, included from launch)</em>
+1621	Shops and games halls
+1622	For shops, groceries and convenience stores.
+1623	<a href="logiciel-caisse-boutique-magasin.html">{0}</a> · retail POS
+1624	For billiards halls and cafés with billiards.
+1625	<a href="logiciel-gestion-billard.html">{0}</a> · billiards management
+1626	A <strong>full</strong> workstation gives access to management and the POS; a <strong>till</strong> workstation is used for selling (PC, tablet, phone or kitchen display).
+1627	{0} · hotels and riads
+1628	Hotel management software, at a small-business price
+1629	Room plan, bookings, guest folio, police forms, housekeeping and online booking. <a href="logiciel-gestion-hotel-riad.html">See all {0} features →</a>
+1630	<strong data-month="{0} DH" data-year="{1} DH">{2} DH</strong><span class="per" data-month="excl. tax / month" data-year="excl. tax / year">excl. tax / month</span><small>up to {3} rooms</small>
+1631	<strong data-month="{0} DH" data-year="{1} DH">{2} DH</strong><span class="per" data-month="excl. tax / month" data-year="excl. tax / year">excl. tax / month</span><small>from {3} to {4} rooms</small>
+1632	More than {0} rooms: on quotation. Do you also have a restaurant? The Restaurant pack is <strong>{1} DH</strong> instead of {2} DH (−{3}%).
+1633	Estimate your subscription
+1634	Number of rooms:
+1635	I also have a restaurant (Restaurant pack at {0} DH)
+1636	<span>Estimated total</span><strong id="calcTotal">{0} DH</strong><small id="calcPer">excl. tax / month</small>
+1637	Request a hotel quote
+1638	Build your plan
+1639	Start from the POS and add the workstations and modules you need. Prices excl. tax per month and per business.
+1640	The base and workstations
+1641	<a href="logiciel-caisse-restaurant.html">{0}, the base ({1} full workstation included)</a>
+1642	Additional full workstation (management + POS)
+1643	Till workstation (till, tablet, phone or kitchen display)
+1644	Local backup server (automatic failover)
+1645	Modules
+1646	<a href="rapports-ventes-restaurant.html">{0} (reports)</a>
+1647	<a href="gestion-de-stock-restaurant.html">{0}</a>
+1648	<a href="gestion-stock-fiches-techniques-achats.html">{0} ({1} included)</a>
+1649	<a href="ecran-cuisine-kds.html">{0} (kitchen display)</a>
+1650	<a href="commande-qr-code-restaurant.html">{0} (QR code)</a>
+1651	<a href="logiciel-livraison-vente-a-emporter.html">{0} (takeaway and delivery)</a>
+1652	<a href="programme-fidelite-clients.html">{0} (loyalty)</a>
+1653	<a href="logiciel-reservation-restaurant.html">{0} (reservations)</a>
+1654	<a href="logiciel-planning-pointage-personnel.html">{0} (staff)</a>
+1655	<a href="logiciel-caisse-boutique-magasin.html">{0} (shop)</a>
+1656	<a href="logiciel-gestion-billard.html">{0} (billiards)</a>
+1657	Group space (per linked restaurant)
+1658	Coming soon
+1659	These modules are being finalised: their price will be announced at launch. <a href="inscription.html?type=acces">Be the first to know →</a>
+1660	<a href="logiciel-comptabilite-tresorerie-restaurant.html">{0} (accounting bridge)</a>
+1661	Coming soon
+1662	<a href="logiciel-gestion-bowling-loisirs.html">{0} (bowling &amp; leisure)</a>
+1663	<a href="borne-de-commande-restaurant.html">{0} (ordering kiosk)</a>
+1664	<a href="billetterie-club-beach-club-qr-code.html">{0} (ticketing)</a>
+1665	<a href="paiement-qr-code-addition-restaurant.html">{0} (payment)</a>
+1666	Subscription or purchase
+1667	Pay the way you prefer
+1668	Monthly
+1669	The displayed price, every month. Add or remove a module whenever you want.
+1670	Yearly
+1671	You pay {0} months for {1}: {2} months free. Example: Restaurant pack at {3} DH excl. tax per year.
+1672	Purchase
+1673	{0} months of the monthly price, with {1} year of updates included, then maintenance of {2}% per year. Example: Restaurant pack at {3} DH, then {4} DH per year.
+1674	Good to know
+1675	Our terms, fully transparent
+1676	Try Apixius for {0} days, with no credit card.
+1677	{0} DH excl. tax, once: installation, configuration and {1}-hour training. Menu import, on-site visits and extra training: on quotation.
+1678	Several businesses
+1679	The group space brings your restaurants together in the same reports, with a shared catalogue: {0} DH per linked restaurant.
+1680	Pilot customers
+1681	−{0}% for {1} months for the first {2} customers, in exchange for a testimonial.
+1682	No imposed hardware: Apixius runs on your PC, tablet or phone. Printers and cash drawer on quotation, billed separately.
+1683	Always running
+1684	The POS keeps working without internet. With the local backup server ({0} DH / month), it switches over automatically if a workstation goes down.
+1685	All about our pricing
+1686	Another question? Write to us, we reply quickly.
+1687	Contact us
+1688	How much does restaurant POS software cost?
+1689	With Apixius, the {0} POS costs {1} DH excl. tax per month, with one full workstation, the floor plan and the Z report. The Restaurant pack, with {2} workstations, stock, loyalty and reports, costs {3} DH excl. tax per month.
+1690	Are prices excluding or including tax?
+1691	All our prices are shown excluding tax, per business. VAT is added according to current regulations.
+1692	What is the difference between a full workstation and a till workstation?
+1693	A full workstation gives access to management (products, reports, settings) and the POS. A till workstation is only used for selling: a till, a waiter's tablet, a phone or a kitchen display.
+1694	Can I change pack or add a module?
+1695	Yes, at any time. You can also start with the POS alone and add modules one by one.
+1696	How does the yearly subscription work?
+1697	You pay {0} months instead of {1}: {2} months are free compared with monthly payment.
+1698	Can I buy the software instead of subscribing?
+1699	Yes. The purchase costs {0} months of the monthly price and includes {1} year of updates. After that, annual maintenance ({2}% of the purchase price) keeps your licence active, with updates and backups.
+1700	What does setup include?
+1701	Installation, configuration of your modules and {0} hours of training, for {1} DH excl. tax once. Menu import, an on-site visit or longer training are on quotation.
+1702	Is POS hardware included?
+1703	No. Apixius runs on your existing hardware: touch PC, Android tablet or phone, and a network receipt printer. If needed, we can offer you a quote for hardware.
